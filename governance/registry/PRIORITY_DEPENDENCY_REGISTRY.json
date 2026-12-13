@@ -1,0 +1,1224 @@
+{
+  "schema_version": "1.0",
+  "source_commit": "8d036a73c705b2e207393b0b2c48d7e0270293ab",
+  "status": "candidate_implementation_plan",
+  "notes": "Dependencies are proposed implementation prerequisites, not exhaustive runtime dependencies. Earlier protective controls must operate before protected actions; later full gate integration required before release. Conditional controls require applicability review. P0-P5 are implementation phases, not maturity levels. No implementation or independent review performed.",
+  "counts": {
+    "controls": 84,
+    "dependency_links": 172,
+    "implemented": 0
+  },
+  "phases": [
+    {
+      "id": "P0",
+      "name": "Fundação e proteção inicial",
+      "count": 20
+    },
+    {
+      "id": "P1",
+      "name": "Engenharia e segurança operacional",
+      "count": 22
+    },
+    {
+      "id": "P2",
+      "name": "Dados, contexto e confiabilidade",
+      "count": 17
+    },
+    {
+      "id": "P3",
+      "name": "Experiência e plataformas",
+      "count": 12
+    },
+    {
+      "id": "P4",
+      "name": "Orquestração e extensões",
+      "count": 11
+    },
+    {
+      "id": "P5",
+      "name": "Homologação e indicadores",
+      "count": 2
+    }
+  ],
+  "rows": [
+    {
+      "control_id": "CTL-01-01",
+      "name": "Política e precedência",
+      "phase": "P0",
+      "dependencies": [],
+      "risk_candidate": "L3",
+      "gate_ids": [
+        "QG-01"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-01-04",
+      "name": "Registro de decisões",
+      "phase": "P0",
+      "dependencies": [
+        "CTL-01-01"
+      ],
+      "risk_candidate": "L2",
+      "gate_ids": [
+        "QG-01"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-01-02",
+      "name": "Autorizações humanas",
+      "phase": "P0",
+      "dependencies": [
+        "CTL-01-01",
+        "CTL-01-04"
+      ],
+      "risk_candidate": "L4",
+      "gate_ids": [
+        "QG-01"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-01-03",
+      "name": "Isolamento de projetos",
+      "phase": "P0",
+      "dependencies": [
+        "CTL-01-01",
+        "CTL-01-02"
+      ],
+      "risk_candidate": "L4",
+      "gate_ids": [
+        "QG-01"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-07-01",
+      "name": "Permissões e menor privilégio",
+      "phase": "P0",
+      "dependencies": [
+        "CTL-01-02",
+        "CTL-01-03"
+      ],
+      "risk_candidate": "L4",
+      "gate_ids": [
+        "QG-06"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-07-03",
+      "name": "Segredos e privacidade",
+      "phase": "P0",
+      "dependencies": [
+        "CTL-07-01"
+      ],
+      "risk_candidate": "L4",
+      "gate_ids": [
+        "QG-06"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-17-01",
+      "name": "Orçamento e bloqueio de despesas",
+      "phase": "P0",
+      "dependencies": [
+        "CTL-01-02",
+        "CTL-07-01"
+      ],
+      "risk_candidate": "L4",
+      "gate_ids": [
+        "QG-03"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-10-01",
+      "name": "Fonte oficial e versionamento",
+      "phase": "P0",
+      "dependencies": [
+        "CTL-01-04"
+      ],
+      "risk_candidate": "L2",
+      "gate_ids": [
+        "QG-09"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-19-01",
+      "name": "Identificação e aprovação",
+      "phase": "P0",
+      "dependencies": [
+        "CTL-01-02",
+        "CTL-10-01"
+      ],
+      "risk_candidate": "L3",
+      "gate_ids": [
+        "QG-01"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-06-01",
+      "name": "Escopo autorizado",
+      "phase": "P0",
+      "dependencies": [
+        "CTL-19-01",
+        "CTL-07-01"
+      ],
+      "risk_candidate": "L4",
+      "gate_ids": [
+        "QG-02"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-18-01",
+      "name": "Versionamento e branches",
+      "phase": "P0",
+      "dependencies": [
+        "CTL-06-01",
+        "CTL-07-03"
+      ],
+      "risk_candidate": "L4",
+      "gate_ids": [
+        "QG-10"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-20-03",
+      "name": "Integridade de evidências",
+      "phase": "P0",
+      "dependencies": [
+        "CTL-01-04",
+        "CTL-10-01",
+        "CTL-07-01"
+      ],
+      "risk_candidate": "L4",
+      "gate_ids": [
+        "QG-10"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-19-04",
+      "name": "Estados e aplicabilidade",
+      "phase": "P0",
+      "dependencies": [
+        "CTL-19-01",
+        "CTL-20-03"
+      ],
+      "risk_candidate": "L4",
+      "gate_ids": [
+        "QG-01"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-20-01",
+      "name": "Auditoria por risco",
+      "phase": "P0",
+      "dependencies": [
+        "CTL-19-04"
+      ],
+      "risk_candidate": "L3",
+      "gate_ids": [
+        "QG-10"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-09-01",
+      "name": "Planejamento e cobertura",
+      "phase": "P0",
+      "dependencies": [
+        "CTL-19-01",
+        "CTL-20-01"
+      ],
+      "risk_candidate": "L3",
+      "gate_ids": [
+        "QG-04"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-09-05",
+      "name": "Qualidade das evidências",
+      "phase": "P0",
+      "dependencies": [
+        "CTL-20-03",
+        "CTL-09-01"
+      ],
+      "risk_candidate": "L3",
+      "gate_ids": [
+        "QG-04"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-20-02",
+      "name": "Quality Gates",
+      "phase": "P0",
+      "dependencies": [
+        "CTL-09-05",
+        "CTL-19-04"
+      ],
+      "risk_candidate": "L4",
+      "gate_ids": [
+        "QG-10"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-12-01",
+      "name": "Ambientes reproduzíveis e isolamento",
+      "phase": "P0",
+      "dependencies": [
+        "CTL-01-03",
+        "CTL-07-03"
+      ],
+      "risk_candidate": "L3",
+      "gate_ids": [
+        "QG-03"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-09-04",
+      "name": "Ambientes e dados de teste",
+      "phase": "P0",
+      "dependencies": [
+        "CTL-12-01",
+        "CTL-07-03"
+      ],
+      "risk_candidate": "L4",
+      "gate_ids": [
+        "QG-04"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-18-02",
+      "name": "Checkpoints",
+      "phase": "P0",
+      "dependencies": [
+        "CTL-18-01",
+        "CTL-20-03"
+      ],
+      "risk_candidate": "L3",
+      "gate_ids": [
+        "QG-10"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-02-01",
+      "name": "Arquitetura modular",
+      "phase": "P1",
+      "dependencies": [
+        "CTL-06-01",
+        "CTL-10-01"
+      ],
+      "risk_candidate": "L2",
+      "gate_ids": [
+        "QG-03"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-02-02",
+      "name": "Reutilização e regras de negócio",
+      "phase": "P1",
+      "dependencies": [
+        "CTL-02-01"
+      ],
+      "risk_candidate": "L2",
+      "gate_ids": [
+        "QG-03"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-02-03",
+      "name": "Validação e erros",
+      "phase": "P1",
+      "dependencies": [
+        "CTL-02-01"
+      ],
+      "risk_candidate": "L2",
+      "gate_ids": [
+        "QG-03"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-02-04",
+      "name": "Qualidade de código e dívida técnica",
+      "phase": "P1",
+      "dependencies": [
+        "CTL-02-03",
+        "CTL-09-01"
+      ],
+      "risk_candidate": "L2",
+      "gate_ids": [
+        "QG-03"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-06-02",
+      "name": "Impacto e módulos protegidos",
+      "phase": "P1",
+      "dependencies": [
+        "CTL-02-01",
+        "CTL-06-01"
+      ],
+      "risk_candidate": "L3",
+      "gate_ids": [
+        "QG-02"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-06-03",
+      "name": "Diff e preservação de alterações",
+      "phase": "P1",
+      "dependencies": [
+        "CTL-06-02",
+        "CTL-18-01"
+      ],
+      "risk_candidate": "L3",
+      "gate_ids": [
+        "QG-02"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-18-03",
+      "name": "Backup e retenção",
+      "phase": "P1",
+      "dependencies": [
+        "CTL-07-03",
+        "CTL-18-02"
+      ],
+      "risk_candidate": "L4",
+      "gate_ids": [
+        "QG-10"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-18-04",
+      "name": "Restauração e recuperação",
+      "phase": "P1",
+      "dependencies": [
+        "CTL-18-03",
+        "CTL-09-04"
+      ],
+      "risk_candidate": "L4",
+      "gate_ids": [
+        "QG-10"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-06-04",
+      "name": "Exceções e reversão",
+      "phase": "P1",
+      "dependencies": [
+        "CTL-06-03",
+        "CTL-18-04"
+      ],
+      "risk_candidate": "L3",
+      "gate_ids": [
+        "QG-02"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-07-02",
+      "name": "Autenticação e sessões",
+      "phase": "P1",
+      "dependencies": [
+        "CTL-07-01",
+        "CTL-07-03"
+      ],
+      "risk_candidate": "L4",
+      "gate_ids": [
+        "QG-06"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-07-05",
+      "name": "Ameaças e incidentes",
+      "phase": "P1",
+      "dependencies": [
+        "CTL-07-01",
+        "CTL-20-01"
+      ],
+      "risk_candidate": "L4",
+      "gate_ids": [
+        "QG-06"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-07-06",
+      "name": "Proteção contra instruções externas",
+      "phase": "P1",
+      "dependencies": [
+        "CTL-07-01",
+        "CTL-07-03"
+      ],
+      "risk_candidate": "L4",
+      "gate_ids": [
+        "QG-06"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-17-03",
+      "name": "Licenças e direitos",
+      "phase": "P1",
+      "dependencies": [
+        "CTL-17-01",
+        "CTL-10-01"
+      ],
+      "risk_candidate": "L3",
+      "gate_ids": [
+        "QG-03"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-17-04",
+      "name": "Inventário e SBOM",
+      "phase": "P1",
+      "dependencies": [
+        "CTL-17-03",
+        "CTL-18-01"
+      ],
+      "risk_candidate": "L3",
+      "gate_ids": [
+        "QG-03"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-07-04",
+      "name": "Análise de vulnerabilidades e cadeia de fornecimento",
+      "phase": "P1",
+      "dependencies": [
+        "CTL-17-04",
+        "CTL-07-05"
+      ],
+      "risk_candidate": "L3",
+      "gate_ids": [
+        "QG-06"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-12-02",
+      "name": "Configuração e instalação",
+      "phase": "P1",
+      "dependencies": [
+        "CTL-12-01",
+        "CTL-17-03",
+        "CTL-07-04"
+      ],
+      "risk_candidate": "L3",
+      "gate_ids": [
+        "QG-03"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-12-03",
+      "name": "Operação e infraestrutura protegida",
+      "phase": "P1",
+      "dependencies": [
+        "CTL-12-02",
+        "CTL-07-01",
+        "CTL-18-04"
+      ],
+      "risk_candidate": "L4",
+      "gate_ids": [
+        "QG-03"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-09-02",
+      "name": "Testes funcionais e contratos",
+      "phase": "P1",
+      "dependencies": [
+        "CTL-02-03",
+        "CTL-09-04"
+      ],
+      "risk_candidate": "L3",
+      "gate_ids": [
+        "QG-04"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-19-02",
+      "name": "Rastreabilidade",
+      "phase": "P1",
+      "dependencies": [
+        "CTL-19-01",
+        "CTL-09-05"
+      ],
+      "risk_candidate": "L3",
+      "gate_ids": [
+        "QG-01"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-19-03",
+      "name": "Mudanças e impactos",
+      "phase": "P1",
+      "dependencies": [
+        "CTL-19-02",
+        "CTL-06-02"
+      ],
+      "risk_candidate": "L4",
+      "gate_ids": [
+        "QG-01"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-10-03",
+      "name": "Decisões arquiteturais e sincronização",
+      "phase": "P1",
+      "dependencies": [
+        "CTL-02-01",
+        "CTL-19-03"
+      ],
+      "risk_candidate": "L2",
+      "gate_ids": [
+        "QG-09"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-10-02",
+      "name": "Documentação técnica e operacional",
+      "phase": "P1",
+      "dependencies": [
+        "CTL-10-03",
+        "CTL-12-02"
+      ],
+      "risk_candidate": "L2",
+      "gate_ids": [
+        "QG-09"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-08-01",
+      "name": "Modelo e persistência",
+      "phase": "P2",
+      "dependencies": [
+        "CTL-02-03",
+        "CTL-07-01"
+      ],
+      "risk_candidate": "L3",
+      "gate_ids": [
+        "QG-07"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-08-02",
+      "name": "Integridade e concorrência",
+      "phase": "P2",
+      "dependencies": [
+        "CTL-08-01",
+        "CTL-09-02"
+      ],
+      "risk_candidate": "L4",
+      "gate_ids": [
+        "QG-07"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-08-04",
+      "name": "Privacidade e retenção",
+      "phase": "P2",
+      "dependencies": [
+        "CTL-08-01",
+        "CTL-07-03"
+      ],
+      "risk_candidate": "L4",
+      "gate_ids": [
+        "QG-07"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-08-03",
+      "name": "Migrações e compatibilidade",
+      "phase": "P2",
+      "dependencies": [
+        "CTL-08-02",
+        "CTL-18-04"
+      ],
+      "risk_candidate": "L4",
+      "gate_ids": [
+        "QG-07"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-05-01",
+      "name": "Memória persistente",
+      "phase": "P2",
+      "dependencies": [
+        "CTL-08-01",
+        "CTL-08-04"
+      ],
+      "risk_candidate": "L2",
+      "gate_ids": [
+        "QG-09"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-05-04",
+      "name": "Atualidade e integridade",
+      "phase": "P2",
+      "dependencies": [
+        "CTL-05-01",
+        "CTL-20-03"
+      ],
+      "risk_candidate": "L3",
+      "gate_ids": [
+        "QG-09"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-05-02",
+      "name": "Recuperação seletiva",
+      "phase": "P2",
+      "dependencies": [
+        "CTL-05-04",
+        "CTL-01-03"
+      ],
+      "risk_candidate": "L3",
+      "gate_ids": [
+        "QG-09"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-05-03",
+      "name": "Transferência de contexto",
+      "phase": "P2",
+      "dependencies": [
+        "CTL-05-02",
+        "CTL-19-02"
+      ],
+      "risk_candidate": "L2",
+      "gate_ids": [
+        "QG-09"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-11-01",
+      "name": "Métricas e baselines",
+      "phase": "P2",
+      "dependencies": [
+        "CTL-09-05"
+      ],
+      "risk_candidate": "L2",
+      "gate_ids": [
+        "QG-08"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-11-02",
+      "name": "Eficiência e limites de recursos",
+      "phase": "P2",
+      "dependencies": [
+        "CTL-11-01",
+        "CTL-17-01"
+      ],
+      "risk_candidate": "L3",
+      "gate_ids": [
+        "QG-08"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-17-02",
+      "name": "Consumo e tokens",
+      "phase": "P2",
+      "dependencies": [
+        "CTL-11-02",
+        "CTL-17-01"
+      ],
+      "risk_candidate": "L3",
+      "gate_ids": [
+        "QG-03"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-11-03",
+      "name": "Disponibilidade e alertas",
+      "phase": "P2",
+      "dependencies": [
+        "CTL-11-01",
+        "CTL-12-03"
+      ],
+      "risk_candidate": "L3",
+      "gate_ids": [
+        "QG-08"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-11-04",
+      "name": "Recuperação operacional e degradação",
+      "phase": "P2",
+      "dependencies": [
+        "CTL-11-03",
+        "CTL-18-04"
+      ],
+      "risk_candidate": "L4",
+      "gate_ids": [
+        "QG-08"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-14-01",
+      "name": "Contratos e adaptadores",
+      "phase": "P2",
+      "dependencies": [
+        "CTL-02-03",
+        "CTL-09-02"
+      ],
+      "risk_candidate": "L3",
+      "gate_ids": [
+        "QG-04"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-14-02",
+      "name": "Comunicação autorizada",
+      "phase": "P2",
+      "dependencies": [
+        "CTL-14-01",
+        "CTL-07-01",
+        "CTL-07-03"
+      ],
+      "risk_candidate": "L4",
+      "gate_ids": [
+        "QG-04"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-14-03",
+      "name": "Timeout e idempotência",
+      "phase": "P2",
+      "dependencies": [
+        "CTL-14-01",
+        "CTL-11-02"
+      ],
+      "risk_candidate": "L3",
+      "gate_ids": [
+        "QG-04"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-14-04",
+      "name": "Reconciliação e falhas",
+      "phase": "P2",
+      "dependencies": [
+        "CTL-14-03",
+        "CTL-08-02",
+        "CTL-11-04"
+      ],
+      "risk_candidate": "L4",
+      "gate_ids": [
+        "QG-04"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-03-01",
+      "name": "Identidade e tokens",
+      "phase": "P3",
+      "dependencies": [
+        "CTL-19-01"
+      ],
+      "risk_candidate": "L2",
+      "gate_ids": [
+        "QG-05"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-03-02",
+      "name": "Componentes e estados",
+      "phase": "P3",
+      "dependencies": [
+        "CTL-03-01",
+        "CTL-02-02"
+      ],
+      "risk_candidate": "L2",
+      "gate_ids": [
+        "QG-05"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-03-03",
+      "name": "Responsividade e acessibilidade",
+      "phase": "P3",
+      "dependencies": [
+        "CTL-03-02"
+      ],
+      "risk_candidate": "L2",
+      "gate_ids": [
+        "QG-05"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-03-04",
+      "name": "Catálogo visual e protótipos",
+      "phase": "P3",
+      "dependencies": [
+        "CTL-03-01",
+        "CTL-17-03"
+      ],
+      "risk_candidate": "L1",
+      "gate_ids": [
+        "QG-05"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-04-01",
+      "name": "Tokens e microinterações",
+      "phase": "P3",
+      "dependencies": [
+        "CTL-03-02"
+      ],
+      "risk_candidate": "L1",
+      "gate_ids": [
+        "QG-05"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-04-03",
+      "name": "Desempenho adaptativo e movimento reduzido",
+      "phase": "P3",
+      "dependencies": [
+        "CTL-04-01",
+        "CTL-03-03",
+        "CTL-11-02"
+      ],
+      "risk_candidate": "L2",
+      "gate_ids": [
+        "QG-05"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-04-02",
+      "name": "Efeitos avançados e NIC",
+      "phase": "P3",
+      "dependencies": [
+        "CTL-04-03",
+        "CTL-03-04"
+      ],
+      "risk_candidate": "L2",
+      "gate_ids": [
+        "QG-05"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-09-03",
+      "name": "Regressão visual e acessibilidade",
+      "phase": "P3",
+      "dependencies": [
+        "CTL-03-03",
+        "CTL-04-03",
+        "CTL-09-04"
+      ],
+      "risk_candidate": "L2",
+      "gate_ids": [
+        "QG-04"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-13-01",
+      "name": "Compatibilidade de plataformas",
+      "phase": "P3",
+      "dependencies": [
+        "CTL-09-02",
+        "CTL-12-02"
+      ],
+      "risk_candidate": "L2",
+      "gate_ids": [
+        "QG-10"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-13-02",
+      "name": "Offline e sincronização",
+      "phase": "P3",
+      "dependencies": [
+        "CTL-13-01",
+        "CTL-08-02",
+        "CTL-14-04"
+      ],
+      "risk_candidate": "L3",
+      "gate_ids": [
+        "QG-10"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-13-03",
+      "name": "Compilação e assinatura",
+      "phase": "P3",
+      "dependencies": [
+        "CTL-13-01",
+        "CTL-17-04",
+        "CTL-07-04"
+      ],
+      "risk_candidate": "L4",
+      "gate_ids": [
+        "QG-10"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-13-04",
+      "name": "Distribuição e atualização",
+      "phase": "P3",
+      "dependencies": [
+        "CTL-13-03",
+        "CTL-18-04"
+      ],
+      "risk_candidate": "L3",
+      "gate_ids": [
+        "QG-10"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-15-01",
+      "name": "Agentes e delegação",
+      "phase": "P4",
+      "dependencies": [
+        "CTL-05-03",
+        "CTL-07-06",
+        "CTL-06-01"
+      ],
+      "risk_candidate": "L3",
+      "gate_ids": [
+        "QG-03"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-15-02",
+      "name": "Seleção de modelos",
+      "phase": "P4",
+      "dependencies": [
+        "CTL-15-01",
+        "CTL-17-02"
+      ],
+      "risk_candidate": "L3",
+      "gate_ids": [
+        "QG-03"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-15-03",
+      "name": "Concorrência e interrupção",
+      "phase": "P4",
+      "dependencies": [
+        "CTL-15-01",
+        "CTL-08-02"
+      ],
+      "risk_candidate": "L4",
+      "gate_ids": [
+        "QG-03"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-15-04",
+      "name": "Avaliação de IA",
+      "phase": "P4",
+      "dependencies": [
+        "CTL-15-02",
+        "CTL-09-05"
+      ],
+      "risk_candidate": "L3",
+      "gate_ids": [
+        "QG-03"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-16-01",
+      "name": "Catálogo e compatibilidade",
+      "phase": "P4",
+      "dependencies": [
+        "CTL-17-03",
+        "CTL-10-01"
+      ],
+      "risk_candidate": "L3",
+      "gate_ids": [
+        "QG-03"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-16-02",
+      "name": "Auditoria de extensões",
+      "phase": "P4",
+      "dependencies": [
+        "CTL-16-01",
+        "CTL-07-04"
+      ],
+      "risk_candidate": "L4",
+      "gate_ids": [
+        "QG-03"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-16-03",
+      "name": "Instalação e ciclo de vida",
+      "phase": "P4",
+      "dependencies": [
+        "CTL-16-02",
+        "CTL-12-02",
+        "CTL-18-04"
+      ],
+      "risk_candidate": "L4",
+      "gate_ids": [
+        "QG-03"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-16-04",
+      "name": "MCP Gateway",
+      "phase": "P4",
+      "dependencies": [
+        "CTL-16-03",
+        "CTL-14-02",
+        "CTL-07-06"
+      ],
+      "risk_candidate": "L4",
+      "gate_ids": [
+        "QG-03"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-16-05",
+      "name": "LLM Manager",
+      "phase": "P4",
+      "dependencies": [
+        "CTL-16-03",
+        "CTL-15-02"
+      ],
+      "risk_candidate": "L4",
+      "gate_ids": [
+        "QG-03"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-16-06",
+      "name": "Plugins e skills",
+      "phase": "P4",
+      "dependencies": [
+        "CTL-16-03",
+        "CTL-15-01"
+      ],
+      "risk_candidate": "L4",
+      "gate_ids": [
+        "QG-03"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-16-07",
+      "name": "RAG",
+      "phase": "P4",
+      "dependencies": [
+        "CTL-16-03",
+        "CTL-05-02",
+        "CTL-08-04"
+      ],
+      "risk_candidate": "L4",
+      "gate_ids": [
+        "QG-03"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-20-05",
+      "name": "Maturidade e indicadores",
+      "phase": "P5",
+      "dependencies": [
+        "CTL-20-02",
+        "CTL-19-02"
+      ],
+      "risk_candidate": "L2",
+      "gate_ids": [
+        "QG-10"
+      ],
+      "status": "PLANNED"
+    },
+    {
+      "control_id": "CTL-20-04",
+      "name": "Homologação e publicação",
+      "phase": "P5",
+      "dependencies": [
+        "CTL-20-02",
+        "CTL-20-01",
+        "CTL-13-04",
+        "CTL-10-02",
+        "CTL-20-05"
+      ],
+      "risk_candidate": "L4",
+      "gate_ids": [
+        "QG-10"
+      ],
+      "status": "PLANNED"
+    }
+  ]
+}
