@@ -1,0 +1,290 @@
+{
+  "schema_version": "1.0",
+  "source_commit": "ed1bba7235f77dda7943ac4e79a3a65de045eec2",
+  "status": "candidate_semantic_review",
+  "notes": "Conceptual review only; no tests executed. Sufficiency depends on configured scope and independent review. Notes are proposed additions.",
+  "rows": [
+    {
+      "requirement_id": "GOV-04.01",
+      "criteria": [
+        "AC-04-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Inventariar animações e demonstrar reutilização em componentes distintos.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-04.02",
+      "criteria": [
+        "AC-04-01"
+      ],
+      "assessment": "MISSING",
+      "review_note": "Registrar referências profissionais consultadas e decisões derivadas.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-04.03",
+      "criteria": [
+        "AC-04-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Verificar definição versionada de duração, velocidade e curvas antes do uso.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-04.04",
+      "criteria": [
+        "AC-04-01"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Comparar microinterações com tokens aprovados.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-04.05",
+      "criteria": [
+        "AC-04-01"
+      ],
+      "assessment": "CONDITIONAL",
+      "review_note": "Definir páginas pertinentes e medir transições contra orçamento de frames aprovado.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-04.06",
+      "criteria": [
+        "AC-04-01"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Comparar curvas de aceleração e desaceleração com tokens aprovados.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-04.07",
+      "criteria": [
+        "AC-04-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar atração e repulsão com mouse e toque separadamente.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-04.08",
+      "criteria": [
+        "AC-04-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Demonstrar profundidade, perspectiva e parallax conforme parâmetros declarados.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-04.09",
+      "criteria": [
+        "AC-04-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar resposta física e retorno elástico contra parâmetros definidos.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-04.10",
+      "criteria": [
+        "AC-04-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Demonstrar partículas e campos energéticos com limites configuráveis.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-04.11",
+      "criteria": [
+        "AC-04-02"
+      ],
+      "assessment": "CONDITIONAL",
+      "review_note": "Exigir justificativa para 3D e validar experiência e fallback quando aplicável.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-04.12",
+      "criteria": [
+        "AC-04-02",
+        "AC-14-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Medir sincronização com áudio autorizado e estados reais, incluindo ausência de áudio.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-04.13",
+      "criteria": [
+        "AC-04-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Comparar animações de gráficos com tokens e verificar fidelidade aos dados.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-04.14",
+      "criteria": [
+        "AC-03-03",
+        "AC-04-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar gestos móveis e alternativas acessíveis em dispositivos suportados.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-04.15",
+      "criteria": [
+        "AC-04-02"
+      ],
+      "assessment": "CONDITIONAL",
+      "review_note": "Definir interfaces apropriadas e verificar sequência, interrupção e alternativa.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-04.16",
+      "criteria": [
+        "AC-04-01"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Comparar entrada e saída com tokens aprovados.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-04.17",
+      "criteria": [
+        "AC-04-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Medir impacto em tarefas representativas e revisar efeitos excessivos.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-04.18",
+      "criteria": [
+        "AC-04-03",
+        "AC-11-02"
+      ],
+      "assessment": "CONDITIONAL",
+      "review_note": "Comparar execução com e sem aceleração e registrar benefício mensurado.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-04.19",
+      "criteria": [
+        "AC-11-01",
+        "AC-11-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Registrar frame times, memória e CPU/GPU sob carga representativa.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-04.20",
+      "criteria": [
+        "AC-04-03"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Verificar fallback adaptativo em perfil de dispositivo limitado.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-04.21",
+      "criteria": [
+        "AC-04-03"
+      ],
+      "assessment": "MISSING",
+      "review_note": "Testar aba oculta ou aplicação em segundo plano e verificar suspensão de efeitos dispensáveis.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-04.22",
+      "criteria": [
+        "AC-04-03"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Ativar movimento reduzido e verificar fallback.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-04.23",
+      "criteria": [
+        "AC-03-03",
+        "AC-04-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar alternativa funcional equivalente para cada interação animada relevante.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-04.24",
+      "criteria": [
+        "AC-04-03",
+        "AC-09-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Executar funções essenciais durante animação e verificar ausência de bloqueio.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-04.25",
+      "criteria": [
+        "AC-16-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Comparar dependências e justificar bibliotecas com funções sobrepostas.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-04.26",
+      "criteria": [
+        "AC-16-02",
+        "AC-17-01",
+        "AC-17-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Exigir evidência de auditoria de segurança, licença e custo antes da adoção.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-04.27",
+      "criteria": [
+        "AC-09-03",
+        "AC-13-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Executar casos específicos de animação nos três tipos de dispositivo.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-04.28",
+      "criteria": [
+        "AC-09-02",
+        "AC-09-03"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Executar regressões funcionais e visuais contra baseline aprovado.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-04.29",
+      "criteria": [
+        "AC-04-01",
+        "AC-10-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Conferir catálogo documentado de parâmetros e componentes com implementação.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-04.30",
+      "criteria": [
+        "AC-11-01",
+        "AC-20-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Exigir relatório de desempenho válido como condição obrigatória do gate de liberação.",
+      "status": "assistant_candidate_review"
+    }
+  ]
+}
