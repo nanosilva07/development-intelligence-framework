@@ -1,0 +1,168 @@
+{
+  "status": "proposal_not_authorized_applicability",
+  "notes": "Deferred is scope proposal, not NOT_APPLICABLE or pass. All official states remain undetermined pending authorized review.",
+  "rows": [
+    {
+      "requirement_id": "GOV-05.27",
+      "requirement": "Priorizar armazenamento e processamento local quando viável.",
+      "trigger": "Capacidade local atende requisitos de segurança e qualidade",
+      "proposed_disposition": "APPLICABLE",
+      "rationale": "Local-only candidate architecture; verify no network dependency.",
+      "official_applicability": "UNDETERMINED",
+      "review": "PENDING"
+    },
+    {
+      "requirement_id": "GOV-06.16",
+      "requirement": "Utilizar ambientes isolados quando necessário.",
+      "trigger": "Mudança ou teste pode afetar estado protegido ou compartilhado",
+      "proposed_disposition": "APPLICABLE",
+      "rationale": "Fictional workspace separate from protected state; verify boundaries.",
+      "official_applicability": "UNDETERMINED",
+      "review": "PENDING"
+    },
+    {
+      "requirement_id": "GOV-06.26",
+      "requirement": "Utilizar controles técnicos externos aos agentes quando disponíveis.",
+      "trigger": "Controle externo compatível disponível ou necessário por risco",
+      "proposed_disposition": "APPLICABLE",
+      "rationale": "External enforcement required for protected effects; unavailable means blocked, not exempt.",
+      "official_applicability": "UNDETERMINED",
+      "review": "PENDING"
+    },
+    {
+      "requirement_id": "GOV-07.19",
+      "requirement": "Executar verificações automatizadas antes de auditorias por IA quando vantajoso.",
+      "trigger": "Verificação convencional pode cobrir tarefa de auditoria",
+      "proposed_disposition": "APPLICABLE",
+      "rationale": "Deterministic registry checks precede AI review.",
+      "official_applicability": "UNDETERMINED",
+      "review": "PENDING"
+    },
+    {
+      "requirement_id": "GOV-07.32",
+      "requirement": "Executar auditorias incrementais quando a referência permanecer válida.",
+      "trigger": "Baseline válida e impacto delimitado",
+      "proposed_disposition": "UNDETERMINED",
+      "rationale": "Incremental review only after independent confirmation of valid baseline and bounded impact.",
+      "official_applicability": "UNDETERMINED",
+      "review": "PENDING"
+    },
+    {
+      "requirement_id": "GOV-08.47",
+      "requirement": "Priorizar soluções gratuitas e independentes de fornecedores quando viável.",
+      "trigger": "Alternativa gratuita e portável atende requisitos",
+      "proposed_disposition": "APPLICABLE",
+      "rationale": "SQLite and standard library candidates; verify portability and rights.",
+      "official_applicability": "UNDETERMINED",
+      "review": "PENDING"
+    },
+    {
+      "requirement_id": "GOV-09.33",
+      "requirement": "Executar testes em ambientes controlados e isolados quando necessário.",
+      "trigger": "Teste pode afetar dados ou serviços protegidos",
+      "proposed_disposition": "APPLICABLE",
+      "rationale": "Synthetic isolated test environment required.",
+      "official_applicability": "UNDETERMINED",
+      "review": "PENDING"
+    },
+    {
+      "requirement_id": "GOV-10.35",
+      "requirement": "Utilizar exemplos genéricos ou fictícios quando necessário.",
+      "trigger": "Exemplo poderia expor dados privados",
+      "proposed_disposition": "APPLICABLE",
+      "rationale": "Public examples must be fictional.",
+      "official_applicability": "UNDETERMINED",
+      "review": "PENDING"
+    },
+    {
+      "requirement_id": "GOV-11.47",
+      "requirement": "Priorizar monitoramento local e gratuito quando suficiente.",
+      "trigger": "Monitoramento local gratuito pode atender requisitos",
+      "proposed_disposition": "DEFERRED",
+      "rationale": "Runtime monitoring evaluation in P2; no exemption from future review.",
+      "official_applicability": "UNDETERMINED",
+      "review": "PENDING"
+    },
+    {
+      "requirement_id": "GOV-12.03",
+      "requirement": "Suportar infraestrutura local, remota ou híbrida quando aplicável.",
+      "trigger": "Topologia integra escopo de implantação",
+      "proposed_disposition": "APPLICABLE",
+      "rationale": "Local topology only for P0; remote and hybrid deferred.",
+      "official_applicability": "UNDETERMINED",
+      "review": "PENDING"
+    },
+    {
+      "requirement_id": "GOV-12.10",
+      "requirement": "Utilizar ambiente de homologação quando a criticidade exigir.",
+      "trigger": "Criticidade exige homologação separada",
+      "proposed_disposition": "APPLICABLE",
+      "rationale": "Separate fictional validation environment for critical checks.",
+      "official_applicability": "UNDETERMINED",
+      "review": "PENDING"
+    },
+    {
+      "requirement_id": "GOV-12.15",
+      "requirement": "Utilizar containers quando houver benefício técnico comprovado.",
+      "trigger": "Container apresenta benefício potencial",
+      "proposed_disposition": "UNDETERMINED",
+      "rationale": "No demonstrated container benefit yet; no installation; reviewer must resolve.",
+      "official_applicability": "UNDETERMINED",
+      "review": "PENDING"
+    },
+    {
+      "requirement_id": "GOV-13.20",
+      "requirement": "Suportar aplicações Android e iOS quando autorizadas.",
+      "trigger": "Android ou iOS autorizado no escopo",
+      "proposed_disposition": "DEFERRED",
+      "rationale": "Mobile applications outside P0; evaluate in P3.",
+      "official_applicability": "UNDETERMINED",
+      "review": "PENDING"
+    },
+    {
+      "requirement_id": "GOV-14.14",
+      "requirement": "Suportar comunicação de áudio e vídeo quando autorizada e necessária.",
+      "trigger": "Áudio ou vídeo necessário e autorizado",
+      "proposed_disposition": "DEFERRED",
+      "rationale": "Audio/video integration outside P0; evaluate when authorized.",
+      "official_applicability": "UNDETERMINED",
+      "review": "PENDING"
+    },
+    {
+      "requirement_id": "GOV-14.35",
+      "requirement": "Manter rastreabilidade das operações entre serviços quando aplicável.",
+      "trigger": "Operações atravessam serviços e exigem correlação",
+      "proposed_disposition": "DEFERRED",
+      "rationale": "No interservice execution in P0; evaluate in integration phase.",
+      "official_applicability": "UNDETERMINED",
+      "review": "PENDING"
+    },
+    {
+      "requirement_id": "GOV-14.38",
+      "requirement": "Utilizar ambientes isolados e dados fictícios em testes quando necessário.",
+      "trigger": "Teste de integração pode afetar dados ou serviços protegidos",
+      "proposed_disposition": "APPLICABLE",
+      "rationale": "Synthetic fixtures for any P0 integration-like tests; external integration deferred.",
+      "official_applicability": "UNDETERMINED",
+      "review": "PENDING"
+    },
+    {
+      "requirement_id": "GOV-18.03",
+      "requirement": "Adotar versionamento semântico quando adequado ao projeto.",
+      "trigger": "Projeto possui versões com contrato de compatibilidade adequado a SemVer",
+      "proposed_disposition": "APPLICABLE",
+      "rationale": "Framework versioning policy; verify candidate version semantics without release.",
+      "official_applicability": "UNDETERMINED",
+      "review": "PENDING"
+    },
+    {
+      "requirement_id": "GOV-18.15",
+      "requirement": "Utilizar ambientes ou branches isolados para alterações relevantes quando necessário.",
+      "trigger": "Alteração relevante pode afetar estado compartilhado",
+      "proposed_disposition": "APPLICABLE",
+      "rationale": "Isolated workspace or branch for relevant changes; no protected changes yet.",
+      "official_applicability": "UNDETERMINED",
+      "review": "PENDING"
+    }
+  ]
+}
