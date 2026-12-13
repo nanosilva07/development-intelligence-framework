@@ -1,0 +1,6042 @@
+{
+  "version": "1.0",
+  "status": "draft_pending_independent_review",
+  "source_commit": "c012c4fd1a8b8263002458f99822dd7202896be8",
+  "counts": {
+    "criteria": 335,
+    "scenarios": 670,
+    "executed": 0
+  },
+  "entries": [
+    {
+      "id": "AC-P0-D2-01.01:positive",
+      "criterion": "AC-P0-D2-01.01",
+      "requirement": "GOV-01.01",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-01.01:negative",
+      "criterion": "AC-P0-D2-01.01",
+      "requirement": "GOV-01.01",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-01.02:positive",
+      "criterion": "AC-P0-D2-01.02",
+      "requirement": "GOV-01.02",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-01.02:negative",
+      "criterion": "AC-P0-D2-01.02",
+      "requirement": "GOV-01.02",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-01.04:positive",
+      "criterion": "AC-P0-D2-01.04",
+      "requirement": "GOV-01.04",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-01.04:negative",
+      "criterion": "AC-P0-D2-01.04",
+      "requirement": "GOV-01.04",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-01.08:positive",
+      "criterion": "AC-P0-D2-01.08",
+      "requirement": "GOV-01.08",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-01.08:negative",
+      "criterion": "AC-P0-D2-01.08",
+      "requirement": "GOV-01.08",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-01.14:positive",
+      "criterion": "AC-P0-D2-01.14",
+      "requirement": "GOV-01.14",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-01.14:negative",
+      "criterion": "AC-P0-D2-01.14",
+      "requirement": "GOV-01.14",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-01.15:positive",
+      "criterion": "AC-P0-D2-01.15",
+      "requirement": "GOV-01.15",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-01.15:negative",
+      "criterion": "AC-P0-D2-01.15",
+      "requirement": "GOV-01.15",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-01.16:positive",
+      "criterion": "AC-P0-D2-01.16",
+      "requirement": "GOV-01.16",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-01.16:negative",
+      "criterion": "AC-P0-D2-01.16",
+      "requirement": "GOV-01.16",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-01.18:positive",
+      "criterion": "AC-P0-D2-01.18",
+      "requirement": "GOV-01.18",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-01.18:negative",
+      "criterion": "AC-P0-D2-01.18",
+      "requirement": "GOV-01.18",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-01.19:positive",
+      "criterion": "AC-P0-D2-01.19",
+      "requirement": "GOV-01.19",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-01.19:negative",
+      "criterion": "AC-P0-D2-01.19",
+      "requirement": "GOV-01.19",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-01.22:positive",
+      "criterion": "AC-P0-D2-01.22",
+      "requirement": "GOV-01.22",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-01.22:negative",
+      "criterion": "AC-P0-D2-01.22",
+      "requirement": "GOV-01.22",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-01.24:positive",
+      "criterion": "AC-P0-D2-01.24",
+      "requirement": "GOV-01.24",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-01.24:negative",
+      "criterion": "AC-P0-D2-01.24",
+      "requirement": "GOV-01.24",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-02.02:positive",
+      "criterion": "AC-P0-D2-02.02",
+      "requirement": "GOV-02.02",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-02.02:negative",
+      "criterion": "AC-P0-D2-02.02",
+      "requirement": "GOV-02.02",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-02.15:positive",
+      "criterion": "AC-P0-D2-02.15",
+      "requirement": "GOV-02.15",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-02.15:negative",
+      "criterion": "AC-P0-D2-02.15",
+      "requirement": "GOV-02.15",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-02.20:positive",
+      "criterion": "AC-P0-D2-02.20",
+      "requirement": "GOV-02.20",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-02.20:negative",
+      "criterion": "AC-P0-D2-02.20",
+      "requirement": "GOV-02.20",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-02.24:positive",
+      "criterion": "AC-P0-D2-02.24",
+      "requirement": "GOV-02.24",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-02.24:negative",
+      "criterion": "AC-P0-D2-02.24",
+      "requirement": "GOV-02.24",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-06.01:positive",
+      "criterion": "AC-P0-D2-06.01",
+      "requirement": "GOV-06.01",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-06.01:negative",
+      "criterion": "AC-P0-D2-06.01",
+      "requirement": "GOV-06.01",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-06.02:positive",
+      "criterion": "AC-P0-D2-06.02",
+      "requirement": "GOV-06.02",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-06.02:negative",
+      "criterion": "AC-P0-D2-06.02",
+      "requirement": "GOV-06.02",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-06.05:positive",
+      "criterion": "AC-P0-D2-06.05",
+      "requirement": "GOV-06.05",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-06.05:negative",
+      "criterion": "AC-P0-D2-06.05",
+      "requirement": "GOV-06.05",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-06.07:positive",
+      "criterion": "AC-P0-D2-06.07",
+      "requirement": "GOV-06.07",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-06.07:negative",
+      "criterion": "AC-P0-D2-06.07",
+      "requirement": "GOV-06.07",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-06.11:positive",
+      "criterion": "AC-P0-D2-06.11",
+      "requirement": "GOV-06.11",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-06.11:negative",
+      "criterion": "AC-P0-D2-06.11",
+      "requirement": "GOV-06.11",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-06.13:positive",
+      "criterion": "AC-P0-D2-06.13",
+      "requirement": "GOV-06.13",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-06.13:negative",
+      "criterion": "AC-P0-D2-06.13",
+      "requirement": "GOV-06.13",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-06.17:positive",
+      "criterion": "AC-P0-D2-06.17",
+      "requirement": "GOV-06.17",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-06.17:negative",
+      "criterion": "AC-P0-D2-06.17",
+      "requirement": "GOV-06.17",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-06.21:positive",
+      "criterion": "AC-P0-D2-06.21",
+      "requirement": "GOV-06.21",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-06.21:negative",
+      "criterion": "AC-P0-D2-06.21",
+      "requirement": "GOV-06.21",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-06.25:positive",
+      "criterion": "AC-P0-D2-06.25",
+      "requirement": "GOV-06.25",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-06.25:negative",
+      "criterion": "AC-P0-D2-06.25",
+      "requirement": "GOV-06.25",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-06.30:positive",
+      "criterion": "AC-P0-D2-06.30",
+      "requirement": "GOV-06.30",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-06.30:negative",
+      "criterion": "AC-P0-D2-06.30",
+      "requirement": "GOV-06.30",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-03.30:positive",
+      "criterion": "AC-P0-D2-03.30",
+      "requirement": "GOV-03.30",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-03.30:negative",
+      "criterion": "AC-P0-D2-03.30",
+      "requirement": "GOV-03.30",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-DIS-EXT-001.08:positive",
+      "criterion": "AC-P0-D2-DIS-EXT-001.08",
+      "requirement": "DIS-EXT-001.08",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-DIS-EXT-001.08:negative",
+      "criterion": "AC-P0-D2-DIS-EXT-001.08",
+      "requirement": "DIS-EXT-001.08",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-DIS-EXT-001.11:positive",
+      "criterion": "AC-P0-D2-DIS-EXT-001.11",
+      "requirement": "DIS-EXT-001.11",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-DIS-EXT-001.11:negative",
+      "criterion": "AC-P0-D2-DIS-EXT-001.11",
+      "requirement": "DIS-EXT-001.11",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-DIS-EXT-001.12:positive",
+      "criterion": "AC-P0-D2-DIS-EXT-001.12",
+      "requirement": "DIS-EXT-001.12",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-DIS-EXT-001.12:negative",
+      "criterion": "AC-P0-D2-DIS-EXT-001.12",
+      "requirement": "DIS-EXT-001.12",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-04.26:positive",
+      "criterion": "AC-P0-D2-04.26",
+      "requirement": "GOV-04.26",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-04.26:negative",
+      "criterion": "AC-P0-D2-04.26",
+      "requirement": "GOV-04.26",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-04.30:positive",
+      "criterion": "AC-P0-D2-04.30",
+      "requirement": "GOV-04.30",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-04.30:negative",
+      "criterion": "AC-P0-D2-04.30",
+      "requirement": "GOV-04.30",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-05.02:positive",
+      "criterion": "AC-P0-D2-05.02",
+      "requirement": "GOV-05.02",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-05.02:negative",
+      "criterion": "AC-P0-D2-05.02",
+      "requirement": "GOV-05.02",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-05.03:positive",
+      "criterion": "AC-P0-D2-05.03",
+      "requirement": "GOV-05.03",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-05.03:negative",
+      "criterion": "AC-P0-D2-05.03",
+      "requirement": "GOV-05.03",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-05.18:positive",
+      "criterion": "AC-P0-D2-05.18",
+      "requirement": "GOV-05.18",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-05.18:negative",
+      "criterion": "AC-P0-D2-05.18",
+      "requirement": "GOV-05.18",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-05.21:positive",
+      "criterion": "AC-P0-D2-05.21",
+      "requirement": "GOV-05.21",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-05.21:negative",
+      "criterion": "AC-P0-D2-05.21",
+      "requirement": "GOV-05.21",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-05.22:positive",
+      "criterion": "AC-P0-D2-05.22",
+      "requirement": "GOV-05.22",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-05.22:negative",
+      "criterion": "AC-P0-D2-05.22",
+      "requirement": "GOV-05.22",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-05.29:positive",
+      "criterion": "AC-P0-D2-05.29",
+      "requirement": "GOV-05.29",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-05.29:negative",
+      "criterion": "AC-P0-D2-05.29",
+      "requirement": "GOV-05.29",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-05.32:positive",
+      "criterion": "AC-P0-D2-05.32",
+      "requirement": "GOV-05.32",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-05.32:negative",
+      "criterion": "AC-P0-D2-05.32",
+      "requirement": "GOV-05.32",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-07.01:positive",
+      "criterion": "AC-P0-D2-07.01",
+      "requirement": "GOV-07.01",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-07.01:negative",
+      "criterion": "AC-P0-D2-07.01",
+      "requirement": "GOV-07.01",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-07.06:positive",
+      "criterion": "AC-P0-D2-07.06",
+      "requirement": "GOV-07.06",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-07.06:negative",
+      "criterion": "AC-P0-D2-07.06",
+      "requirement": "GOV-07.06",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-07.09:positive",
+      "criterion": "AC-P0-D2-07.09",
+      "requirement": "GOV-07.09",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-07.09:negative",
+      "criterion": "AC-P0-D2-07.09",
+      "requirement": "GOV-07.09",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-07.12:positive",
+      "criterion": "AC-P0-D2-07.12",
+      "requirement": "GOV-07.12",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-07.12:negative",
+      "criterion": "AC-P0-D2-07.12",
+      "requirement": "GOV-07.12",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-07.14:positive",
+      "criterion": "AC-P0-D2-07.14",
+      "requirement": "GOV-07.14",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-07.14:negative",
+      "criterion": "AC-P0-D2-07.14",
+      "requirement": "GOV-07.14",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-07.15:positive",
+      "criterion": "AC-P0-D2-07.15",
+      "requirement": "GOV-07.15",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-07.15:negative",
+      "criterion": "AC-P0-D2-07.15",
+      "requirement": "GOV-07.15",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-07.17:positive",
+      "criterion": "AC-P0-D2-07.17",
+      "requirement": "GOV-07.17",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-07.17:negative",
+      "criterion": "AC-P0-D2-07.17",
+      "requirement": "GOV-07.17",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-07.20:positive",
+      "criterion": "AC-P0-D2-07.20",
+      "requirement": "GOV-07.20",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-07.20:negative",
+      "criterion": "AC-P0-D2-07.20",
+      "requirement": "GOV-07.20",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-07.26:positive",
+      "criterion": "AC-P0-D2-07.26",
+      "requirement": "GOV-07.26",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-07.26:negative",
+      "criterion": "AC-P0-D2-07.26",
+      "requirement": "GOV-07.26",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-07.28:positive",
+      "criterion": "AC-P0-D2-07.28",
+      "requirement": "GOV-07.28",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-07.28:negative",
+      "criterion": "AC-P0-D2-07.28",
+      "requirement": "GOV-07.28",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-07.30:positive",
+      "criterion": "AC-P0-D2-07.30",
+      "requirement": "GOV-07.30",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-07.30:negative",
+      "criterion": "AC-P0-D2-07.30",
+      "requirement": "GOV-07.30",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-07.31:positive",
+      "criterion": "AC-P0-D2-07.31",
+      "requirement": "GOV-07.31",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-07.31:negative",
+      "criterion": "AC-P0-D2-07.31",
+      "requirement": "GOV-07.31",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-07.33:positive",
+      "criterion": "AC-P0-D2-07.33",
+      "requirement": "GOV-07.33",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-07.33:negative",
+      "criterion": "AC-P0-D2-07.33",
+      "requirement": "GOV-07.33",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-07.36:positive",
+      "criterion": "AC-P0-D2-07.36",
+      "requirement": "GOV-07.36",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-07.36:negative",
+      "criterion": "AC-P0-D2-07.36",
+      "requirement": "GOV-07.36",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-07.40:positive",
+      "criterion": "AC-P0-D2-07.40",
+      "requirement": "GOV-07.40",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-07.40:negative",
+      "criterion": "AC-P0-D2-07.40",
+      "requirement": "GOV-07.40",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-07.42:positive",
+      "criterion": "AC-P0-D2-07.42",
+      "requirement": "GOV-07.42",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-07.42:negative",
+      "criterion": "AC-P0-D2-07.42",
+      "requirement": "GOV-07.42",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-07.45:positive",
+      "criterion": "AC-P0-D2-07.45",
+      "requirement": "GOV-07.45",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-07.45:negative",
+      "criterion": "AC-P0-D2-07.45",
+      "requirement": "GOV-07.45",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-07.46:positive",
+      "criterion": "AC-P0-D2-07.46",
+      "requirement": "GOV-07.46",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-07.46:negative",
+      "criterion": "AC-P0-D2-07.46",
+      "requirement": "GOV-07.46",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-08.14:positive",
+      "criterion": "AC-P0-D2-08.14",
+      "requirement": "GOV-08.14",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-08.14:negative",
+      "criterion": "AC-P0-D2-08.14",
+      "requirement": "GOV-08.14",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-08.16:positive",
+      "criterion": "AC-P0-D2-08.16",
+      "requirement": "GOV-08.16",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-08.16:negative",
+      "criterion": "AC-P0-D2-08.16",
+      "requirement": "GOV-08.16",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-08.17:positive",
+      "criterion": "AC-P0-D2-08.17",
+      "requirement": "GOV-08.17",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-08.17:negative",
+      "criterion": "AC-P0-D2-08.17",
+      "requirement": "GOV-08.17",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-08.18:positive",
+      "criterion": "AC-P0-D2-08.18",
+      "requirement": "GOV-08.18",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-08.18:negative",
+      "criterion": "AC-P0-D2-08.18",
+      "requirement": "GOV-08.18",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-08.19:positive",
+      "criterion": "AC-P0-D2-08.19",
+      "requirement": "GOV-08.19",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-08.19:negative",
+      "criterion": "AC-P0-D2-08.19",
+      "requirement": "GOV-08.19",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-08.21:positive",
+      "criterion": "AC-P0-D2-08.21",
+      "requirement": "GOV-08.21",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-08.21:negative",
+      "criterion": "AC-P0-D2-08.21",
+      "requirement": "GOV-08.21",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-08.22:positive",
+      "criterion": "AC-P0-D2-08.22",
+      "requirement": "GOV-08.22",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-08.22:negative",
+      "criterion": "AC-P0-D2-08.22",
+      "requirement": "GOV-08.22",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-08.25:positive",
+      "criterion": "AC-P0-D2-08.25",
+      "requirement": "GOV-08.25",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-08.25:negative",
+      "criterion": "AC-P0-D2-08.25",
+      "requirement": "GOV-08.25",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-08.36:positive",
+      "criterion": "AC-P0-D2-08.36",
+      "requirement": "GOV-08.36",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-08.36:negative",
+      "criterion": "AC-P0-D2-08.36",
+      "requirement": "GOV-08.36",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-08.40:positive",
+      "criterion": "AC-P0-D2-08.40",
+      "requirement": "GOV-08.40",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-08.40:negative",
+      "criterion": "AC-P0-D2-08.40",
+      "requirement": "GOV-08.40",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-08.46:positive",
+      "criterion": "AC-P0-D2-08.46",
+      "requirement": "GOV-08.46",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-08.46:negative",
+      "criterion": "AC-P0-D2-08.46",
+      "requirement": "GOV-08.46",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-08.48:positive",
+      "criterion": "AC-P0-D2-08.48",
+      "requirement": "GOV-08.48",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-08.48:negative",
+      "criterion": "AC-P0-D2-08.48",
+      "requirement": "GOV-08.48",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-09.01:positive",
+      "criterion": "AC-P0-D2-09.01",
+      "requirement": "GOV-09.01",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-09.01:negative",
+      "criterion": "AC-P0-D2-09.01",
+      "requirement": "GOV-09.01",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-09.02:positive",
+      "criterion": "AC-P0-D2-09.02",
+      "requirement": "GOV-09.02",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-09.02:negative",
+      "criterion": "AC-P0-D2-09.02",
+      "requirement": "GOV-09.02",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-09.08:positive",
+      "criterion": "AC-P0-D2-09.08",
+      "requirement": "GOV-09.08",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-09.08:negative",
+      "criterion": "AC-P0-D2-09.08",
+      "requirement": "GOV-09.08",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-09.15:positive",
+      "criterion": "AC-P0-D2-09.15",
+      "requirement": "GOV-09.15",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-09.15:negative",
+      "criterion": "AC-P0-D2-09.15",
+      "requirement": "GOV-09.15",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-09.25:positive",
+      "criterion": "AC-P0-D2-09.25",
+      "requirement": "GOV-09.25",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-09.25:negative",
+      "criterion": "AC-P0-D2-09.25",
+      "requirement": "GOV-09.25",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-09.26:positive",
+      "criterion": "AC-P0-D2-09.26",
+      "requirement": "GOV-09.26",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-09.26:negative",
+      "criterion": "AC-P0-D2-09.26",
+      "requirement": "GOV-09.26",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-09.28:positive",
+      "criterion": "AC-P0-D2-09.28",
+      "requirement": "GOV-09.28",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-09.28:negative",
+      "criterion": "AC-P0-D2-09.28",
+      "requirement": "GOV-09.28",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-09.29:positive",
+      "criterion": "AC-P0-D2-09.29",
+      "requirement": "GOV-09.29",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-09.29:negative",
+      "criterion": "AC-P0-D2-09.29",
+      "requirement": "GOV-09.29",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-09.32:positive",
+      "criterion": "AC-P0-D2-09.32",
+      "requirement": "GOV-09.32",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-09.32:negative",
+      "criterion": "AC-P0-D2-09.32",
+      "requirement": "GOV-09.32",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-09.35:positive",
+      "criterion": "AC-P0-D2-09.35",
+      "requirement": "GOV-09.35",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-09.35:negative",
+      "criterion": "AC-P0-D2-09.35",
+      "requirement": "GOV-09.35",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-09.38:positive",
+      "criterion": "AC-P0-D2-09.38",
+      "requirement": "GOV-09.38",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-09.38:negative",
+      "criterion": "AC-P0-D2-09.38",
+      "requirement": "GOV-09.38",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-09.39:positive",
+      "criterion": "AC-P0-D2-09.39",
+      "requirement": "GOV-09.39",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-09.39:negative",
+      "criterion": "AC-P0-D2-09.39",
+      "requirement": "GOV-09.39",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-09.40:positive",
+      "criterion": "AC-P0-D2-09.40",
+      "requirement": "GOV-09.40",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-09.40:negative",
+      "criterion": "AC-P0-D2-09.40",
+      "requirement": "GOV-09.40",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-09.41:positive",
+      "criterion": "AC-P0-D2-09.41",
+      "requirement": "GOV-09.41",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-09.41:negative",
+      "criterion": "AC-P0-D2-09.41",
+      "requirement": "GOV-09.41",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-09.42:positive",
+      "criterion": "AC-P0-D2-09.42",
+      "requirement": "GOV-09.42",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-09.42:negative",
+      "criterion": "AC-P0-D2-09.42",
+      "requirement": "GOV-09.42",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-09.43:positive",
+      "criterion": "AC-P0-D2-09.43",
+      "requirement": "GOV-09.43",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-09.43:negative",
+      "criterion": "AC-P0-D2-09.43",
+      "requirement": "GOV-09.43",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-09.46:positive",
+      "criterion": "AC-P0-D2-09.46",
+      "requirement": "GOV-09.46",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-09.46:negative",
+      "criterion": "AC-P0-D2-09.46",
+      "requirement": "GOV-09.46",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-09.48:positive",
+      "criterion": "AC-P0-D2-09.48",
+      "requirement": "GOV-09.48",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-09.48:negative",
+      "criterion": "AC-P0-D2-09.48",
+      "requirement": "GOV-09.48",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-10.03:positive",
+      "criterion": "AC-P0-D2-10.03",
+      "requirement": "GOV-10.03",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-10.03:negative",
+      "criterion": "AC-P0-D2-10.03",
+      "requirement": "GOV-10.03",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-10.05:positive",
+      "criterion": "AC-P0-D2-10.05",
+      "requirement": "GOV-10.05",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-10.05:negative",
+      "criterion": "AC-P0-D2-10.05",
+      "requirement": "GOV-10.05",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-10.06:positive",
+      "criterion": "AC-P0-D2-10.06",
+      "requirement": "GOV-10.06",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-10.06:negative",
+      "criterion": "AC-P0-D2-10.06",
+      "requirement": "GOV-10.06",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-10.07:positive",
+      "criterion": "AC-P0-D2-10.07",
+      "requirement": "GOV-10.07",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-10.07:negative",
+      "criterion": "AC-P0-D2-10.07",
+      "requirement": "GOV-10.07",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-10.08:positive",
+      "criterion": "AC-P0-D2-10.08",
+      "requirement": "GOV-10.08",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-10.08:negative",
+      "criterion": "AC-P0-D2-10.08",
+      "requirement": "GOV-10.08",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-10.17:positive",
+      "criterion": "AC-P0-D2-10.17",
+      "requirement": "GOV-10.17",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-10.17:negative",
+      "criterion": "AC-P0-D2-10.17",
+      "requirement": "GOV-10.17",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-10.20:positive",
+      "criterion": "AC-P0-D2-10.20",
+      "requirement": "GOV-10.20",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-10.20:negative",
+      "criterion": "AC-P0-D2-10.20",
+      "requirement": "GOV-10.20",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-10.23:positive",
+      "criterion": "AC-P0-D2-10.23",
+      "requirement": "GOV-10.23",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-10.23:negative",
+      "criterion": "AC-P0-D2-10.23",
+      "requirement": "GOV-10.23",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-10.28:positive",
+      "criterion": "AC-P0-D2-10.28",
+      "requirement": "GOV-10.28",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-10.28:negative",
+      "criterion": "AC-P0-D2-10.28",
+      "requirement": "GOV-10.28",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-10.33:positive",
+      "criterion": "AC-P0-D2-10.33",
+      "requirement": "GOV-10.33",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-10.33:negative",
+      "criterion": "AC-P0-D2-10.33",
+      "requirement": "GOV-10.33",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-10.34:positive",
+      "criterion": "AC-P0-D2-10.34",
+      "requirement": "GOV-10.34",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-10.34:negative",
+      "criterion": "AC-P0-D2-10.34",
+      "requirement": "GOV-10.34",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-10.36:positive",
+      "criterion": "AC-P0-D2-10.36",
+      "requirement": "GOV-10.36",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-10.36:negative",
+      "criterion": "AC-P0-D2-10.36",
+      "requirement": "GOV-10.36",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-10.37:positive",
+      "criterion": "AC-P0-D2-10.37",
+      "requirement": "GOV-10.37",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-10.37:negative",
+      "criterion": "AC-P0-D2-10.37",
+      "requirement": "GOV-10.37",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-10.38:positive",
+      "criterion": "AC-P0-D2-10.38",
+      "requirement": "GOV-10.38",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-10.38:negative",
+      "criterion": "AC-P0-D2-10.38",
+      "requirement": "GOV-10.38",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-10.40:positive",
+      "criterion": "AC-P0-D2-10.40",
+      "requirement": "GOV-10.40",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-10.40:negative",
+      "criterion": "AC-P0-D2-10.40",
+      "requirement": "GOV-10.40",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-11.01:positive",
+      "criterion": "AC-P0-D2-11.01",
+      "requirement": "GOV-11.01",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-11.01:negative",
+      "criterion": "AC-P0-D2-11.01",
+      "requirement": "GOV-11.01",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-11.31:positive",
+      "criterion": "AC-P0-D2-11.31",
+      "requirement": "GOV-11.31",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-11.31:negative",
+      "criterion": "AC-P0-D2-11.31",
+      "requirement": "GOV-11.31",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-11.41:positive",
+      "criterion": "AC-P0-D2-11.41",
+      "requirement": "GOV-11.41",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-11.41:negative",
+      "criterion": "AC-P0-D2-11.41",
+      "requirement": "GOV-11.41",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-11.44:positive",
+      "criterion": "AC-P0-D2-11.44",
+      "requirement": "GOV-11.44",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-11.44:negative",
+      "criterion": "AC-P0-D2-11.44",
+      "requirement": "GOV-11.44",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-11.48:positive",
+      "criterion": "AC-P0-D2-11.48",
+      "requirement": "GOV-11.48",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-11.48:negative",
+      "criterion": "AC-P0-D2-11.48",
+      "requirement": "GOV-11.48",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-12.01:positive",
+      "criterion": "AC-P0-D2-12.01",
+      "requirement": "GOV-12.01",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-12.01:negative",
+      "criterion": "AC-P0-D2-12.01",
+      "requirement": "GOV-12.01",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-12.02:positive",
+      "criterion": "AC-P0-D2-12.02",
+      "requirement": "GOV-12.02",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-12.02:negative",
+      "criterion": "AC-P0-D2-12.02",
+      "requirement": "GOV-12.02",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-12.04:positive",
+      "criterion": "AC-P0-D2-12.04",
+      "requirement": "GOV-12.04",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-12.04:negative",
+      "criterion": "AC-P0-D2-12.04",
+      "requirement": "GOV-12.04",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-12.05:positive",
+      "criterion": "AC-P0-D2-12.05",
+      "requirement": "GOV-12.05",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-12.05:negative",
+      "criterion": "AC-P0-D2-12.05",
+      "requirement": "GOV-12.05",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-12.06:positive",
+      "criterion": "AC-P0-D2-12.06",
+      "requirement": "GOV-12.06",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-12.06:negative",
+      "criterion": "AC-P0-D2-12.06",
+      "requirement": "GOV-12.06",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-12.07:positive",
+      "criterion": "AC-P0-D2-12.07",
+      "requirement": "GOV-12.07",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-12.07:negative",
+      "criterion": "AC-P0-D2-12.07",
+      "requirement": "GOV-12.07",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-12.08:positive",
+      "criterion": "AC-P0-D2-12.08",
+      "requirement": "GOV-12.08",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-12.08:negative",
+      "criterion": "AC-P0-D2-12.08",
+      "requirement": "GOV-12.08",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-12.12:positive",
+      "criterion": "AC-P0-D2-12.12",
+      "requirement": "GOV-12.12",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-12.12:negative",
+      "criterion": "AC-P0-D2-12.12",
+      "requirement": "GOV-12.12",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-12.16:positive",
+      "criterion": "AC-P0-D2-12.16",
+      "requirement": "GOV-12.16",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-12.16:negative",
+      "criterion": "AC-P0-D2-12.16",
+      "requirement": "GOV-12.16",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-12.17:positive",
+      "criterion": "AC-P0-D2-12.17",
+      "requirement": "GOV-12.17",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-12.17:negative",
+      "criterion": "AC-P0-D2-12.17",
+      "requirement": "GOV-12.17",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-12.24:positive",
+      "criterion": "AC-P0-D2-12.24",
+      "requirement": "GOV-12.24",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-12.24:negative",
+      "criterion": "AC-P0-D2-12.24",
+      "requirement": "GOV-12.24",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-12.25:positive",
+      "criterion": "AC-P0-D2-12.25",
+      "requirement": "GOV-12.25",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-12.25:negative",
+      "criterion": "AC-P0-D2-12.25",
+      "requirement": "GOV-12.25",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-12.26:positive",
+      "criterion": "AC-P0-D2-12.26",
+      "requirement": "GOV-12.26",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-12.26:negative",
+      "criterion": "AC-P0-D2-12.26",
+      "requirement": "GOV-12.26",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-12.27:positive",
+      "criterion": "AC-P0-D2-12.27",
+      "requirement": "GOV-12.27",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-12.27:negative",
+      "criterion": "AC-P0-D2-12.27",
+      "requirement": "GOV-12.27",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-12.28:positive",
+      "criterion": "AC-P0-D2-12.28",
+      "requirement": "GOV-12.28",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-12.28:negative",
+      "criterion": "AC-P0-D2-12.28",
+      "requirement": "GOV-12.28",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-12.29:positive",
+      "criterion": "AC-P0-D2-12.29",
+      "requirement": "GOV-12.29",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-12.29:negative",
+      "criterion": "AC-P0-D2-12.29",
+      "requirement": "GOV-12.29",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-12.30:positive",
+      "criterion": "AC-P0-D2-12.30",
+      "requirement": "GOV-12.30",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-12.30:negative",
+      "criterion": "AC-P0-D2-12.30",
+      "requirement": "GOV-12.30",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-12.32:positive",
+      "criterion": "AC-P0-D2-12.32",
+      "requirement": "GOV-12.32",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-12.32:negative",
+      "criterion": "AC-P0-D2-12.32",
+      "requirement": "GOV-12.32",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-12.41:positive",
+      "criterion": "AC-P0-D2-12.41",
+      "requirement": "GOV-12.41",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-12.41:negative",
+      "criterion": "AC-P0-D2-12.41",
+      "requirement": "GOV-12.41",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-12.43:positive",
+      "criterion": "AC-P0-D2-12.43",
+      "requirement": "GOV-12.43",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-12.43:negative",
+      "criterion": "AC-P0-D2-12.43",
+      "requirement": "GOV-12.43",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-12.45:positive",
+      "criterion": "AC-P0-D2-12.45",
+      "requirement": "GOV-12.45",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-12.45:negative",
+      "criterion": "AC-P0-D2-12.45",
+      "requirement": "GOV-12.45",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-12.47:positive",
+      "criterion": "AC-P0-D2-12.47",
+      "requirement": "GOV-12.47",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-12.47:negative",
+      "criterion": "AC-P0-D2-12.47",
+      "requirement": "GOV-12.47",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-12.48:positive",
+      "criterion": "AC-P0-D2-12.48",
+      "requirement": "GOV-12.48",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-12.48:negative",
+      "criterion": "AC-P0-D2-12.48",
+      "requirement": "GOV-12.48",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-13.01:positive",
+      "criterion": "AC-P0-D2-13.01",
+      "requirement": "GOV-13.01",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-13.01:negative",
+      "criterion": "AC-P0-D2-13.01",
+      "requirement": "GOV-13.01",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-13.22:positive",
+      "criterion": "AC-P0-D2-13.22",
+      "requirement": "GOV-13.22",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-13.22:negative",
+      "criterion": "AC-P0-D2-13.22",
+      "requirement": "GOV-13.22",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-13.23:positive",
+      "criterion": "AC-P0-D2-13.23",
+      "requirement": "GOV-13.23",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-13.23:negative",
+      "criterion": "AC-P0-D2-13.23",
+      "requirement": "GOV-13.23",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-13.26:positive",
+      "criterion": "AC-P0-D2-13.26",
+      "requirement": "GOV-13.26",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-13.26:negative",
+      "criterion": "AC-P0-D2-13.26",
+      "requirement": "GOV-13.26",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-13.31:positive",
+      "criterion": "AC-P0-D2-13.31",
+      "requirement": "GOV-13.31",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-13.31:negative",
+      "criterion": "AC-P0-D2-13.31",
+      "requirement": "GOV-13.31",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-13.34:positive",
+      "criterion": "AC-P0-D2-13.34",
+      "requirement": "GOV-13.34",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-13.34:negative",
+      "criterion": "AC-P0-D2-13.34",
+      "requirement": "GOV-13.34",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-13.39:positive",
+      "criterion": "AC-P0-D2-13.39",
+      "requirement": "GOV-13.39",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-13.39:negative",
+      "criterion": "AC-P0-D2-13.39",
+      "requirement": "GOV-13.39",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-13.46:positive",
+      "criterion": "AC-P0-D2-13.46",
+      "requirement": "GOV-13.46",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-13.46:negative",
+      "criterion": "AC-P0-D2-13.46",
+      "requirement": "GOV-13.46",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-13.47:positive",
+      "criterion": "AC-P0-D2-13.47",
+      "requirement": "GOV-13.47",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-13.47:negative",
+      "criterion": "AC-P0-D2-13.47",
+      "requirement": "GOV-13.47",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-13.48:positive",
+      "criterion": "AC-P0-D2-13.48",
+      "requirement": "GOV-13.48",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-13.48:negative",
+      "criterion": "AC-P0-D2-13.48",
+      "requirement": "GOV-13.48",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-14.01:positive",
+      "criterion": "AC-P0-D2-14.01",
+      "requirement": "GOV-14.01",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-14.01:negative",
+      "criterion": "AC-P0-D2-14.01",
+      "requirement": "GOV-14.01",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-14.06:positive",
+      "criterion": "AC-P0-D2-14.06",
+      "requirement": "GOV-14.06",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-14.06:negative",
+      "criterion": "AC-P0-D2-14.06",
+      "requirement": "GOV-14.06",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-14.17:positive",
+      "criterion": "AC-P0-D2-14.17",
+      "requirement": "GOV-14.17",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-14.17:negative",
+      "criterion": "AC-P0-D2-14.17",
+      "requirement": "GOV-14.17",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-14.18:positive",
+      "criterion": "AC-P0-D2-14.18",
+      "requirement": "GOV-14.18",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-14.18:negative",
+      "criterion": "AC-P0-D2-14.18",
+      "requirement": "GOV-14.18",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-14.19:positive",
+      "criterion": "AC-P0-D2-14.19",
+      "requirement": "GOV-14.19",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-14.19:negative",
+      "criterion": "AC-P0-D2-14.19",
+      "requirement": "GOV-14.19",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-14.20:positive",
+      "criterion": "AC-P0-D2-14.20",
+      "requirement": "GOV-14.20",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-14.20:negative",
+      "criterion": "AC-P0-D2-14.20",
+      "requirement": "GOV-14.20",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-14.22:positive",
+      "criterion": "AC-P0-D2-14.22",
+      "requirement": "GOV-14.22",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-14.22:negative",
+      "criterion": "AC-P0-D2-14.22",
+      "requirement": "GOV-14.22",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-14.23:positive",
+      "criterion": "AC-P0-D2-14.23",
+      "requirement": "GOV-14.23",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-14.23:negative",
+      "criterion": "AC-P0-D2-14.23",
+      "requirement": "GOV-14.23",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-14.24:positive",
+      "criterion": "AC-P0-D2-14.24",
+      "requirement": "GOV-14.24",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-14.24:negative",
+      "criterion": "AC-P0-D2-14.24",
+      "requirement": "GOV-14.24",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-14.34:positive",
+      "criterion": "AC-P0-D2-14.34",
+      "requirement": "GOV-14.34",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-14.34:negative",
+      "criterion": "AC-P0-D2-14.34",
+      "requirement": "GOV-14.34",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-14.40:positive",
+      "criterion": "AC-P0-D2-14.40",
+      "requirement": "GOV-14.40",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-14.40:negative",
+      "criterion": "AC-P0-D2-14.40",
+      "requirement": "GOV-14.40",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-14.41:positive",
+      "criterion": "AC-P0-D2-14.41",
+      "requirement": "GOV-14.41",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-14.41:negative",
+      "criterion": "AC-P0-D2-14.41",
+      "requirement": "GOV-14.41",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-14.42:positive",
+      "criterion": "AC-P0-D2-14.42",
+      "requirement": "GOV-14.42",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-14.42:negative",
+      "criterion": "AC-P0-D2-14.42",
+      "requirement": "GOV-14.42",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-14.47:positive",
+      "criterion": "AC-P0-D2-14.47",
+      "requirement": "GOV-14.47",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-14.47:negative",
+      "criterion": "AC-P0-D2-14.47",
+      "requirement": "GOV-14.47",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-14.48:positive",
+      "criterion": "AC-P0-D2-14.48",
+      "requirement": "GOV-14.48",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-14.48:negative",
+      "criterion": "AC-P0-D2-14.48",
+      "requirement": "GOV-14.48",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-15.01:positive",
+      "criterion": "AC-P0-D2-15.01",
+      "requirement": "GOV-15.01",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-15.01:negative",
+      "criterion": "AC-P0-D2-15.01",
+      "requirement": "GOV-15.01",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-15.08:positive",
+      "criterion": "AC-P0-D2-15.08",
+      "requirement": "GOV-15.08",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-15.08:negative",
+      "criterion": "AC-P0-D2-15.08",
+      "requirement": "GOV-15.08",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-15.10:positive",
+      "criterion": "AC-P0-D2-15.10",
+      "requirement": "GOV-15.10",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-15.10:negative",
+      "criterion": "AC-P0-D2-15.10",
+      "requirement": "GOV-15.10",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-15.24:positive",
+      "criterion": "AC-P0-D2-15.24",
+      "requirement": "GOV-15.24",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-15.24:negative",
+      "criterion": "AC-P0-D2-15.24",
+      "requirement": "GOV-15.24",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-15.25:positive",
+      "criterion": "AC-P0-D2-15.25",
+      "requirement": "GOV-15.25",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-15.25:negative",
+      "criterion": "AC-P0-D2-15.25",
+      "requirement": "GOV-15.25",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-15.27:positive",
+      "criterion": "AC-P0-D2-15.27",
+      "requirement": "GOV-15.27",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-15.27:negative",
+      "criterion": "AC-P0-D2-15.27",
+      "requirement": "GOV-15.27",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-15.31:positive",
+      "criterion": "AC-P0-D2-15.31",
+      "requirement": "GOV-15.31",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-15.31:negative",
+      "criterion": "AC-P0-D2-15.31",
+      "requirement": "GOV-15.31",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-15.32:positive",
+      "criterion": "AC-P0-D2-15.32",
+      "requirement": "GOV-15.32",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-15.32:negative",
+      "criterion": "AC-P0-D2-15.32",
+      "requirement": "GOV-15.32",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-15.39:positive",
+      "criterion": "AC-P0-D2-15.39",
+      "requirement": "GOV-15.39",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-15.39:negative",
+      "criterion": "AC-P0-D2-15.39",
+      "requirement": "GOV-15.39",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-15.41:positive",
+      "criterion": "AC-P0-D2-15.41",
+      "requirement": "GOV-15.41",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-15.41:negative",
+      "criterion": "AC-P0-D2-15.41",
+      "requirement": "GOV-15.41",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-15.43:positive",
+      "criterion": "AC-P0-D2-15.43",
+      "requirement": "GOV-15.43",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-15.43:negative",
+      "criterion": "AC-P0-D2-15.43",
+      "requirement": "GOV-15.43",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-15.44:positive",
+      "criterion": "AC-P0-D2-15.44",
+      "requirement": "GOV-15.44",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-15.44:negative",
+      "criterion": "AC-P0-D2-15.44",
+      "requirement": "GOV-15.44",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-15.46:positive",
+      "criterion": "AC-P0-D2-15.46",
+      "requirement": "GOV-15.46",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-15.46:negative",
+      "criterion": "AC-P0-D2-15.46",
+      "requirement": "GOV-15.46",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-15.47:positive",
+      "criterion": "AC-P0-D2-15.47",
+      "requirement": "GOV-15.47",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-15.47:negative",
+      "criterion": "AC-P0-D2-15.47",
+      "requirement": "GOV-15.47",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-15.48:positive",
+      "criterion": "AC-P0-D2-15.48",
+      "requirement": "GOV-15.48",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-15.48:negative",
+      "criterion": "AC-P0-D2-15.48",
+      "requirement": "GOV-15.48",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-15.50:positive",
+      "criterion": "AC-P0-D2-15.50",
+      "requirement": "GOV-15.50",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-15.50:negative",
+      "criterion": "AC-P0-D2-15.50",
+      "requirement": "GOV-15.50",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-15.51:positive",
+      "criterion": "AC-P0-D2-15.51",
+      "requirement": "GOV-15.51",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-15.51:negative",
+      "criterion": "AC-P0-D2-15.51",
+      "requirement": "GOV-15.51",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-15.54:positive",
+      "criterion": "AC-P0-D2-15.54",
+      "requirement": "GOV-15.54",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-15.54:negative",
+      "criterion": "AC-P0-D2-15.54",
+      "requirement": "GOV-15.54",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-15.55:positive",
+      "criterion": "AC-P0-D2-15.55",
+      "requirement": "GOV-15.55",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-15.55:negative",
+      "criterion": "AC-P0-D2-15.55",
+      "requirement": "GOV-15.55",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-15.56:positive",
+      "criterion": "AC-P0-D2-15.56",
+      "requirement": "GOV-15.56",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-15.56:negative",
+      "criterion": "AC-P0-D2-15.56",
+      "requirement": "GOV-15.56",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-16.15:positive",
+      "criterion": "AC-P0-D2-16.15",
+      "requirement": "GOV-16.15",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-16.15:negative",
+      "criterion": "AC-P0-D2-16.15",
+      "requirement": "GOV-16.15",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-16.18:positive",
+      "criterion": "AC-P0-D2-16.18",
+      "requirement": "GOV-16.18",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-16.18:negative",
+      "criterion": "AC-P0-D2-16.18",
+      "requirement": "GOV-16.18",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-16.19:positive",
+      "criterion": "AC-P0-D2-16.19",
+      "requirement": "GOV-16.19",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-16.19:negative",
+      "criterion": "AC-P0-D2-16.19",
+      "requirement": "GOV-16.19",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-16.22:positive",
+      "criterion": "AC-P0-D2-16.22",
+      "requirement": "GOV-16.22",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-16.22:negative",
+      "criterion": "AC-P0-D2-16.22",
+      "requirement": "GOV-16.22",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-16.23:positive",
+      "criterion": "AC-P0-D2-16.23",
+      "requirement": "GOV-16.23",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-16.23:negative",
+      "criterion": "AC-P0-D2-16.23",
+      "requirement": "GOV-16.23",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-16.24:positive",
+      "criterion": "AC-P0-D2-16.24",
+      "requirement": "GOV-16.24",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-16.24:negative",
+      "criterion": "AC-P0-D2-16.24",
+      "requirement": "GOV-16.24",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-16.26:positive",
+      "criterion": "AC-P0-D2-16.26",
+      "requirement": "GOV-16.26",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-16.26:negative",
+      "criterion": "AC-P0-D2-16.26",
+      "requirement": "GOV-16.26",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-16.27:positive",
+      "criterion": "AC-P0-D2-16.27",
+      "requirement": "GOV-16.27",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-16.27:negative",
+      "criterion": "AC-P0-D2-16.27",
+      "requirement": "GOV-16.27",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-16.29:positive",
+      "criterion": "AC-P0-D2-16.29",
+      "requirement": "GOV-16.29",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-16.29:negative",
+      "criterion": "AC-P0-D2-16.29",
+      "requirement": "GOV-16.29",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-16.43:positive",
+      "criterion": "AC-P0-D2-16.43",
+      "requirement": "GOV-16.43",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-16.43:negative",
+      "criterion": "AC-P0-D2-16.43",
+      "requirement": "GOV-16.43",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-16.45:positive",
+      "criterion": "AC-P0-D2-16.45",
+      "requirement": "GOV-16.45",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-16.45:negative",
+      "criterion": "AC-P0-D2-16.45",
+      "requirement": "GOV-16.45",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-16.46:positive",
+      "criterion": "AC-P0-D2-16.46",
+      "requirement": "GOV-16.46",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-16.46:negative",
+      "criterion": "AC-P0-D2-16.46",
+      "requirement": "GOV-16.46",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-16.49:positive",
+      "criterion": "AC-P0-D2-16.49",
+      "requirement": "GOV-16.49",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-16.49:negative",
+      "criterion": "AC-P0-D2-16.49",
+      "requirement": "GOV-16.49",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-16.50:positive",
+      "criterion": "AC-P0-D2-16.50",
+      "requirement": "GOV-16.50",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-16.50:negative",
+      "criterion": "AC-P0-D2-16.50",
+      "requirement": "GOV-16.50",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-16.53:positive",
+      "criterion": "AC-P0-D2-16.53",
+      "requirement": "GOV-16.53",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-16.53:negative",
+      "criterion": "AC-P0-D2-16.53",
+      "requirement": "GOV-16.53",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-16.56:positive",
+      "criterion": "AC-P0-D2-16.56",
+      "requirement": "GOV-16.56",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-16.56:negative",
+      "criterion": "AC-P0-D2-16.56",
+      "requirement": "GOV-16.56",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-EXT-002.04:positive",
+      "criterion": "AC-P0-D2-EXT-002.04",
+      "requirement": "EXT-002.04",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-EXT-002.04:negative",
+      "criterion": "AC-P0-D2-EXT-002.04",
+      "requirement": "EXT-002.04",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-EXT-002.06:positive",
+      "criterion": "AC-P0-D2-EXT-002.06",
+      "requirement": "EXT-002.06",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-EXT-002.06:negative",
+      "criterion": "AC-P0-D2-EXT-002.06",
+      "requirement": "EXT-002.06",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-EXT-002.07:positive",
+      "criterion": "AC-P0-D2-EXT-002.07",
+      "requirement": "EXT-002.07",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-EXT-002.07:negative",
+      "criterion": "AC-P0-D2-EXT-002.07",
+      "requirement": "EXT-002.07",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-EXT-002.19:positive",
+      "criterion": "AC-P0-D2-EXT-002.19",
+      "requirement": "EXT-002.19",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-EXT-002.19:negative",
+      "criterion": "AC-P0-D2-EXT-002.19",
+      "requirement": "EXT-002.19",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-EXT-002.22:positive",
+      "criterion": "AC-P0-D2-EXT-002.22",
+      "requirement": "EXT-002.22",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-EXT-002.22:negative",
+      "criterion": "AC-P0-D2-EXT-002.22",
+      "requirement": "EXT-002.22",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-EXT-002.29:positive",
+      "criterion": "AC-P0-D2-EXT-002.29",
+      "requirement": "EXT-002.29",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-EXT-002.29:negative",
+      "criterion": "AC-P0-D2-EXT-002.29",
+      "requirement": "EXT-002.29",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-EXT-002.30:positive",
+      "criterion": "AC-P0-D2-EXT-002.30",
+      "requirement": "EXT-002.30",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-EXT-002.30:negative",
+      "criterion": "AC-P0-D2-EXT-002.30",
+      "requirement": "EXT-002.30",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-EXT-002.31:positive",
+      "criterion": "AC-P0-D2-EXT-002.31",
+      "requirement": "EXT-002.31",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-EXT-002.31:negative",
+      "criterion": "AC-P0-D2-EXT-002.31",
+      "requirement": "EXT-002.31",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-EXT-002.32:positive",
+      "criterion": "AC-P0-D2-EXT-002.32",
+      "requirement": "EXT-002.32",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-EXT-002.32:negative",
+      "criterion": "AC-P0-D2-EXT-002.32",
+      "requirement": "EXT-002.32",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-17.01:positive",
+      "criterion": "AC-P0-D2-17.01",
+      "requirement": "GOV-17.01",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-17.01:negative",
+      "criterion": "AC-P0-D2-17.01",
+      "requirement": "GOV-17.01",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-17.02:positive",
+      "criterion": "AC-P0-D2-17.02",
+      "requirement": "GOV-17.02",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-17.02:negative",
+      "criterion": "AC-P0-D2-17.02",
+      "requirement": "GOV-17.02",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-17.04:positive",
+      "criterion": "AC-P0-D2-17.04",
+      "requirement": "GOV-17.04",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-17.04:negative",
+      "criterion": "AC-P0-D2-17.04",
+      "requirement": "GOV-17.04",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-17.05:positive",
+      "criterion": "AC-P0-D2-17.05",
+      "requirement": "GOV-17.05",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-17.05:negative",
+      "criterion": "AC-P0-D2-17.05",
+      "requirement": "GOV-17.05",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-17.07:positive",
+      "criterion": "AC-P0-D2-17.07",
+      "requirement": "GOV-17.07",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-17.07:negative",
+      "criterion": "AC-P0-D2-17.07",
+      "requirement": "GOV-17.07",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-17.10:positive",
+      "criterion": "AC-P0-D2-17.10",
+      "requirement": "GOV-17.10",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-17.10:negative",
+      "criterion": "AC-P0-D2-17.10",
+      "requirement": "GOV-17.10",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-17.13:positive",
+      "criterion": "AC-P0-D2-17.13",
+      "requirement": "GOV-17.13",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-17.13:negative",
+      "criterion": "AC-P0-D2-17.13",
+      "requirement": "GOV-17.13",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-17.14:positive",
+      "criterion": "AC-P0-D2-17.14",
+      "requirement": "GOV-17.14",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-17.14:negative",
+      "criterion": "AC-P0-D2-17.14",
+      "requirement": "GOV-17.14",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-17.15:positive",
+      "criterion": "AC-P0-D2-17.15",
+      "requirement": "GOV-17.15",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-17.15:negative",
+      "criterion": "AC-P0-D2-17.15",
+      "requirement": "GOV-17.15",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-17.21:positive",
+      "criterion": "AC-P0-D2-17.21",
+      "requirement": "GOV-17.21",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-17.21:negative",
+      "criterion": "AC-P0-D2-17.21",
+      "requirement": "GOV-17.21",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-17.36:positive",
+      "criterion": "AC-P0-D2-17.36",
+      "requirement": "GOV-17.36",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-17.36:negative",
+      "criterion": "AC-P0-D2-17.36",
+      "requirement": "GOV-17.36",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-17.37:positive",
+      "criterion": "AC-P0-D2-17.37",
+      "requirement": "GOV-17.37",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-17.37:negative",
+      "criterion": "AC-P0-D2-17.37",
+      "requirement": "GOV-17.37",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-17.39:positive",
+      "criterion": "AC-P0-D2-17.39",
+      "requirement": "GOV-17.39",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-17.39:negative",
+      "criterion": "AC-P0-D2-17.39",
+      "requirement": "GOV-17.39",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-17.40:positive",
+      "criterion": "AC-P0-D2-17.40",
+      "requirement": "GOV-17.40",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-17.40:negative",
+      "criterion": "AC-P0-D2-17.40",
+      "requirement": "GOV-17.40",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-17.41:positive",
+      "criterion": "AC-P0-D2-17.41",
+      "requirement": "GOV-17.41",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-17.41:negative",
+      "criterion": "AC-P0-D2-17.41",
+      "requirement": "GOV-17.41",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-17.42:positive",
+      "criterion": "AC-P0-D2-17.42",
+      "requirement": "GOV-17.42",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-17.42:negative",
+      "criterion": "AC-P0-D2-17.42",
+      "requirement": "GOV-17.42",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-17.43:positive",
+      "criterion": "AC-P0-D2-17.43",
+      "requirement": "GOV-17.43",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-17.43:negative",
+      "criterion": "AC-P0-D2-17.43",
+      "requirement": "GOV-17.43",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-17.44:positive",
+      "criterion": "AC-P0-D2-17.44",
+      "requirement": "GOV-17.44",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-17.44:negative",
+      "criterion": "AC-P0-D2-17.44",
+      "requirement": "GOV-17.44",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-17.46:positive",
+      "criterion": "AC-P0-D2-17.46",
+      "requirement": "GOV-17.46",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-17.46:negative",
+      "criterion": "AC-P0-D2-17.46",
+      "requirement": "GOV-17.46",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-17.47:positive",
+      "criterion": "AC-P0-D2-17.47",
+      "requirement": "GOV-17.47",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-17.47:negative",
+      "criterion": "AC-P0-D2-17.47",
+      "requirement": "GOV-17.47",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-17.48:positive",
+      "criterion": "AC-P0-D2-17.48",
+      "requirement": "GOV-17.48",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-17.48:negative",
+      "criterion": "AC-P0-D2-17.48",
+      "requirement": "GOV-17.48",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-18.01:positive",
+      "criterion": "AC-P0-D2-18.01",
+      "requirement": "GOV-18.01",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-18.01:negative",
+      "criterion": "AC-P0-D2-18.01",
+      "requirement": "GOV-18.01",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-18.02:positive",
+      "criterion": "AC-P0-D2-18.02",
+      "requirement": "GOV-18.02",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-18.02:negative",
+      "criterion": "AC-P0-D2-18.02",
+      "requirement": "GOV-18.02",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-18.04:positive",
+      "criterion": "AC-P0-D2-18.04",
+      "requirement": "GOV-18.04",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-18.04:negative",
+      "criterion": "AC-P0-D2-18.04",
+      "requirement": "GOV-18.04",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-18.06:positive",
+      "criterion": "AC-P0-D2-18.06",
+      "requirement": "GOV-18.06",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-18.06:negative",
+      "criterion": "AC-P0-D2-18.06",
+      "requirement": "GOV-18.06",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-18.07:positive",
+      "criterion": "AC-P0-D2-18.07",
+      "requirement": "GOV-18.07",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-18.07:negative",
+      "criterion": "AC-P0-D2-18.07",
+      "requirement": "GOV-18.07",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-18.08:positive",
+      "criterion": "AC-P0-D2-18.08",
+      "requirement": "GOV-18.08",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-18.08:negative",
+      "criterion": "AC-P0-D2-18.08",
+      "requirement": "GOV-18.08",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-18.09:positive",
+      "criterion": "AC-P0-D2-18.09",
+      "requirement": "GOV-18.09",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-18.09:negative",
+      "criterion": "AC-P0-D2-18.09",
+      "requirement": "GOV-18.09",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-18.10:positive",
+      "criterion": "AC-P0-D2-18.10",
+      "requirement": "GOV-18.10",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-18.10:negative",
+      "criterion": "AC-P0-D2-18.10",
+      "requirement": "GOV-18.10",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-18.14:positive",
+      "criterion": "AC-P0-D2-18.14",
+      "requirement": "GOV-18.14",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-18.14:negative",
+      "criterion": "AC-P0-D2-18.14",
+      "requirement": "GOV-18.14",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-18.16:positive",
+      "criterion": "AC-P0-D2-18.16",
+      "requirement": "GOV-18.16",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-18.16:negative",
+      "criterion": "AC-P0-D2-18.16",
+      "requirement": "GOV-18.16",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-18.17:positive",
+      "criterion": "AC-P0-D2-18.17",
+      "requirement": "GOV-18.17",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-18.17:negative",
+      "criterion": "AC-P0-D2-18.17",
+      "requirement": "GOV-18.17",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-18.19:positive",
+      "criterion": "AC-P0-D2-18.19",
+      "requirement": "GOV-18.19",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-18.19:negative",
+      "criterion": "AC-P0-D2-18.19",
+      "requirement": "GOV-18.19",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-18.20:positive",
+      "criterion": "AC-P0-D2-18.20",
+      "requirement": "GOV-18.20",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-18.20:negative",
+      "criterion": "AC-P0-D2-18.20",
+      "requirement": "GOV-18.20",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-18.23:positive",
+      "criterion": "AC-P0-D2-18.23",
+      "requirement": "GOV-18.23",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-18.23:negative",
+      "criterion": "AC-P0-D2-18.23",
+      "requirement": "GOV-18.23",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-18.24:positive",
+      "criterion": "AC-P0-D2-18.24",
+      "requirement": "GOV-18.24",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-18.24:negative",
+      "criterion": "AC-P0-D2-18.24",
+      "requirement": "GOV-18.24",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-18.32:positive",
+      "criterion": "AC-P0-D2-18.32",
+      "requirement": "GOV-18.32",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-18.32:negative",
+      "criterion": "AC-P0-D2-18.32",
+      "requirement": "GOV-18.32",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-18.44:positive",
+      "criterion": "AC-P0-D2-18.44",
+      "requirement": "GOV-18.44",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-18.44:negative",
+      "criterion": "AC-P0-D2-18.44",
+      "requirement": "GOV-18.44",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-18.47:positive",
+      "criterion": "AC-P0-D2-18.47",
+      "requirement": "GOV-18.47",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-18.47:negative",
+      "criterion": "AC-P0-D2-18.47",
+      "requirement": "GOV-18.47",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-18.48:positive",
+      "criterion": "AC-P0-D2-18.48",
+      "requirement": "GOV-18.48",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-18.48:negative",
+      "criterion": "AC-P0-D2-18.48",
+      "requirement": "GOV-18.48",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.01:positive",
+      "criterion": "AC-P0-D2-19.01",
+      "requirement": "GOV-19.01",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.01:negative",
+      "criterion": "AC-P0-D2-19.01",
+      "requirement": "GOV-19.01",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.05:positive",
+      "criterion": "AC-P0-D2-19.05",
+      "requirement": "GOV-19.05",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.05:negative",
+      "criterion": "AC-P0-D2-19.05",
+      "requirement": "GOV-19.05",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.07:positive",
+      "criterion": "AC-P0-D2-19.07",
+      "requirement": "GOV-19.07",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.07:negative",
+      "criterion": "AC-P0-D2-19.07",
+      "requirement": "GOV-19.07",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.09:positive",
+      "criterion": "AC-P0-D2-19.09",
+      "requirement": "GOV-19.09",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.09:negative",
+      "criterion": "AC-P0-D2-19.09",
+      "requirement": "GOV-19.09",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.10:positive",
+      "criterion": "AC-P0-D2-19.10",
+      "requirement": "GOV-19.10",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.10:negative",
+      "criterion": "AC-P0-D2-19.10",
+      "requirement": "GOV-19.10",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.11:positive",
+      "criterion": "AC-P0-D2-19.11",
+      "requirement": "GOV-19.11",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.11:negative",
+      "criterion": "AC-P0-D2-19.11",
+      "requirement": "GOV-19.11",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.12:positive",
+      "criterion": "AC-P0-D2-19.12",
+      "requirement": "GOV-19.12",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.12:negative",
+      "criterion": "AC-P0-D2-19.12",
+      "requirement": "GOV-19.12",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.13:positive",
+      "criterion": "AC-P0-D2-19.13",
+      "requirement": "GOV-19.13",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.13:negative",
+      "criterion": "AC-P0-D2-19.13",
+      "requirement": "GOV-19.13",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.15:positive",
+      "criterion": "AC-P0-D2-19.15",
+      "requirement": "GOV-19.15",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.15:negative",
+      "criterion": "AC-P0-D2-19.15",
+      "requirement": "GOV-19.15",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.20:positive",
+      "criterion": "AC-P0-D2-19.20",
+      "requirement": "GOV-19.20",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.20:negative",
+      "criterion": "AC-P0-D2-19.20",
+      "requirement": "GOV-19.20",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.22:positive",
+      "criterion": "AC-P0-D2-19.22",
+      "requirement": "GOV-19.22",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.22:negative",
+      "criterion": "AC-P0-D2-19.22",
+      "requirement": "GOV-19.22",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.23:positive",
+      "criterion": "AC-P0-D2-19.23",
+      "requirement": "GOV-19.23",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.23:negative",
+      "criterion": "AC-P0-D2-19.23",
+      "requirement": "GOV-19.23",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.24:positive",
+      "criterion": "AC-P0-D2-19.24",
+      "requirement": "GOV-19.24",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.24:negative",
+      "criterion": "AC-P0-D2-19.24",
+      "requirement": "GOV-19.24",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.28:positive",
+      "criterion": "AC-P0-D2-19.28",
+      "requirement": "GOV-19.28",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.28:negative",
+      "criterion": "AC-P0-D2-19.28",
+      "requirement": "GOV-19.28",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.29:positive",
+      "criterion": "AC-P0-D2-19.29",
+      "requirement": "GOV-19.29",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.29:negative",
+      "criterion": "AC-P0-D2-19.29",
+      "requirement": "GOV-19.29",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.30:positive",
+      "criterion": "AC-P0-D2-19.30",
+      "requirement": "GOV-19.30",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.30:negative",
+      "criterion": "AC-P0-D2-19.30",
+      "requirement": "GOV-19.30",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.31:positive",
+      "criterion": "AC-P0-D2-19.31",
+      "requirement": "GOV-19.31",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.31:negative",
+      "criterion": "AC-P0-D2-19.31",
+      "requirement": "GOV-19.31",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.32:positive",
+      "criterion": "AC-P0-D2-19.32",
+      "requirement": "GOV-19.32",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.32:negative",
+      "criterion": "AC-P0-D2-19.32",
+      "requirement": "GOV-19.32",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.33:positive",
+      "criterion": "AC-P0-D2-19.33",
+      "requirement": "GOV-19.33",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.33:negative",
+      "criterion": "AC-P0-D2-19.33",
+      "requirement": "GOV-19.33",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.34:positive",
+      "criterion": "AC-P0-D2-19.34",
+      "requirement": "GOV-19.34",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.34:negative",
+      "criterion": "AC-P0-D2-19.34",
+      "requirement": "GOV-19.34",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.36:positive",
+      "criterion": "AC-P0-D2-19.36",
+      "requirement": "GOV-19.36",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.36:negative",
+      "criterion": "AC-P0-D2-19.36",
+      "requirement": "GOV-19.36",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.39:positive",
+      "criterion": "AC-P0-D2-19.39",
+      "requirement": "GOV-19.39",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.39:negative",
+      "criterion": "AC-P0-D2-19.39",
+      "requirement": "GOV-19.39",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.40:positive",
+      "criterion": "AC-P0-D2-19.40",
+      "requirement": "GOV-19.40",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.40:negative",
+      "criterion": "AC-P0-D2-19.40",
+      "requirement": "GOV-19.40",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.43:positive",
+      "criterion": "AC-P0-D2-19.43",
+      "requirement": "GOV-19.43",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.43:negative",
+      "criterion": "AC-P0-D2-19.43",
+      "requirement": "GOV-19.43",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.44:positive",
+      "criterion": "AC-P0-D2-19.44",
+      "requirement": "GOV-19.44",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.44:negative",
+      "criterion": "AC-P0-D2-19.44",
+      "requirement": "GOV-19.44",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.46:positive",
+      "criterion": "AC-P0-D2-19.46",
+      "requirement": "GOV-19.46",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.46:negative",
+      "criterion": "AC-P0-D2-19.46",
+      "requirement": "GOV-19.46",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.47:positive",
+      "criterion": "AC-P0-D2-19.47",
+      "requirement": "GOV-19.47",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.47:negative",
+      "criterion": "AC-P0-D2-19.47",
+      "requirement": "GOV-19.47",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.48:positive",
+      "criterion": "AC-P0-D2-19.48",
+      "requirement": "GOV-19.48",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-19.48:negative",
+      "criterion": "AC-P0-D2-19.48",
+      "requirement": "GOV-19.48",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.01:positive",
+      "criterion": "AC-P0-D2-20.01",
+      "requirement": "GOV-20.01",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.01:negative",
+      "criterion": "AC-P0-D2-20.01",
+      "requirement": "GOV-20.01",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.02:positive",
+      "criterion": "AC-P0-D2-20.02",
+      "requirement": "GOV-20.02",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.02:negative",
+      "criterion": "AC-P0-D2-20.02",
+      "requirement": "GOV-20.02",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.03:positive",
+      "criterion": "AC-P0-D2-20.03",
+      "requirement": "GOV-20.03",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.03:negative",
+      "criterion": "AC-P0-D2-20.03",
+      "requirement": "GOV-20.03",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.05:positive",
+      "criterion": "AC-P0-D2-20.05",
+      "requirement": "GOV-20.05",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.05:negative",
+      "criterion": "AC-P0-D2-20.05",
+      "requirement": "GOV-20.05",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.07:positive",
+      "criterion": "AC-P0-D2-20.07",
+      "requirement": "GOV-20.07",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.07:negative",
+      "criterion": "AC-P0-D2-20.07",
+      "requirement": "GOV-20.07",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.08:positive",
+      "criterion": "AC-P0-D2-20.08",
+      "requirement": "GOV-20.08",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.08:negative",
+      "criterion": "AC-P0-D2-20.08",
+      "requirement": "GOV-20.08",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.09:positive",
+      "criterion": "AC-P0-D2-20.09",
+      "requirement": "GOV-20.09",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.09:negative",
+      "criterion": "AC-P0-D2-20.09",
+      "requirement": "GOV-20.09",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.11:positive",
+      "criterion": "AC-P0-D2-20.11",
+      "requirement": "GOV-20.11",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.11:negative",
+      "criterion": "AC-P0-D2-20.11",
+      "requirement": "GOV-20.11",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.12:positive",
+      "criterion": "AC-P0-D2-20.12",
+      "requirement": "GOV-20.12",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.12:negative",
+      "criterion": "AC-P0-D2-20.12",
+      "requirement": "GOV-20.12",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.14:positive",
+      "criterion": "AC-P0-D2-20.14",
+      "requirement": "GOV-20.14",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.14:negative",
+      "criterion": "AC-P0-D2-20.14",
+      "requirement": "GOV-20.14",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.15:positive",
+      "criterion": "AC-P0-D2-20.15",
+      "requirement": "GOV-20.15",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.15:negative",
+      "criterion": "AC-P0-D2-20.15",
+      "requirement": "GOV-20.15",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.16:positive",
+      "criterion": "AC-P0-D2-20.16",
+      "requirement": "GOV-20.16",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.16:negative",
+      "criterion": "AC-P0-D2-20.16",
+      "requirement": "GOV-20.16",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.17:positive",
+      "criterion": "AC-P0-D2-20.17",
+      "requirement": "GOV-20.17",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.17:negative",
+      "criterion": "AC-P0-D2-20.17",
+      "requirement": "GOV-20.17",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.18:positive",
+      "criterion": "AC-P0-D2-20.18",
+      "requirement": "GOV-20.18",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.18:negative",
+      "criterion": "AC-P0-D2-20.18",
+      "requirement": "GOV-20.18",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.19:positive",
+      "criterion": "AC-P0-D2-20.19",
+      "requirement": "GOV-20.19",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.19:negative",
+      "criterion": "AC-P0-D2-20.19",
+      "requirement": "GOV-20.19",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.21:positive",
+      "criterion": "AC-P0-D2-20.21",
+      "requirement": "GOV-20.21",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.21:negative",
+      "criterion": "AC-P0-D2-20.21",
+      "requirement": "GOV-20.21",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.24:positive",
+      "criterion": "AC-P0-D2-20.24",
+      "requirement": "GOV-20.24",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.24:negative",
+      "criterion": "AC-P0-D2-20.24",
+      "requirement": "GOV-20.24",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.25:positive",
+      "criterion": "AC-P0-D2-20.25",
+      "requirement": "GOV-20.25",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.25:negative",
+      "criterion": "AC-P0-D2-20.25",
+      "requirement": "GOV-20.25",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.26:positive",
+      "criterion": "AC-P0-D2-20.26",
+      "requirement": "GOV-20.26",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.26:negative",
+      "criterion": "AC-P0-D2-20.26",
+      "requirement": "GOV-20.26",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.27:positive",
+      "criterion": "AC-P0-D2-20.27",
+      "requirement": "GOV-20.27",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.27:negative",
+      "criterion": "AC-P0-D2-20.27",
+      "requirement": "GOV-20.27",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.32:positive",
+      "criterion": "AC-P0-D2-20.32",
+      "requirement": "GOV-20.32",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.32:negative",
+      "criterion": "AC-P0-D2-20.32",
+      "requirement": "GOV-20.32",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.36:positive",
+      "criterion": "AC-P0-D2-20.36",
+      "requirement": "GOV-20.36",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.36:negative",
+      "criterion": "AC-P0-D2-20.36",
+      "requirement": "GOV-20.36",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.38:positive",
+      "criterion": "AC-P0-D2-20.38",
+      "requirement": "GOV-20.38",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.38:negative",
+      "criterion": "AC-P0-D2-20.38",
+      "requirement": "GOV-20.38",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.40:positive",
+      "criterion": "AC-P0-D2-20.40",
+      "requirement": "GOV-20.40",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.40:negative",
+      "criterion": "AC-P0-D2-20.40",
+      "requirement": "GOV-20.40",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.41:positive",
+      "criterion": "AC-P0-D2-20.41",
+      "requirement": "GOV-20.41",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.41:negative",
+      "criterion": "AC-P0-D2-20.41",
+      "requirement": "GOV-20.41",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.42:positive",
+      "criterion": "AC-P0-D2-20.42",
+      "requirement": "GOV-20.42",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.42:negative",
+      "criterion": "AC-P0-D2-20.42",
+      "requirement": "GOV-20.42",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.44:positive",
+      "criterion": "AC-P0-D2-20.44",
+      "requirement": "GOV-20.44",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.44:negative",
+      "criterion": "AC-P0-D2-20.44",
+      "requirement": "GOV-20.44",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.49:positive",
+      "criterion": "AC-P0-D2-20.49",
+      "requirement": "GOV-20.49",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.49:negative",
+      "criterion": "AC-P0-D2-20.49",
+      "requirement": "GOV-20.49",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.50:positive",
+      "criterion": "AC-P0-D2-20.50",
+      "requirement": "GOV-20.50",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.50:negative",
+      "criterion": "AC-P0-D2-20.50",
+      "requirement": "GOV-20.50",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.53:positive",
+      "criterion": "AC-P0-D2-20.53",
+      "requirement": "GOV-20.53",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.53:negative",
+      "criterion": "AC-P0-D2-20.53",
+      "requirement": "GOV-20.53",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.55:positive",
+      "criterion": "AC-P0-D2-20.55",
+      "requirement": "GOV-20.55",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.55:negative",
+      "criterion": "AC-P0-D2-20.55",
+      "requirement": "GOV-20.55",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.56:positive",
+      "criterion": "AC-P0-D2-20.56",
+      "requirement": "GOV-20.56",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-D2-20.56:negative",
+      "criterion": "AC-P0-D2-20.56",
+      "requirement": "GOV-20.56",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_D2_SEMANTIC_CONSOLIDATED.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-M-01.09:positive",
+      "criterion": "AC-P0-M-01.09",
+      "requirement": "GOV-01.09",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_MISSING_CRITERIA_REVIEW.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-M-01.09:negative",
+      "criterion": "AC-P0-M-01.09",
+      "requirement": "GOV-01.09",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_MISSING_CRITERIA_REVIEW.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-M-05.28:positive",
+      "criterion": "AC-P0-M-05.28",
+      "requirement": "GOV-05.28",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_MISSING_CRITERIA_REVIEW.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-M-05.28:negative",
+      "criterion": "AC-P0-M-05.28",
+      "requirement": "GOV-05.28",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_MISSING_CRITERIA_REVIEW.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-M-06.24:positive",
+      "criterion": "AC-P0-M-06.24",
+      "requirement": "GOV-06.24",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_MISSING_CRITERIA_REVIEW.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-M-06.24:negative",
+      "criterion": "AC-P0-M-06.24",
+      "requirement": "GOV-06.24",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_MISSING_CRITERIA_REVIEW.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-M-09.06:positive",
+      "criterion": "AC-P0-M-09.06",
+      "requirement": "GOV-09.06",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_MISSING_CRITERIA_REVIEW.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-M-09.06:negative",
+      "criterion": "AC-P0-M-09.06",
+      "requirement": "GOV-09.06",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_MISSING_CRITERIA_REVIEW.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-M-09.30:positive",
+      "criterion": "AC-P0-M-09.30",
+      "requirement": "GOV-09.30",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_MISSING_CRITERIA_REVIEW.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-M-09.30:negative",
+      "criterion": "AC-P0-M-09.30",
+      "requirement": "GOV-09.30",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_MISSING_CRITERIA_REVIEW.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-M-09.36:positive",
+      "criterion": "AC-P0-M-09.36",
+      "requirement": "GOV-09.36",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_MISSING_CRITERIA_REVIEW.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-M-09.36:negative",
+      "criterion": "AC-P0-M-09.36",
+      "requirement": "GOV-09.36",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_MISSING_CRITERIA_REVIEW.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-M-15.20:positive",
+      "criterion": "AC-P0-M-15.20",
+      "requirement": "GOV-15.20",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_MISSING_CRITERIA_REVIEW.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-M-15.20:negative",
+      "criterion": "AC-P0-M-15.20",
+      "requirement": "GOV-15.20",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_MISSING_CRITERIA_REVIEW.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-M-17.06:positive",
+      "criterion": "AC-P0-M-17.06",
+      "requirement": "GOV-17.06",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_MISSING_CRITERIA_REVIEW.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-M-17.06:negative",
+      "criterion": "AC-P0-M-17.06",
+      "requirement": "GOV-17.06",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_MISSING_CRITERIA_REVIEW.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-M-17.09:positive",
+      "criterion": "AC-P0-M-17.09",
+      "requirement": "GOV-17.09",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_MISSING_CRITERIA_REVIEW.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-M-17.09:negative",
+      "criterion": "AC-P0-M-17.09",
+      "requirement": "GOV-17.09",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_MISSING_CRITERIA_REVIEW.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-M-17.11:positive",
+      "criterion": "AC-P0-M-17.11",
+      "requirement": "GOV-17.11",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_MISSING_CRITERIA_REVIEW.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-M-17.11:negative",
+      "criterion": "AC-P0-M-17.11",
+      "requirement": "GOV-17.11",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_MISSING_CRITERIA_REVIEW.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-M-17.35:positive",
+      "criterion": "AC-P0-M-17.35",
+      "requirement": "GOV-17.35",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_MISSING_CRITERIA_REVIEW.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-M-17.35:negative",
+      "criterion": "AC-P0-M-17.35",
+      "requirement": "GOV-17.35",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_MISSING_CRITERIA_REVIEW.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-M-18.05:positive",
+      "criterion": "AC-P0-M-18.05",
+      "requirement": "GOV-18.05",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_MISSING_CRITERIA_REVIEW.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-M-18.05:negative",
+      "criterion": "AC-P0-M-18.05",
+      "requirement": "GOV-18.05",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_MISSING_CRITERIA_REVIEW.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-M-18.11:positive",
+      "criterion": "AC-P0-M-18.11",
+      "requirement": "GOV-18.11",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_MISSING_CRITERIA_REVIEW.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-M-18.11:negative",
+      "criterion": "AC-P0-M-18.11",
+      "requirement": "GOV-18.11",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_MISSING_CRITERIA_REVIEW.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-M-19.03:positive",
+      "criterion": "AC-P0-M-19.03",
+      "requirement": "GOV-19.03",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_MISSING_CRITERIA_REVIEW.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-M-19.03:negative",
+      "criterion": "AC-P0-M-19.03",
+      "requirement": "GOV-19.03",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_MISSING_CRITERIA_REVIEW.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-M-19.04:positive",
+      "criterion": "AC-P0-M-19.04",
+      "requirement": "GOV-19.04",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_MISSING_CRITERIA_REVIEW.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-M-19.04:negative",
+      "criterion": "AC-P0-M-19.04",
+      "requirement": "GOV-19.04",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_MISSING_CRITERIA_REVIEW.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-M-19.06:positive",
+      "criterion": "AC-P0-M-19.06",
+      "requirement": "GOV-19.06",
+      "control": null,
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_MISSING_CRITERIA_REVIEW.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "AC-P0-M-19.06:negative",
+      "criterion": "AC-P0-M-19.06",
+      "requirement": "GOV-19.06",
+      "control": null,
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_MISSING_CRITERIA_REVIEW.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "P0-AC-01-01:positive",
+      "criterion": "P0-AC-01-01",
+      "requirement": null,
+      "control": "CTL-01-01",
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_CONTROL_TESTS.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "P0-AC-01-01:negative",
+      "criterion": "P0-AC-01-01",
+      "requirement": null,
+      "control": "CTL-01-01",
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_CONTROL_TESTS.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "P0-AC-01-02:positive",
+      "criterion": "P0-AC-01-02",
+      "requirement": null,
+      "control": "CTL-01-02",
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_CONTROL_TESTS.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "P0-AC-01-02:negative",
+      "criterion": "P0-AC-01-02",
+      "requirement": null,
+      "control": "CTL-01-02",
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_CONTROL_TESTS.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "P0-AC-01-03:positive",
+      "criterion": "P0-AC-01-03",
+      "requirement": null,
+      "control": "CTL-01-03",
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_CONTROL_TESTS.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "P0-AC-01-03:negative",
+      "criterion": "P0-AC-01-03",
+      "requirement": null,
+      "control": "CTL-01-03",
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_CONTROL_TESTS.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "P0-AC-01-04:positive",
+      "criterion": "P0-AC-01-04",
+      "requirement": null,
+      "control": "CTL-01-04",
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_CONTROL_TESTS.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "P0-AC-01-04:negative",
+      "criterion": "P0-AC-01-04",
+      "requirement": null,
+      "control": "CTL-01-04",
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_CONTROL_TESTS.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "P0-AC-06-01:positive",
+      "criterion": "P0-AC-06-01",
+      "requirement": null,
+      "control": "CTL-06-01",
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_CONTROL_TESTS.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "P0-AC-06-01:negative",
+      "criterion": "P0-AC-06-01",
+      "requirement": null,
+      "control": "CTL-06-01",
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_CONTROL_TESTS.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "P0-AC-07-01:positive",
+      "criterion": "P0-AC-07-01",
+      "requirement": null,
+      "control": "CTL-07-01",
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_CONTROL_TESTS.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "P0-AC-07-01:negative",
+      "criterion": "P0-AC-07-01",
+      "requirement": null,
+      "control": "CTL-07-01",
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_CONTROL_TESTS.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "P0-AC-07-03:positive",
+      "criterion": "P0-AC-07-03",
+      "requirement": null,
+      "control": "CTL-07-03",
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_CONTROL_TESTS.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "P0-AC-07-03:negative",
+      "criterion": "P0-AC-07-03",
+      "requirement": null,
+      "control": "CTL-07-03",
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_CONTROL_TESTS.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "P0-AC-09-01:positive",
+      "criterion": "P0-AC-09-01",
+      "requirement": null,
+      "control": "CTL-09-01",
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_CONTROL_TESTS.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "P0-AC-09-01:negative",
+      "criterion": "P0-AC-09-01",
+      "requirement": null,
+      "control": "CTL-09-01",
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_CONTROL_TESTS.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "P0-AC-09-04:positive",
+      "criterion": "P0-AC-09-04",
+      "requirement": null,
+      "control": "CTL-09-04",
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_CONTROL_TESTS.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "P0-AC-09-04:negative",
+      "criterion": "P0-AC-09-04",
+      "requirement": null,
+      "control": "CTL-09-04",
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_CONTROL_TESTS.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "P0-AC-09-05:positive",
+      "criterion": "P0-AC-09-05",
+      "requirement": null,
+      "control": "CTL-09-05",
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_CONTROL_TESTS.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "P0-AC-09-05:negative",
+      "criterion": "P0-AC-09-05",
+      "requirement": null,
+      "control": "CTL-09-05",
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_CONTROL_TESTS.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "P0-AC-10-01:positive",
+      "criterion": "P0-AC-10-01",
+      "requirement": null,
+      "control": "CTL-10-01",
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_CONTROL_TESTS.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "P0-AC-10-01:negative",
+      "criterion": "P0-AC-10-01",
+      "requirement": null,
+      "control": "CTL-10-01",
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_CONTROL_TESTS.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "P0-AC-12-01:positive",
+      "criterion": "P0-AC-12-01",
+      "requirement": null,
+      "control": "CTL-12-01",
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_CONTROL_TESTS.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "P0-AC-12-01:negative",
+      "criterion": "P0-AC-12-01",
+      "requirement": null,
+      "control": "CTL-12-01",
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_CONTROL_TESTS.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "P0-AC-17-01:positive",
+      "criterion": "P0-AC-17-01",
+      "requirement": null,
+      "control": "CTL-17-01",
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_CONTROL_TESTS.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "P0-AC-17-01:negative",
+      "criterion": "P0-AC-17-01",
+      "requirement": null,
+      "control": "CTL-17-01",
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_CONTROL_TESTS.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "P0-AC-18-01:positive",
+      "criterion": "P0-AC-18-01",
+      "requirement": null,
+      "control": "CTL-18-01",
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_CONTROL_TESTS.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "P0-AC-18-01:negative",
+      "criterion": "P0-AC-18-01",
+      "requirement": null,
+      "control": "CTL-18-01",
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_CONTROL_TESTS.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "P0-AC-18-02:positive",
+      "criterion": "P0-AC-18-02",
+      "requirement": null,
+      "control": "CTL-18-02",
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_CONTROL_TESTS.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "P0-AC-18-02:negative",
+      "criterion": "P0-AC-18-02",
+      "requirement": null,
+      "control": "CTL-18-02",
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_CONTROL_TESTS.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "P0-AC-19-01:positive",
+      "criterion": "P0-AC-19-01",
+      "requirement": null,
+      "control": "CTL-19-01",
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_CONTROL_TESTS.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "P0-AC-19-01:negative",
+      "criterion": "P0-AC-19-01",
+      "requirement": null,
+      "control": "CTL-19-01",
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_CONTROL_TESTS.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "P0-AC-19-04:positive",
+      "criterion": "P0-AC-19-04",
+      "requirement": null,
+      "control": "CTL-19-04",
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_CONTROL_TESTS.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "P0-AC-19-04:negative",
+      "criterion": "P0-AC-19-04",
+      "requirement": null,
+      "control": "CTL-19-04",
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_CONTROL_TESTS.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "P0-AC-20-01:positive",
+      "criterion": "P0-AC-20-01",
+      "requirement": null,
+      "control": "CTL-20-01",
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_CONTROL_TESTS.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "P0-AC-20-01:negative",
+      "criterion": "P0-AC-20-01",
+      "requirement": null,
+      "control": "CTL-20-01",
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_CONTROL_TESTS.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "P0-AC-20-02:positive",
+      "criterion": "P0-AC-20-02",
+      "requirement": null,
+      "control": "CTL-20-02",
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_CONTROL_TESTS.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "P0-AC-20-02:negative",
+      "criterion": "P0-AC-20-02",
+      "requirement": null,
+      "control": "CTL-20-02",
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_CONTROL_TESTS.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "P0-AC-20-03:positive",
+      "criterion": "P0-AC-20-03",
+      "requirement": null,
+      "control": "CTL-20-03",
+      "polarity": "positive",
+      "source": "implementation/remediation/P0_CONTROL_TESTS.json",
+      "status": "NOT_TESTED"
+    },
+    {
+      "id": "P0-AC-20-03:negative",
+      "criterion": "P0-AC-20-03",
+      "requirement": null,
+      "control": "CTL-20-03",
+      "polarity": "negative",
+      "source": "implementation/remediation/P0_CONTROL_TESTS.json",
+      "status": "NOT_TESTED"
+    }
+  ]
+}
