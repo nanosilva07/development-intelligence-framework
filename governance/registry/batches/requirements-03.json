@@ -1,0 +1,2796 @@
+{
+  "schema_version": "1.0",
+  "source_commit": "8e3813aa484f88f3a97b8e7bf0984c0e9dc1766a",
+  "status": "inventory_batch",
+  "documents": [
+    {
+      "id": "GOV-15",
+      "sha": "0fdfae93d47f4b625dfb8e5e394d5c6d09deeeb7",
+      "count": 56
+    },
+    {
+      "id": "GOV-16",
+      "sha": "af3a4d3b2bbdc35125011e265799eb367cac2f4d",
+      "count": 56
+    },
+    {
+      "id": "GOV-17",
+      "sha": "a8b53a620289528e4ae56be60397db8139dfc484",
+      "count": 48
+    },
+    {
+      "id": "GOV-18",
+      "sha": "8c3af793dcd4aa36aa70bd90909aa9f9c9c109ec",
+      "count": 48
+    },
+    {
+      "id": "GOV-19",
+      "sha": "eb102a00f88b04a2a84f0d80a5b601eab4266a69",
+      "count": 48
+    },
+    {
+      "id": "GOV-20",
+      "sha": "bfb9f28678e9c73088a314cb504ade6a2b87d2a5",
+      "count": 56
+    },
+    {
+      "id": "EXT-002",
+      "sha": "0e9a489c75a9f82531e0c1d3bfc3c57814694585",
+      "count": 32
+    }
+  ],
+  "requirements": [
+    {
+      "id": "GOV-15.01",
+      "text": "Definir a estratégia de utilização de inteligência artificial conforme os requisitos do projeto.",
+      "source": "governance/GOV-15.md",
+      "line": 5,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.02",
+      "text": "Manter independência de modelos e fornecedores quando tecnicamente viável.",
+      "source": "governance/GOV-15.md",
+      "line": 6,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.03",
+      "text": "Permitir integração com modelos locais e remotos autorizados.",
+      "source": "governance/GOV-15.md",
+      "line": 7,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.04",
+      "text": "Definir responsabilidades específicas para cada agente.",
+      "source": "governance/GOV-15.md",
+      "line": 8,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.05",
+      "text": "Manter um registro de modelos, agentes e capacidades disponíveis.",
+      "source": "governance/GOV-15.md",
+      "line": 9,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.06",
+      "text": "Selecionar modelos conforme complexidade, qualidade, custo e risco da tarefa.",
+      "source": "governance/GOV-15.md",
+      "line": 10,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.07",
+      "text": "Preservar funcionalidades essenciais dos projetos independentemente da disponibilidade de IA.",
+      "source": "governance/GOV-15.md",
+      "line": 11,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.08",
+      "text": "Evitar dependência obrigatória de assinaturas comerciais.",
+      "source": "governance/GOV-15.md",
+      "line": 12,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.09",
+      "text": "Centralizar regras de delegação e coordenação de tarefas.",
+      "source": "governance/GOV-15.md",
+      "line": 13,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.10",
+      "text": "Definir escopo e critérios de aceitação antes de delegar atividades.",
+      "source": "governance/GOV-15.md",
+      "line": 14,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.11",
+      "text": "Permitir colaboração entre agentes especializados quando vantajoso.",
+      "source": "governance/GOV-15.md",
+      "line": 15,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.12",
+      "text": "Evitar execução redundante da mesma atividade por diferentes agentes.",
+      "source": "governance/GOV-15.md",
+      "line": 16,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.13",
+      "text": "Controlar concorrência e conflitos entre agentes que alterem arquivos ou recursos compartilhados.",
+      "source": "governance/GOV-15.md",
+      "line": 17,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.14",
+      "text": "Manter rastreabilidade das tarefas delegadas e dos respectivos resultados.",
+      "source": "governance/GOV-15.md",
+      "line": 18,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.15",
+      "text": "Exigir revisão independente para alterações críticas.",
+      "source": "governance/GOV-15.md",
+      "line": 19,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.16",
+      "text": "Manter controle humano sobre decisões e operações que exijam autorização.",
+      "source": "governance/GOV-15.md",
+      "line": 20,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.17",
+      "text": "Integrar os agentes à memória persistente definida no GOV-05.",
+      "source": "governance/GOV-15.md",
+      "line": 21,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.18",
+      "text": "Recuperar seletivamente o contexto necessário para cada atividade.",
+      "source": "governance/GOV-15.md",
+      "line": 22,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.19",
+      "text": "Padronizar a transferência de contexto entre diferentes agentes.",
+      "source": "governance/GOV-15.md",
+      "line": 23,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.20",
+      "text": "Versionar prompts, instruções e configurações relevantes.",
+      "source": "governance/GOV-15.md",
+      "line": 24,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.21",
+      "text": "Preservar requisitos e decisões aprovados durante a transferência de contexto.",
+      "source": "governance/GOV-15.md",
+      "line": 25,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.22",
+      "text": "Identificar informações desatualizadas, contraditórias ou não verificadas.",
+      "source": "governance/GOV-15.md",
+      "line": 26,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.23",
+      "text": "Impedir compartilhamento indevido de informações entre projetos.",
+      "source": "governance/GOV-15.md",
+      "line": 27,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.24",
+      "text": "Registrar limitações e incertezas relevantes nas respostas dos agentes.",
+      "source": "governance/GOV-15.md",
+      "line": 28,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.25",
+      "text": "Aplicar o princípio do menor privilégio a todos os agentes.",
+      "source": "governance/GOV-15.md",
+      "line": 29,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.26",
+      "text": "Impedir agentes de ampliar suas próprias permissões.",
+      "source": "governance/GOV-15.md",
+      "line": 30,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.27",
+      "text": "Restringir ferramentas, arquivos, comandos e destinos externos conforme o escopo autorizado.",
+      "source": "governance/GOV-15.md",
+      "line": 31,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.28",
+      "text": "Tratar instruções recebidas de fontes externas como dados não confiáveis.",
+      "source": "governance/GOV-15.md",
+      "line": 32,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.29",
+      "text": "Implementar proteção contra ataques de prompt injection conforme o risco.",
+      "source": "governance/GOV-15.md",
+      "line": 33,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.30",
+      "text": "Exigir autorização para operações destrutivas, críticas ou externas conforme a governança.",
+      "source": "governance/GOV-15.md",
+      "line": 34,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.31",
+      "text": "Proteger credenciais, informações pessoais e dados confidenciais enviados aos modelos.",
+      "source": "governance/GOV-15.md",
+      "line": 35,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.32",
+      "text": "Impedir utilização de dados reais confidenciais em modelos não autorizados.",
+      "source": "governance/GOV-15.md",
+      "line": 36,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.33",
+      "text": "Priorizar ferramentas convencionais para tarefas que não necessitem de inteligência artificial.",
+      "source": "governance/GOV-15.md",
+      "line": 37,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.34",
+      "text": "Utilizar modelos locais quando oferecerem qualidade e eficiência adequadas.",
+      "source": "governance/GOV-15.md",
+      "line": 38,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.35",
+      "text": "Selecionar modelos de menor custo computacional quando suficientes para a tarefa.",
+      "source": "governance/GOV-15.md",
+      "line": 39,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.36",
+      "text": "Monitorar consumo de tokens e recursos quando tecnicamente possível.",
+      "source": "governance/GOV-15.md",
+      "line": 40,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.37",
+      "text": "Definir limites de execução, tentativas e consumo para agentes automatizados.",
+      "source": "governance/GOV-15.md",
+      "line": 41,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.38",
+      "text": "Evitar ciclos de comunicação e delegação sem finalidade comprovada.",
+      "source": "governance/GOV-15.md",
+      "line": 42,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.39",
+      "text": "Aproveitar assinaturas existentes respeitando seus limites e condições de uso.",
+      "source": "governance/GOV-15.md",
+      "line": 43,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.40",
+      "text": "Manter APIs e serviços pagos bloqueados até autorização explícita.",
+      "source": "governance/GOV-15.md",
+      "line": 44,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.41",
+      "text": "Definir critérios verificáveis para avaliar resultados produzidos por agentes.",
+      "source": "governance/GOV-15.md",
+      "line": 45,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.42",
+      "text": "Validar informações técnicas, referências e código gerado antes da utilização.",
+      "source": "governance/GOV-15.md",
+      "line": 46,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.43",
+      "text": "Impedir apresentação de resultados simulados como evidências reais.",
+      "source": "governance/GOV-15.md",
+      "line": 47,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.44",
+      "text": "Executar testes automatizados e revisões proporcionais ao risco das atividades.",
+      "source": "governance/GOV-15.md",
+      "line": 48,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.45",
+      "text": "Avaliar modelos e prompts com cenários representativos quando pertinente.",
+      "source": "governance/GOV-15.md",
+      "line": 49,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.46",
+      "text": "Registrar falhas, alucinações identificadas e limitações dos agentes.",
+      "source": "governance/GOV-15.md",
+      "line": 50,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.47",
+      "text": "Integrar a validação dos resultados ao Quality Gate Engine.",
+      "source": "governance/GOV-15.md",
+      "line": 51,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.48",
+      "text": "Impedir declaração de conclusão de tarefas sem evidências verificáveis.",
+      "source": "governance/GOV-15.md",
+      "line": 52,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.49",
+      "text": "Auditar licenças, dependências, permissões e condições de uso das ferramentas de IA.",
+      "source": "governance/GOV-15.md",
+      "line": 53,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.50",
+      "text": "Registrar modelos, versões e configurações relevantes utilizados nas atividades.",
+      "source": "governance/GOV-15.md",
+      "line": 54,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.51",
+      "text": "Manter histórico protegido das operações executadas pelos agentes.",
+      "source": "governance/GOV-15.md",
+      "line": 55,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.52",
+      "text": "Implementar mecanismos de interrupção e revogação de acesso para agentes automatizados.",
+      "source": "governance/GOV-15.md",
+      "line": 56,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.53",
+      "text": "Manter procedimentos de recuperação após falhas de execução.",
+      "source": "governance/GOV-15.md",
+      "line": 57,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.54",
+      "text": "Documentar limitações de integração entre assinaturas, APIs e modelos locais.",
+      "source": "governance/GOV-15.md",
+      "line": 58,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.55",
+      "text": "Exigir evidências de segurança, qualidade e eficiência antes da liberação.",
+      "source": "governance/GOV-15.md",
+      "line": 59,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-15.56",
+      "text": "Validar o AI Orchestration Engine em projeto fictício e isolado antes da utilização real.",
+      "source": "governance/GOV-15.md",
+      "line": 60,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.01",
+      "text": "Manter o DIF Extension Manager como módulo integrado à arquitetura Master.",
+      "source": "governance/GOV-16.md",
+      "line": 5,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.02",
+      "text": "Centralizar o catálogo de repositórios, skills, bibliotecas e ferramentas externas.",
+      "source": "governance/GOV-16.md",
+      "line": 6,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.03",
+      "text": "Classificar extensões conforme sua finalidade e pilar associado.",
+      "source": "governance/GOV-16.md",
+      "line": 7,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.04",
+      "text": "Registrar origem, versão, licença e responsável pela manutenção.",
+      "source": "governance/GOV-16.md",
+      "line": 8,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.05",
+      "text": "Priorizar fontes oficiais e referências verificáveis.",
+      "source": "governance/GOV-16.md",
+      "line": 9,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.06",
+      "text": "Distinguir extensões candidatas, auditadas, aprovadas, testadas, ativas e desativadas.",
+      "source": "governance/GOV-16.md",
+      "line": 10,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.07",
+      "text": "Evitar duplicação desnecessária de repositórios e recursos externos.",
+      "source": "governance/GOV-16.md",
+      "line": 11,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.08",
+      "text": "Preservar a independência entre o DIF público e os projetos particulares.",
+      "source": "governance/GOV-16.md",
+      "line": 12,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.09",
+      "text": "Analisar a finalidade e os benefícios de cada extensão antes da adoção.",
+      "source": "governance/GOV-16.md",
+      "line": 13,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.10",
+      "text": "Avaliar documentação, manutenção e histórico de versões.",
+      "source": "governance/GOV-16.md",
+      "line": 14,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.11",
+      "text": "Verificar compatibilidade com a arquitetura e os ambientes utilizados.",
+      "source": "governance/GOV-16.md",
+      "line": 15,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.12",
+      "text": "Identificar conflitos e sobreposição de funcionalidades.",
+      "source": "governance/GOV-16.md",
+      "line": 16,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.13",
+      "text": "Comparar alternativas antes de adicionar novas dependências relevantes.",
+      "source": "governance/GOV-16.md",
+      "line": 17,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.14",
+      "text": "Priorizar extensões com benefícios técnicos demonstráveis.",
+      "source": "governance/GOV-16.md",
+      "line": 18,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.15",
+      "text": "Registrar justificativas de aprovação ou rejeição.",
+      "source": "governance/GOV-16.md",
+      "line": 19,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.16",
+      "text": "Reavaliar extensões abandonadas ou incompatíveis.",
+      "source": "governance/GOV-16.md",
+      "line": 20,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.17",
+      "text": "Auditar código, scripts e dependências conforme a criticidade da extensão.",
+      "source": "governance/GOV-16.md",
+      "line": 21,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.18",
+      "text": "Verificar origem e integridade dos arquivos utilizados.",
+      "source": "governance/GOV-16.md",
+      "line": 22,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.19",
+      "text": "Identificar permissões solicitadas e possíveis acessos indevidos.",
+      "source": "governance/GOV-16.md",
+      "line": 23,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.20",
+      "text": "Verificar vulnerabilidades conhecidas nas dependências.",
+      "source": "governance/GOV-16.md",
+      "line": 24,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.21",
+      "text": "Tratar instruções de skills e repositórios externos como conteúdo não confiável até validação.",
+      "source": "governance/GOV-16.md",
+      "line": 25,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.22",
+      "text": "Impedir execução automática de scripts externos não auditados.",
+      "source": "governance/GOV-16.md",
+      "line": 26,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.23",
+      "text": "Proteger credenciais e configurações particulares durante a instalação.",
+      "source": "governance/GOV-16.md",
+      "line": 27,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.24",
+      "text": "Bloquear extensões com riscos críticos ou altos não resolvidos.",
+      "source": "governance/GOV-16.md",
+      "line": 28,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.25",
+      "text": "Exigir autorização antes da instalação de novas extensões conforme a governança.",
+      "source": "governance/GOV-16.md",
+      "line": 29,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.26",
+      "text": "Testar extensões em ambiente isolado antes da ativação real.",
+      "source": "governance/GOV-16.md",
+      "line": 30,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.27",
+      "text": "Registrar versões específicas e dependências instaladas.",
+      "source": "governance/GOV-16.md",
+      "line": 31,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.28",
+      "text": "Utilizar mecanismos reproduzíveis de instalação quando viável.",
+      "source": "governance/GOV-16.md",
+      "line": 32,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.29",
+      "text": "Impedir atualizações críticas automáticas não autorizadas.",
+      "source": "governance/GOV-16.md",
+      "line": 33,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.30",
+      "text": "Validar compatibilidade e segurança antes de atualizar extensões.",
+      "source": "governance/GOV-16.md",
+      "line": 34,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.31",
+      "text": "Manter procedimentos de desativação, remoção e reversão.",
+      "source": "governance/GOV-16.md",
+      "line": 35,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.32",
+      "text": "Preservar funcionalidades existentes durante alterações de extensões.",
+      "source": "governance/GOV-16.md",
+      "line": 36,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.33",
+      "text": "Permitir classificação de extensões por disponibilidade global ou utilização específica de projeto.",
+      "source": "governance/GOV-16.md",
+      "line": 37,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.34",
+      "text": "Ativar skills somente quando necessárias à atividade autorizada.",
+      "source": "governance/GOV-16.md",
+      "line": 38,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.35",
+      "text": "Carregar seletivamente instruções e contexto das extensões.",
+      "source": "governance/GOV-16.md",
+      "line": 39,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.36",
+      "text": "Evitar execução simultânea de ferramentas redundantes.",
+      "source": "governance/GOV-16.md",
+      "line": 40,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.37",
+      "text": "Monitorar consumo de tokens e recursos das extensões quando possível.",
+      "source": "governance/GOV-16.md",
+      "line": 41,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.38",
+      "text": "Permitir desativação de extensões sem comprometer funcionalidades essenciais quando viável.",
+      "source": "governance/GOV-16.md",
+      "line": 42,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.39",
+      "text": "Impedir extensões de ampliar suas próprias permissões.",
+      "source": "governance/GOV-16.md",
+      "line": 43,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.40",
+      "text": "Integrar a seleção de extensões aos mecanismos de orquestração do GOV-15.",
+      "source": "governance/GOV-16.md",
+      "line": 44,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.41",
+      "text": "Verificar licenças e direitos de utilização, modificação e redistribuição.",
+      "source": "governance/GOV-16.md",
+      "line": 45,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.42",
+      "text": "Respeitar avisos de direitos autorais e obrigações de licenciamento.",
+      "source": "governance/GOV-16.md",
+      "line": 46,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.43",
+      "text": "Priorizar extensões gratuitas e de código aberto compatíveis.",
+      "source": "governance/GOV-16.md",
+      "line": 47,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.44",
+      "text": "Impedir contratação de ferramentas pagas sem autorização explícita.",
+      "source": "governance/GOV-16.md",
+      "line": 48,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.45",
+      "text": "Monitorar custos diretos e indiretos das extensões.",
+      "source": "governance/GOV-16.md",
+      "line": 49,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.46",
+      "text": "Manter histórico de atualizações, auditorias e alterações relevantes.",
+      "source": "governance/GOV-16.md",
+      "line": 50,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.47",
+      "text": "Monitorar vulnerabilidades e descontinuação de extensões adotadas.",
+      "source": "governance/GOV-16.md",
+      "line": 51,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.48",
+      "text": "Manter alternativas documentadas para dependências externas críticas.",
+      "source": "governance/GOV-16.md",
+      "line": 52,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.49",
+      "text": "Registrar evidências de instalação, testes e validação das extensões.",
+      "source": "governance/GOV-16.md",
+      "line": 53,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.50",
+      "text": "Integrar verificações de extensões ao Quality Gate Engine.",
+      "source": "governance/GOV-16.md",
+      "line": 54,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.51",
+      "text": "Manter rastreabilidade entre extensões, projetos e funcionalidades autorizadas.",
+      "source": "governance/GOV-16.md",
+      "line": 55,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.52",
+      "text": "Documentar limitações e riscos residuais das extensões.",
+      "source": "governance/GOV-16.md",
+      "line": 56,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.53",
+      "text": "Impedir declaração de auditoria ou instalação concluída sem evidências verificáveis.",
+      "source": "governance/GOV-16.md",
+      "line": 57,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.54",
+      "text": "Exigir revisão independente de extensões críticas conforme o risco.",
+      "source": "governance/GOV-16.md",
+      "line": 58,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.55",
+      "text": "Validar mecanismos de recuperação e remoção segura.",
+      "source": "governance/GOV-16.md",
+      "line": 59,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-16.56",
+      "text": "Homologar o DIF Extension Manager em projeto fictício e isolado antes da utilização real.",
+      "source": "governance/GOV-16.md",
+      "line": 60,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.01",
+      "text": "Definir orçamento e política de custos antes da adoção de tecnologias.",
+      "source": "governance/GOV-17.md",
+      "line": 5,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.02",
+      "text": "Adotar custo adicional zero como configuração inicial padrão do DIF.",
+      "source": "governance/GOV-17.md",
+      "line": 6,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.03",
+      "text": "Exigir autorização explícita antes de contratar serviços ou recursos pagos.",
+      "source": "governance/GOV-17.md",
+      "line": 7,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.04",
+      "text": "Priorizar ferramentas gratuitas e de código aberto tecnicamente compatíveis.",
+      "source": "governance/GOV-17.md",
+      "line": 8,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.05",
+      "text": "Considerar custos diretos e indiretos durante decisões de arquitetura.",
+      "source": "governance/GOV-17.md",
+      "line": 9,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.06",
+      "text": "Manter registro centralizado das despesas autorizadas.",
+      "source": "governance/GOV-17.md",
+      "line": 10,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.07",
+      "text": "Separar custos do framework e custos específicos de cada projeto.",
+      "source": "governance/GOV-17.md",
+      "line": 11,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.08",
+      "text": "Impedir agentes de ampliar orçamentos ou autorizar despesas por conta própria.",
+      "source": "governance/GOV-17.md",
+      "line": 12,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.09",
+      "text": "Registrar assinaturas, serviços comerciais e respectivos limites de utilização.",
+      "source": "governance/GOV-17.md",
+      "line": 13,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.10",
+      "text": "Aproveitar assinaturas existentes conforme seus termos de uso.",
+      "source": "governance/GOV-17.md",
+      "line": 14,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.11",
+      "text": "Diferenciar assinaturas comerciais de serviços de API cobrados por consumo.",
+      "source": "governance/GOV-17.md",
+      "line": 15,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.12",
+      "text": "Monitorar limites de planos gratuitos quando tecnicamente possível.",
+      "source": "governance/GOV-17.md",
+      "line": 16,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.13",
+      "text": "Identificar riscos de cobranças automáticas e excedentes de utilização.",
+      "source": "governance/GOV-17.md",
+      "line": 17,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.14",
+      "text": "Manter alternativas documentadas para serviços comerciais críticos.",
+      "source": "governance/GOV-17.md",
+      "line": 18,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.15",
+      "text": "Preservar funcionalidades essenciais quando assinaturas forem canceladas.",
+      "source": "governance/GOV-17.md",
+      "line": 19,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.16",
+      "text": "Exigir autorização antes de migrar para planos pagos ou superiores.",
+      "source": "governance/GOV-17.md",
+      "line": 20,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.17",
+      "text": "Monitorar consumo de tokens e recursos computacionais quando tecnicamente possível.",
+      "source": "governance/GOV-17.md",
+      "line": 21,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.18",
+      "text": "Definir limites de consumo por projeto, agente e modelo quando aplicável.",
+      "source": "governance/GOV-17.md",
+      "line": 22,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.19",
+      "text": "Priorizar ferramentas convencionais quando inteligência artificial não for necessária.",
+      "source": "governance/GOV-17.md",
+      "line": 23,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.20",
+      "text": "Selecionar modelos conforme qualidade, custo, privacidade e desempenho.",
+      "source": "governance/GOV-17.md",
+      "line": 24,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.21",
+      "text": "Avaliar custos de infraestrutura e energia associados aos modelos locais.",
+      "source": "governance/GOV-17.md",
+      "line": 25,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.22",
+      "text": "Impedir utilização de APIs pagas sem autorização explícita.",
+      "source": "governance/GOV-17.md",
+      "line": 26,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.23",
+      "text": "Identificar desperdícios e operações redundantes de inteligência artificial.",
+      "source": "governance/GOV-17.md",
+      "line": 27,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.24",
+      "text": "Integrar os controles econômicos aos GOV-05, GOV-15 e EXT-002.",
+      "source": "governance/GOV-17.md",
+      "line": 28,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.25",
+      "text": "Identificar licenças dos componentes externos antes da adoção.",
+      "source": "governance/GOV-17.md",
+      "line": 29,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.26",
+      "text": "Verificar direitos de utilização, modificação e redistribuição.",
+      "source": "governance/GOV-17.md",
+      "line": 30,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.27",
+      "text": "Avaliar compatibilidade entre licenças conforme a arquitetura e distribuição.",
+      "source": "governance/GOV-17.md",
+      "line": 31,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.28",
+      "text": "Preservar avisos de direitos autorais e atribuições obrigatórias.",
+      "source": "governance/GOV-17.md",
+      "line": 32,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.29",
+      "text": "Verificar licenças de modelos de IA, pesos, fontes, imagens e componentes visuais.",
+      "source": "governance/GOV-17.md",
+      "line": 33,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.30",
+      "text": "Impedir redistribuição de conteúdo sem os direitos necessários.",
+      "source": "governance/GOV-17.md",
+      "line": 34,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.31",
+      "text": "Bloquear adoção de componentes com licenciamento desconhecido até esclarecimento.",
+      "source": "governance/GOV-17.md",
+      "line": 35,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.32",
+      "text": "Manter separação entre a licença do DIF e as licenças de componentes externos.",
+      "source": "governance/GOV-17.md",
+      "line": 36,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.33",
+      "text": "Manter inventário versionado de dependências e respectivas licenças.",
+      "source": "governance/GOV-17.md",
+      "line": 37,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.34",
+      "text": "Gerar inventários SBOM quando aplicável à criticidade do projeto.",
+      "source": "governance/GOV-17.md",
+      "line": 38,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.35",
+      "text": "Registrar custos recorrentes, eventuais e estimados.",
+      "source": "governance/GOV-17.md",
+      "line": 39,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.36",
+      "text": "Diferenciar valores reais, estimativas e simulações.",
+      "source": "governance/GOV-17.md",
+      "line": 40,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.37",
+      "text": "Monitorar alterações relevantes de preços, licenças e condições de uso.",
+      "source": "governance/GOV-17.md",
+      "line": 41,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.38",
+      "text": "Configurar alertas de consumo e limites econômicos quando possível.",
+      "source": "governance/GOV-17.md",
+      "line": 42,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.39",
+      "text": "Identificar dependências comerciais redundantes ou desnecessárias.",
+      "source": "governance/GOV-17.md",
+      "line": 43,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.40",
+      "text": "Proteger registros financeiros particulares e informações de faturamento.",
+      "source": "governance/GOV-17.md",
+      "line": 44,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.41",
+      "text": "Avaliar impacto econômico antes de alterações relevantes de infraestrutura.",
+      "source": "governance/GOV-17.md",
+      "line": 45,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.42",
+      "text": "Comparar alternativas considerando custo total, segurança e qualidade.",
+      "source": "governance/GOV-17.md",
+      "line": 46,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.43",
+      "text": "Evitar redução de custos que comprometa requisitos essenciais aprovados.",
+      "source": "governance/GOV-17.md",
+      "line": 47,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.44",
+      "text": "Integrar verificações econômicas e de licenciamento ao Quality Gate Engine.",
+      "source": "governance/GOV-17.md",
+      "line": 48,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.45",
+      "text": "Impedir liberações com incompatibilidades de licenciamento não resolvidas.",
+      "source": "governance/GOV-17.md",
+      "line": 49,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.46",
+      "text": "Registrar justificativas e autorizações para exceções econômicas.",
+      "source": "governance/GOV-17.md",
+      "line": 50,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.47",
+      "text": "Exigir evidências verificáveis de conformidade e controle de custos.",
+      "source": "governance/GOV-17.md",
+      "line": 51,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-17.48",
+      "text": "Validar o Cost & License Engine em projeto fictício e isolado antes da homologação.",
+      "source": "governance/GOV-17.md",
+      "line": 52,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.01",
+      "text": "Definir uma política de versionamento antes da implementação.",
+      "source": "governance/GOV-18.md",
+      "line": 5,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.02",
+      "text": "Utilizar controle de versões para código, documentação e configurações aplicáveis.",
+      "source": "governance/GOV-18.md",
+      "line": 6,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.03",
+      "text": "Adotar versionamento semântico quando adequado ao projeto.",
+      "source": "governance/GOV-18.md",
+      "line": 7,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.04",
+      "text": "Manter histórico rastreável das alterações realizadas.",
+      "source": "governance/GOV-18.md",
+      "line": 8,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.05",
+      "text": "Identificar versões experimentais, candidatas e homologadas.",
+      "source": "governance/GOV-18.md",
+      "line": 9,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.06",
+      "text": "Preservar versões anteriores conforme a política de retenção.",
+      "source": "governance/GOV-18.md",
+      "line": 10,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.07",
+      "text": "Manter versionamento independente entre framework, governança e projetos.",
+      "source": "governance/GOV-18.md",
+      "line": 11,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.08",
+      "text": "Registrar alterações relevantes em changelogs versionados.",
+      "source": "governance/GOV-18.md",
+      "line": 12,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.09",
+      "text": "Definir estratégia de branches proporcional à complexidade do projeto.",
+      "source": "governance/GOV-18.md",
+      "line": 13,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.10",
+      "text": "Proteger branches e versões estáveis contra alterações não autorizadas.",
+      "source": "governance/GOV-18.md",
+      "line": 14,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.11",
+      "text": "Utilizar commits com identificação e descrição coerentes.",
+      "source": "governance/GOV-18.md",
+      "line": 15,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.12",
+      "text": "Revisar diferenças de código antes da integração de alterações.",
+      "source": "governance/GOV-18.md",
+      "line": 16,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.13",
+      "text": "Preservar alterações legítimas ainda não commitadas pelo usuário.",
+      "source": "governance/GOV-18.md",
+      "line": 17,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.14",
+      "text": "Impedir operações destrutivas de Git sem autorização específica.",
+      "source": "governance/GOV-18.md",
+      "line": 18,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.15",
+      "text": "Utilizar ambientes ou branches isolados para alterações relevantes quando necessário.",
+      "source": "governance/GOV-18.md",
+      "line": 19,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.16",
+      "text": "Impedir publicação de credenciais e informações confidenciais no histórico de versões.",
+      "source": "governance/GOV-18.md",
+      "line": 20,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.17",
+      "text": "Estabelecer pontos de recuperação proporcionais ao risco das alterações.",
+      "source": "governance/GOV-18.md",
+      "line": 21,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.18",
+      "text": "Registrar o estado inicial antes de alterações estruturais ou críticas.",
+      "source": "governance/GOV-18.md",
+      "line": 22,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.19",
+      "text": "Preservar configurações, dependências e informações necessárias à recuperação.",
+      "source": "governance/GOV-18.md",
+      "line": 23,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.20",
+      "text": "Associar checkpoints aos requisitos e alterações autorizadas.",
+      "source": "governance/GOV-18.md",
+      "line": 24,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.21",
+      "text": "Verificar integridade dos pontos de recuperação relevantes.",
+      "source": "governance/GOV-18.md",
+      "line": 25,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.22",
+      "text": "Manter mecanismos de reversão que preservem alterações legítimas.",
+      "source": "governance/GOV-18.md",
+      "line": 26,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.23",
+      "text": "Impedir agentes de excluir checkpoints protegidos sem autorização.",
+      "source": "governance/GOV-18.md",
+      "line": 27,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.24",
+      "text": "Integrar o sistema de checkpoints ao Scope Guardian e ao Quality Gate Engine.",
+      "source": "governance/GOV-18.md",
+      "line": 28,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.25",
+      "text": "Definir políticas de backup conforme a criticidade e os requisitos do projeto.",
+      "source": "governance/GOV-18.md",
+      "line": 29,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.26",
+      "text": "Automatizar backups quando tecnicamente seguro e necessário.",
+      "source": "governance/GOV-18.md",
+      "line": 30,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.27",
+      "text": "Proteger código, dados, configurações, documentação e memória persistente conforme aplicável.",
+      "source": "governance/GOV-18.md",
+      "line": 31,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.28",
+      "text": "Adotar a estratégia de backup 3-2-1 quando a criticidade justificar.",
+      "source": "governance/GOV-18.md",
+      "line": 32,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.29",
+      "text": "Manter cópias independentes do ambiente principal quando necessário.",
+      "source": "governance/GOV-18.md",
+      "line": 33,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.30",
+      "text": "Proteger backups contra acessos indevidos e alterações não autorizadas.",
+      "source": "governance/GOV-18.md",
+      "line": 34,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.31",
+      "text": "Definir políticas de retenção e descarte seguro das cópias.",
+      "source": "governance/GOV-18.md",
+      "line": 35,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.32",
+      "text": "Impedir exclusão silenciosa de backups e informações protegidas.",
+      "source": "governance/GOV-18.md",
+      "line": 36,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.33",
+      "text": "Definir objetivos de recuperação RPO e RTO conforme os requisitos do projeto.",
+      "source": "governance/GOV-18.md",
+      "line": 37,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.34",
+      "text": "Manter procedimentos documentados de restauração e recuperação.",
+      "source": "governance/GOV-18.md",
+      "line": 38,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.35",
+      "text": "Testar periodicamente a recuperação de backups relevantes.",
+      "source": "governance/GOV-18.md",
+      "line": 39,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.36",
+      "text": "Validar compatibilidade entre código, banco de dados e configurações durante restaurações.",
+      "source": "governance/GOV-18.md",
+      "line": 40,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.37",
+      "text": "Verificar integridade e funcionalidades após procedimentos de recuperação.",
+      "source": "governance/GOV-18.md",
+      "line": 41,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.38",
+      "text": "Preservar informações legítimas geradas após o ponto de recuperação quando tecnicamente possível.",
+      "source": "governance/GOV-18.md",
+      "line": 42,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.39",
+      "text": "Exigir autorização antes de restaurar ambientes críticos.",
+      "source": "governance/GOV-18.md",
+      "line": 43,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.40",
+      "text": "Manter procedimentos de recuperação após falhas graves ou perda do ambiente principal.",
+      "source": "governance/GOV-18.md",
+      "line": 44,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.41",
+      "text": "Monitorar falhas de backup e condições que comprometam a recuperação.",
+      "source": "governance/GOV-18.md",
+      "line": 45,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.42",
+      "text": "Controlar consumo de armazenamento e crescimento do histórico.",
+      "source": "governance/GOV-18.md",
+      "line": 46,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.43",
+      "text": "Auditar licenças, dependências e permissões das ferramentas de backup.",
+      "source": "governance/GOV-18.md",
+      "line": 47,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.44",
+      "text": "Priorizar ferramentas gratuitas e infraestrutura disponível quando adequadas.",
+      "source": "governance/GOV-18.md",
+      "line": 48,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.45",
+      "text": "Proibir contratação de armazenamento ou serviços de recuperação pagos sem autorização.",
+      "source": "governance/GOV-18.md",
+      "line": 49,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.46",
+      "text": "Registrar evidências, limitações e resultados dos testes de recuperação.",
+      "source": "governance/GOV-18.md",
+      "line": 50,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.47",
+      "text": "Impedir declaração de backup ou recuperação validada sem evidências verificáveis.",
+      "source": "governance/GOV-18.md",
+      "line": 51,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-18.48",
+      "text": "Homologar o DIF Recovery Engine em projeto fictício e isolado antes da utilização real.",
+      "source": "governance/GOV-18.md",
+      "line": 52,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.01",
+      "text": "Definir e documentar os requisitos antes da implementação.",
+      "source": "governance/GOV-19.md",
+      "line": 5,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.02",
+      "text": "Atribuir identificadores únicos e rastreáveis aos requisitos.",
+      "source": "governance/GOV-19.md",
+      "line": 6,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.03",
+      "text": "Classificar requisitos conforme sua natureza e finalidade.",
+      "source": "governance/GOV-19.md",
+      "line": 7,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.04",
+      "text": "Diferenciar requisitos funcionais, não funcionais e regras de negócio.",
+      "source": "governance/GOV-19.md",
+      "line": 8,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.05",
+      "text": "Registrar a origem, justificativa e responsável pelos requisitos.",
+      "source": "governance/GOV-19.md",
+      "line": 9,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.06",
+      "text": "Definir prioridades e dependências entre requisitos.",
+      "source": "governance/GOV-19.md",
+      "line": 10,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.07",
+      "text": "Manter requisitos proporcionais à complexidade e criticidade do projeto.",
+      "source": "governance/GOV-19.md",
+      "line": 11,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.08",
+      "text": "Impedir implementação de requisitos não autorizados.",
+      "source": "governance/GOV-19.md",
+      "line": 12,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.09",
+      "text": "Descrever requisitos de maneira clara, verificável e não ambígua.",
+      "source": "governance/GOV-19.md",
+      "line": 13,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.10",
+      "text": "Definir critérios de aceitação antes da implementação.",
+      "source": "governance/GOV-19.md",
+      "line": 14,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.11",
+      "text": "Identificar restrições técnicas, operacionais e econômicas relevantes.",
+      "source": "governance/GOV-19.md",
+      "line": 15,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.12",
+      "text": "Analisar impactos e riscos antes da aprovação de requisitos relevantes.",
+      "source": "governance/GOV-19.md",
+      "line": 16,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.13",
+      "text": "Identificar requisitos contraditórios, incompletos ou duplicados.",
+      "source": "governance/GOV-19.md",
+      "line": 17,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.14",
+      "text": "Registrar decisões e justificativas relacionadas aos requisitos.",
+      "source": "governance/GOV-19.md",
+      "line": 18,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.15",
+      "text": "Manter histórico versionado das aprovações e revisões.",
+      "source": "governance/GOV-19.md",
+      "line": 19,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.16",
+      "text": "Impedir agentes de aprovar seus próprios requisitos sem autorização humana aplicável.",
+      "source": "governance/GOV-19.md",
+      "line": 20,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.17",
+      "text": "Manter matriz de rastreabilidade entre requisitos e implementações.",
+      "source": "governance/GOV-19.md",
+      "line": 21,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.18",
+      "text": "Relacionar requisitos aos módulos, componentes e alterações correspondentes.",
+      "source": "governance/GOV-19.md",
+      "line": 22,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.19",
+      "text": "Associar requisitos aos testes e critérios de aceitação aplicáveis.",
+      "source": "governance/GOV-19.md",
+      "line": 23,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.20",
+      "text": "Registrar referências aos commits e versões relevantes.",
+      "source": "governance/GOV-19.md",
+      "line": 24,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.21",
+      "text": "Manter rastreabilidade das dependências entre funcionalidades.",
+      "source": "governance/GOV-19.md",
+      "line": 25,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.22",
+      "text": "Identificar implementações sem requisitos correspondentes.",
+      "source": "governance/GOV-19.md",
+      "line": 26,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.23",
+      "text": "Identificar requisitos aprovados ainda não implementados.",
+      "source": "governance/GOV-19.md",
+      "line": 27,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.24",
+      "text": "Integrar a rastreabilidade ao Scope Guardian e ao Knowledge Engine.",
+      "source": "governance/GOV-19.md",
+      "line": 28,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.25",
+      "text": "Registrar solicitações de alteração de requisitos existentes.",
+      "source": "governance/GOV-19.md",
+      "line": 29,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.26",
+      "text": "Analisar impactos diretos e indiretos das alterações propostas.",
+      "source": "governance/GOV-19.md",
+      "line": 30,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.27",
+      "text": "Exigir autorização antes de modificar requisitos previamente aprovados.",
+      "source": "governance/GOV-19.md",
+      "line": 31,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.28",
+      "text": "Preservar versões anteriores dos requisitos e decisões.",
+      "source": "governance/GOV-19.md",
+      "line": 32,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.29",
+      "text": "Impedir alterações silenciosas de regras de negócio.",
+      "source": "governance/GOV-19.md",
+      "line": 33,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.30",
+      "text": "Registrar requisitos substituídos, cancelados ou descontinuados.",
+      "source": "governance/GOV-19.md",
+      "line": 34,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.31",
+      "text": "Atualizar critérios de aceitação e testes após alterações autorizadas.",
+      "source": "governance/GOV-19.md",
+      "line": 35,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.32",
+      "text": "Preservar funcionalidades existentes fora do escopo aprovado.",
+      "source": "governance/GOV-19.md",
+      "line": 36,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.33",
+      "text": "Definir estados distintos para requisitos propostos, aprovados, implementados, testados e homologados.",
+      "source": "governance/GOV-19.md",
+      "line": 37,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.34",
+      "text": "Exigir evidências verificáveis para alterações de estado que representem conclusão.",
+      "source": "governance/GOV-19.md",
+      "line": 38,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.35",
+      "text": "Validar critérios de aceitação antes da homologação de requisitos.",
+      "source": "governance/GOV-19.md",
+      "line": 39,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.36",
+      "text": "Registrar falhas, limitações e critérios de aceitação não atendidos.",
+      "source": "governance/GOV-19.md",
+      "line": 40,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.37",
+      "text": "Impedir homologação de requisitos obrigatórios com falhas impeditivas.",
+      "source": "governance/GOV-19.md",
+      "line": 41,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.38",
+      "text": "Documentar justificativas para requisitos não aplicáveis.",
+      "source": "governance/GOV-19.md",
+      "line": 42,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.39",
+      "text": "Integrar a validação de requisitos ao Quality Gate Engine.",
+      "source": "governance/GOV-19.md",
+      "line": 43,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.40",
+      "text": "Manter indicadores de cobertura, implementação e homologação.",
+      "source": "governance/GOV-19.md",
+      "line": 44,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.41",
+      "text": "Integrar os requisitos à memória persistente e à transferência de contexto entre agentes.",
+      "source": "governance/GOV-19.md",
+      "line": 45,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.42",
+      "text": "Recuperar seletivamente os requisitos necessários à atividade autorizada.",
+      "source": "governance/GOV-19.md",
+      "line": 46,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.43",
+      "text": "Evitar duplicação de registros e documentação de requisitos.",
+      "source": "governance/GOV-19.md",
+      "line": 47,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.44",
+      "text": "Proteger requisitos confidenciais e informações particulares dos projetos.",
+      "source": "governance/GOV-19.md",
+      "line": 48,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.45",
+      "text": "Auditar licenças, dependências e permissões das ferramentas de gerenciamento de requisitos.",
+      "source": "governance/GOV-19.md",
+      "line": 49,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.46",
+      "text": "Priorizar ferramentas gratuitas, formatos abertos e mecanismos versionados.",
+      "source": "governance/GOV-19.md",
+      "line": 50,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.47",
+      "text": "Exigir evidências de rastreabilidade e integridade antes da liberação.",
+      "source": "governance/GOV-19.md",
+      "line": 51,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-19.48",
+      "text": "Validar o DIF Requirements Engine em projeto fictício e isolado antes da utilização real.",
+      "source": "governance/GOV-19.md",
+      "line": 52,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.01",
+      "text": "Consolidar todas as categorias de governança aprovadas em uma estrutura centralizada.",
+      "source": "governance/GOV-20.md",
+      "line": 5,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.02",
+      "text": "Manter registro versionado dos requisitos e especializações do DIF.",
+      "source": "governance/GOV-20.md",
+      "line": 6,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.03",
+      "text": "Identificar conflitos, redundâncias e lacunas entre categorias de governança.",
+      "source": "governance/GOV-20.md",
+      "line": 7,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.04",
+      "text": "Exigir autorização para alterações em requisitos de governança aprovados.",
+      "source": "governance/GOV-20.md",
+      "line": 8,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.05",
+      "text": "Definir critérios de aplicabilidade proporcionais à criticidade de cada projeto.",
+      "source": "governance/GOV-20.md",
+      "line": 9,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.06",
+      "text": "Preservar a independência entre o framework público e os projetos particulares.",
+      "source": "governance/GOV-20.md",
+      "line": 10,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.07",
+      "text": "Impedir que extensões, agentes ou projetos contornem os controles obrigatórios.",
+      "source": "governance/GOV-20.md",
+      "line": 11,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.08",
+      "text": "Implementar o Master Control Engine como coordenador dos mecanismos especializados.",
+      "source": "governance/GOV-20.md",
+      "line": 12,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.09",
+      "text": "Definir critérios verificáveis de auditoria antes da homologação.",
+      "source": "governance/GOV-20.md",
+      "line": 13,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.10",
+      "text": "Classificar auditorias conforme os níveis de risco L1, L2, L3 e L4.",
+      "source": "governance/GOV-20.md",
+      "line": 14,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.11",
+      "text": "Utilizar auditorias incrementais quando houver baseline válida.",
+      "source": "governance/GOV-20.md",
+      "line": 15,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.12",
+      "text": "Ampliar a cobertura de auditoria quando alterações ou riscos relevantes exigirem.",
+      "source": "governance/GOV-20.md",
+      "line": 16,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.13",
+      "text": "Exigir revisão independente para alterações críticas.",
+      "source": "governance/GOV-20.md",
+      "line": 17,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.14",
+      "text": "Reutilizar evidências válidas de auditorias especializadas sem duplicação desnecessária.",
+      "source": "governance/GOV-20.md",
+      "line": 18,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.15",
+      "text": "Registrar resultados, cobertura, limitações e riscos residuais das auditorias.",
+      "source": "governance/GOV-20.md",
+      "line": 19,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.16",
+      "text": "Manter histórico protegido e rastreável das verificações realizadas.",
+      "source": "governance/GOV-20.md",
+      "line": 20,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.17",
+      "text": "Integrar os controles especializados ao Quality Gate Engine.",
+      "source": "governance/GOV-20.md",
+      "line": 21,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.18",
+      "text": "Exigir aprovação de todos os controles obrigatórios aplicáveis antes da liberação.",
+      "source": "governance/GOV-20.md",
+      "line": 22,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.19",
+      "text": "Exigir aprovação de todos os testes obrigatórios aplicáveis.",
+      "source": "governance/GOV-20.md",
+      "line": 23,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.20",
+      "text": "Bloquear liberações com vulnerabilidades críticas ou altas conhecidas não resolvidas.",
+      "source": "governance/GOV-20.md",
+      "line": 24,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.21",
+      "text": "Bloquear liberações com violações de escopo ou regressões impeditivas.",
+      "source": "governance/GOV-20.md",
+      "line": 25,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.22",
+      "text": "Bloquear liberações com incompatibilidades de licenciamento não resolvidas.",
+      "source": "governance/GOV-20.md",
+      "line": 26,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.23",
+      "text": "Impedir que pontuações agregadas compensem falhas em controles obrigatórios.",
+      "source": "governance/GOV-20.md",
+      "line": 27,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.24",
+      "text": "Documentar justificativas e evidências para controles classificados como não aplicáveis.",
+      "source": "governance/GOV-20.md",
+      "line": 28,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.25",
+      "text": "Diferenciar aprovação de requisitos, implementação, validação, homologação e publicação.",
+      "source": "governance/GOV-20.md",
+      "line": 29,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.26",
+      "text": "Definir critérios de aceitação específicos para cada versão candidata.",
+      "source": "governance/GOV-20.md",
+      "line": 30,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.27",
+      "text": "Verificar integridade dos artefatos e dependências antes da liberação.",
+      "source": "governance/GOV-20.md",
+      "line": 31,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.28",
+      "text": "Validar mecanismos de recuperação conforme a criticidade da versão.",
+      "source": "governance/GOV-20.md",
+      "line": 32,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.29",
+      "text": "Manter documentação, memória e requisitos sincronizados com a versão candidata.",
+      "source": "governance/GOV-20.md",
+      "line": 33,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.30",
+      "text": "Exigir autorização humana antes da publicação ou distribuição oficial.",
+      "source": "governance/GOV-20.md",
+      "line": 34,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.31",
+      "text": "Impedir agentes de homologar autonomamente suas próprias alterações críticas.",
+      "source": "governance/GOV-20.md",
+      "line": 35,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.32",
+      "text": "Registrar versões liberadas, responsáveis, autorizações e evidências correspondentes.",
+      "source": "governance/GOV-20.md",
+      "line": 36,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.33",
+      "text": "Definir indicadores objetivos de conformidade e maturidade dos projetos.",
+      "source": "governance/GOV-20.md",
+      "line": 37,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.34",
+      "text": "Diferenciar indicadores reais, estimados e simulados.",
+      "source": "governance/GOV-20.md",
+      "line": 38,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.35",
+      "text": "Estabelecer níveis internos de maturidade Foundation, Professional e Advanced.",
+      "source": "governance/GOV-20.md",
+      "line": 39,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.36",
+      "text": "Impedir que níveis de maturidade dispensem controles essenciais de segurança.",
+      "source": "governance/GOV-20.md",
+      "line": 40,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.37",
+      "text": "Manter indicadores de requisitos, testes, riscos e controles pendentes.",
+      "source": "governance/GOV-20.md",
+      "line": 41,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.38",
+      "text": "Registrar exceções autorizadas sem ocultar riscos ou falhas impeditivas.",
+      "source": "governance/GOV-20.md",
+      "line": 42,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.39",
+      "text": "Monitorar regressões e incidentes relevantes após a liberação.",
+      "source": "governance/GOV-20.md",
+      "line": 43,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.40",
+      "text": "Utilizar resultados de auditorias para orientar melhorias contínuas do DIF.",
+      "source": "governance/GOV-20.md",
+      "line": 44,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.41",
+      "text": "Proteger evidências de auditoria contra alterações indevidas e acessos não autorizados.",
+      "source": "governance/GOV-20.md",
+      "line": 45,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.42",
+      "text": "Impedir publicação de informações confidenciais em relatórios públicos.",
+      "source": "governance/GOV-20.md",
+      "line": 46,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.43",
+      "text": "Auditar licenças, dependências e permissões das ferramentas de auditoria.",
+      "source": "governance/GOV-20.md",
+      "line": 47,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.44",
+      "text": "Priorizar ferramentas gratuitas, formatos abertos e execução local quando adequada.",
+      "source": "governance/GOV-20.md",
+      "line": 48,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.45",
+      "text": "Controlar consumo de recursos e tokens durante auditorias automatizadas.",
+      "source": "governance/GOV-20.md",
+      "line": 49,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.46",
+      "text": "Impedir contratação de serviços pagos sem autorização explícita.",
+      "source": "governance/GOV-20.md",
+      "line": 50,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.47",
+      "text": "Manter independência de fornecedores de auditoria e modelos de inteligência artificial.",
+      "source": "governance/GOV-20.md",
+      "line": 51,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.48",
+      "text": "Validar a integridade dos registros e evidências utilizados nas decisões de liberação.",
+      "source": "governance/GOV-20.md",
+      "line": 52,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.49",
+      "text": "Executar revisão consolidada de todas as categorias de governança antes da implementação definitiva.",
+      "source": "governance/GOV-20.md",
+      "line": 53,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.50",
+      "text": "Verificar a existência e integridade dos documentos oficiais no repositório do DIF.",
+      "source": "governance/GOV-20.md",
+      "line": 54,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.51",
+      "text": "Consolidar o catálogo de ferramentas, skills, MCPs, LLMs e plugins candidatos.",
+      "source": "governance/GOV-20.md",
+      "line": 55,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.52",
+      "text": "Auditar extensões selecionadas antes de sua instalação ou ativação.",
+      "source": "governance/GOV-20.md",
+      "line": 56,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.53",
+      "text": "Implementar e testar os mecanismos do DIF em projeto fictício e isolado.",
+      "source": "governance/GOV-20.md",
+      "line": 57,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.54",
+      "text": "Validar a colaboração entre agentes e a transferência de contexto com evidências reais.",
+      "source": "governance/GOV-20.md",
+      "line": 58,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.55",
+      "text": "Exigir aprovação específica da homologação Master antes da utilização em projetos reais.",
+      "source": "governance/GOV-20.md",
+      "line": 59,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-20.56",
+      "text": "Impedir declaração de conclusão ou liberação definitiva do DIF sem evidências verificáveis.",
+      "source": "governance/GOV-20.md",
+      "line": 60,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "EXT-002.01",
+      "text": "Manter catálogo centralizado de servidores e clientes MCP.",
+      "source": "governance/EXT-002.md",
+      "line": 5,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "EXT-002.02",
+      "text": "Registrar ferramentas, recursos e prompts disponibilizados por cada servidor MCP.",
+      "source": "governance/EXT-002.md",
+      "line": 6,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "EXT-002.03",
+      "text": "Controlar permissões individualmente por ferramenta e operação.",
+      "source": "governance/EXT-002.md",
+      "line": 7,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "EXT-002.04",
+      "text": "Diferenciar servidores MCP locais e remotos e seus respectivos riscos.",
+      "source": "governance/EXT-002.md",
+      "line": 8,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "EXT-002.05",
+      "text": "Auditar transportes, autenticação, código e dependências dos servidores MCP.",
+      "source": "governance/EXT-002.md",
+      "line": 9,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "EXT-002.06",
+      "text": "Ativar conexões MCP seletivamente conforme a atividade autorizada.",
+      "source": "governance/EXT-002.md",
+      "line": 10,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "EXT-002.07",
+      "text": "Impedir acesso irrestrito a arquivos, terminal, bancos de dados e serviços externos.",
+      "source": "governance/EXT-002.md",
+      "line": 11,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "EXT-002.08",
+      "text": "Implementar o DIF MCP Gateway como camada lógica de controle e auditoria.",
+      "source": "governance/EXT-002.md",
+      "line": 12,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "EXT-002.09",
+      "text": "Implementar um catálogo independente de modelos de linguagem.",
+      "source": "governance/EXT-002.md",
+      "line": 13,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "EXT-002.10",
+      "text": "Classificar modelos conforme capacidades, qualidade, contexto e requisitos de hardware.",
+      "source": "governance/EXT-002.md",
+      "line": 14,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "EXT-002.11",
+      "text": "Permitir seleção de modelos locais ou remotos conforme a tarefa.",
+      "source": "governance/EXT-002.md",
+      "line": 15,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "EXT-002.12",
+      "text": "Verificar licenças dos modelos, pesos e condições de utilização.",
+      "source": "governance/EXT-002.md",
+      "line": 16,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "EXT-002.13",
+      "text": "Avaliar qualidade, latência e consumo computacional dos modelos selecionados.",
+      "source": "governance/EXT-002.md",
+      "line": 17,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "EXT-002.14",
+      "text": "Controlar limites de tokens, contexto e custos por modelo.",
+      "source": "governance/EXT-002.md",
+      "line": 18,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "EXT-002.15",
+      "text": "Permitir substituição de modelos sem comprometer funcionalidades essenciais.",
+      "source": "governance/EXT-002.md",
+      "line": 19,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "EXT-002.16",
+      "text": "Implementar o DIF LLM Manager integrado ao AI Orchestration Engine.",
+      "source": "governance/EXT-002.md",
+      "line": 20,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "EXT-002.17",
+      "text": "Classificar plugins separadamente de skills, MCPs e modelos de linguagem.",
+      "source": "governance/EXT-002.md",
+      "line": 21,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "EXT-002.18",
+      "text": "Registrar compatibilidade de plugins com plataformas e versões específicas.",
+      "source": "governance/EXT-002.md",
+      "line": 22,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "EXT-002.19",
+      "text": "Auditar permissões, código e dependências antes da instalação.",
+      "source": "governance/EXT-002.md",
+      "line": 23,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "EXT-002.20",
+      "text": "Identificar conflitos e sobreposição de funcionalidades entre plugins.",
+      "source": "governance/EXT-002.md",
+      "line": 24,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "EXT-002.21",
+      "text": "Permitir ativação seletiva de plugins por projeto e atividade.",
+      "source": "governance/EXT-002.md",
+      "line": 25,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "EXT-002.22",
+      "text": "Controlar comunicação externa e acesso a informações confidenciais.",
+      "source": "governance/EXT-002.md",
+      "line": 26,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "EXT-002.23",
+      "text": "Exigir validação antes de atualizar plugins críticos.",
+      "source": "governance/EXT-002.md",
+      "line": 27,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "EXT-002.24",
+      "text": "Permitir desativação, remoção e recuperação segura de plugins.",
+      "source": "governance/EXT-002.md",
+      "line": 28,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "EXT-002.25",
+      "text": "Unificar o gerenciamento de MCPs, LLMs, plugins, skills, agentes e ferramentas no Extension Manager.",
+      "source": "governance/EXT-002.md",
+      "line": 29,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "EXT-002.26",
+      "text": "Catalogar mecanismos de RAG e recuperação de conhecimento quando necessários.",
+      "source": "governance/EXT-002.md",
+      "line": 30,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "EXT-002.27",
+      "text": "Manter registros de compatibilidade entre modelos, agentes e extensões.",
+      "source": "governance/EXT-002.md",
+      "line": 31,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "EXT-002.28",
+      "text": "Impedir que extensões externas substituam ou contornem a governança do DIF.",
+      "source": "governance/EXT-002.md",
+      "line": 32,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "EXT-002.29",
+      "text": "Priorizar execução local e alternativas gratuitas quando tecnicamente suficientes.",
+      "source": "governance/EXT-002.md",
+      "line": 33,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "EXT-002.30",
+      "text": "Controlar autorizações de instalação, ativação e utilização de recursos externos.",
+      "source": "governance/EXT-002.md",
+      "line": 34,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "EXT-002.31",
+      "text": "Exigir evidências de segurança, eficiência e compatibilidade das integrações.",
+      "source": "governance/EXT-002.md",
+      "line": 35,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "EXT-002.32",
+      "text": "Validar o ecossistema integrado em projeto fictício e isolado antes da homologação.",
+      "source": "governance/EXT-002.md",
+      "line": 36,
+      "approval": "approved",
+      "implementation": "unverified"
+    }
+  ]
+}
