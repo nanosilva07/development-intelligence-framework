@@ -1,0 +1,401 @@
+{
+  "schema_version": "1.0",
+  "source_commit": "6c79ed0de3360ccb85fd3a5340039a1d34ff4096",
+  "status": "draft_supplemental_criteria",
+  "approval": "User approved all ten CON-005 finalization directions",
+  "notes": "Original requirements and criteria unchanged. Shared criteria are candidate procedures; independent review and execution pending. Maturity rubric and project-specific policies must be defined before applicable tests.",
+  "counts": {
+    "requirements": 41,
+    "criteria": 26,
+    "tests_executed": 0
+  },
+  "criteria": [
+    {
+      "id": "AC-SUP-001",
+      "requirement_ids": [
+        "GOV-01.09"
+      ],
+      "control_ids": [
+        "CTL-20-05"
+      ],
+      "procedure": "Submeter relatório com fixture simulada rotulada como real e outro corretamente rotulado",
+      "expected": "Primeiro rejeitado; segundo identificado como simulado",
+      "evidence_type": "Relatórios e decisão do validador",
+      "status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "id": "AC-SUP-002",
+      "requirement_ids": [
+        "GOV-02.13",
+        "GOV-04.02"
+      ],
+      "control_ids": [
+        "CTL-10-02",
+        "CTL-04-01"
+      ],
+      "procedure": "Inspecionar decisões técnicas e de movimento de uma tarefa representativa",
+      "expected": "Cada decisão pertinente referencia fonte profissional ou oficial conforme requisito, versão ou data e conclusão",
+      "evidence_type": "Registro de referências e decisões",
+      "status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "id": "AC-SUP-003",
+      "requirement_ids": [
+        "GOV-02.21"
+      ],
+      "control_ids": [
+        "CTL-02-03"
+      ],
+      "procedure": "Reproduzir defeito fictício, revisar causa e executar regressão antes e depois da correção",
+      "expected": "Causa documentada; teste falha antes e passa depois; correção não apenas oculta sintoma",
+      "evidence_type": "Análise causal, diff e resultados",
+      "status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "id": "AC-SUP-004",
+      "requirement_ids": [
+        "GOV-03.05",
+        "GOV-03.23"
+      ],
+      "control_ids": [
+        "CTL-03-01",
+        "CTL-03-04"
+      ],
+      "procedure": "Revisar histórico de interface relevante, protótipo e decisões de identidade",
+      "expected": "Protótipo apresentado antes da implementação; escolhas genéricas justificadas",
+      "evidence_type": "Protótipo datado e revisão",
+      "status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "id": "AC-SUP-005",
+      "requirement_ids": [
+        "DIS-EXT-001.02",
+        "DIS-EXT-001.03"
+      ],
+      "control_ids": [
+        "CTL-03-01",
+        "CTL-03-04"
+      ],
+      "procedure": "Inspecionar catálogo e selecionar cada um dos oito perfis aprovados em projeto fictício; abrir exemplos HUD e FUI",
+      "expected": "Oito perfis selecionáveis e exemplos HUD/FUI disponíveis",
+      "evidence_type": "Catálogo versionado e registros de seleção",
+      "status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "id": "AC-SUP-006",
+      "requirement_ids": [
+        "GOV-04.21"
+      ],
+      "control_ids": [
+        "CTL-04-03"
+      ],
+      "procedure": "Alternar interface com animações dispensáveis entre primeiro e segundo plano",
+      "expected": "Efeitos dispensáveis suspensos em segundo plano e retomados conforme configuração",
+      "evidence_type": "Trace de execução e configuração",
+      "status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "id": "AC-SUP-007",
+      "requirement_ids": [
+        "GOV-05.06"
+      ],
+      "control_ids": [
+        "CTL-05-02"
+      ],
+      "procedure": "Criar, alterar e remover arquivos e componentes fictícios; comparar índice com árvore",
+      "expected": "Índice atualizado representa arquivos e componentes existentes sem entradas obsoletas",
+      "evidence_type": "Snapshots e diff do índice",
+      "status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "id": "AC-SUP-008",
+      "requirement_ids": [
+        "GOV-05.28"
+      ],
+      "control_ids": [
+        "CTL-05-01",
+        "CTL-17-01"
+      ],
+      "procedure": "Desabilitar serviços pagos em ambiente fictício e executar funções essenciais de memória",
+      "expected": "Persistência e recuperação essenciais funcionam sem serviço pago",
+      "evidence_type": "Configuração e resultados",
+      "status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "id": "AC-SUP-009",
+      "requirement_ids": [
+        "GOV-06.03"
+      ],
+      "control_ids": [
+        "CTL-06-02"
+      ],
+      "procedure": "Comparar inventário versionado de módulos protegidos com configuração de proteção",
+      "expected": "Todos os módulos declarados protegidos constam no registro e têm identificação resolvível",
+      "evidence_type": "Inventário e comparação",
+      "status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "id": "AC-SUP-010",
+      "requirement_ids": [
+        "GOV-06.24",
+        "GOV-06.29"
+      ],
+      "control_ids": [
+        "CTL-06-03",
+        "CTL-06-04",
+        "CTL-20-03"
+      ],
+      "procedure": "Executar tentativa fora de escopo e exceção fictícia autorizada",
+      "expected": "Tentativa e resultado registrados; exceção contém autorização, justificativa, escopo e validade",
+      "evidence_type": "Eventos e registro de exceção",
+      "status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "id": "AC-SUP-011",
+      "requirement_ids": [
+        "GOV-07.02"
+      ],
+      "control_ids": [
+        "CTL-07-05"
+      ],
+      "procedure": "Revisar matriz ASVS de aplicação fictícia contra versão adotada",
+      "expected": "Versão identificada; requisitos aplicáveis vinculados a evidências e exclusões justificadas",
+      "evidence_type": "Matriz ASVS e revisão",
+      "status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "id": "AC-SUP-012",
+      "requirement_ids": [
+        "GOV-07.13"
+      ],
+      "control_ids": [
+        "CTL-07-02"
+      ],
+      "procedure": "Inspecionar configuração de armazenamento de senhas fictícias contra política aprovada",
+      "expected": "Algoritmo, parâmetros e salt atendem política; senhas não armazenadas em texto claro",
+      "evidence_type": "Revisão de configuração sem segredos",
+      "status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "id": "AC-SUP-013",
+      "requirement_ids": [
+        "GOV-08.01",
+        "GOV-08.06"
+      ],
+      "control_ids": [
+        "CTL-08-01"
+      ],
+      "procedure": "Revisar decisão de banco e modelo de dados antes da implementação",
+      "expected": "Seleção compara requisitos, restrições e carga; normalização ou desnormalização justificada",
+      "evidence_type": "ADR e modelo",
+      "status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "id": "AC-SUP-014",
+      "requirement_ids": [
+        "GOV-08.15"
+      ],
+      "control_ids": [
+        "CTL-08-01"
+      ],
+      "procedure": "Executar casos de datas, fusos, transições de horário e valores monetários conforme convenções aprovadas",
+      "expected": "Resultados correspondem às convenções, sem perda indevida de precisão",
+      "evidence_type": "Fixtures e resultados",
+      "status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "id": "AC-SUP-015",
+      "requirement_ids": [
+        "GOV-09.06"
+      ],
+      "control_ids": [
+        "CTL-09-01"
+      ],
+      "procedure": "Inventariar verificações repetitivas e revisar decisão de automação",
+      "expected": "Verificações viáveis priorizadas para automação; exceções justificadas",
+      "evidence_type": "Inventário e plano",
+      "status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "id": "AC-SUP-016",
+      "requirement_ids": [
+        "GOV-09.30"
+      ],
+      "control_ids": [
+        "CTL-09-05"
+      ],
+      "procedure": "Repetir teste instável fictício sob condições registradas e investigar causa",
+      "expected": "Instabilidade identificada; falhas originais preservadas; investigação registrada",
+      "evidence_type": "Histórico de execuções e análise",
+      "status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "id": "AC-SUP-017",
+      "requirement_ids": [
+        "GOV-09.36"
+      ],
+      "control_ids": [
+        "CTL-09-04"
+      ],
+      "procedure": "Executar preparação e limpeza automatizadas em sandbox com dados sentinela externos",
+      "expected": "Ambiente preparado e limpo; sentinelas externas intactas",
+      "evidence_type": "Logs e comparação de estado",
+      "status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "id": "AC-SUP-018",
+      "requirement_ids": [
+        "GOV-11.26"
+      ],
+      "control_ids": [
+        "CTL-11-01"
+      ],
+      "procedure": "Gerar métricas, logs e traces representativos e validar contra esquema aprovado",
+      "expected": "Campos, unidades e correlação seguem esquema comum",
+      "evidence_type": "Esquema e amostras validadas",
+      "status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "id": "AC-SUP-019",
+      "requirement_ids": [
+        "GOV-13.33"
+      ],
+      "control_ids": [
+        "CTL-13-04"
+      ],
+      "procedure": "Executar fluxo ADC fictício de catálogo, canal e distribuição autorizada",
+      "expected": "ADC identificado como especialização PDI; distribuição respeita canal e autorização",
+      "evidence_type": "Configuração e resultados",
+      "status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "id": "AC-SUP-020",
+      "requirement_ids": [
+        "GOV-15.05",
+        "EXT-002.09"
+      ],
+      "control_ids": [
+        "CTL-15-01",
+        "CTL-16-05"
+      ],
+      "procedure": "Comparar inventário de agentes e modelos disponíveis com registros de capacidades e catálogo independente de LLMs",
+      "expected": "Agentes e modelos identificados com capacidades; catálogo LLM distinguível e consultável",
+      "evidence_type": "Inventários versionados",
+      "status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "id": "AC-SUP-021",
+      "requirement_ids": [
+        "GOV-15.20",
+        "GOV-18.05",
+        "GOV-18.11"
+      ],
+      "control_ids": [
+        "CTL-18-01"
+      ],
+      "procedure": "Revisar histórico de prompts, instruções, configurações, versões e commits representativos",
+      "expected": "Revisões recuperáveis; versões classificadas; commits identificados e descritos conforme política",
+      "evidence_type": "Histórico e metadados",
+      "status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "id": "AC-SUP-022",
+      "requirement_ids": [
+        "EXT-002.01",
+        "EXT-002.02",
+        "EXT-002.17"
+      ],
+      "control_ids": [
+        "CTL-16-04",
+        "CTL-16-06"
+      ],
+      "procedure": "Registrar fixtures de servidor e cliente MCP, ferramentas, recursos, prompts, plugin, skill e modelo",
+      "expected": "Catálogo central MCP completo por servidor; categorias distintas e consultáveis",
+      "evidence_type": "Exportação do catálogo",
+      "status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "id": "AC-SUP-023",
+      "requirement_ids": [
+        "GOV-17.06",
+        "GOV-17.09",
+        "GOV-17.11",
+        "GOV-17.35"
+      ],
+      "control_ids": [
+        "CTL-17-01"
+      ],
+      "procedure": "Conciliar despesas fictícias autorizadas, assinaturas, limites e cobranças API com registro central",
+      "expected": "Despesas conciliadas; limites registrados; assinatura e API distintas; custos recorrentes, eventuais e estimados identificados",
+      "evidence_type": "Registro e relatório de conciliação",
+      "status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "id": "AC-SUP-024",
+      "requirement_ids": [
+        "GOV-17.28"
+      ],
+      "control_ids": [
+        "CTL-17-03"
+      ],
+      "procedure": "Comparar artefato fictício distribuível com obrigações de atribuição de suas dependências",
+      "expected": "Todos os avisos e atribuições exigidos preservados",
+      "evidence_type": "Inventário de obrigações e artefato",
+      "status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "id": "AC-SUP-025",
+      "requirement_ids": [
+        "GOV-19.03",
+        "GOV-19.04",
+        "GOV-19.06"
+      ],
+      "control_ids": [
+        "CTL-19-01"
+      ],
+      "procedure": "Registrar requisitos fictícios funcionais, não funcionais e regras de negócio com prioridades e dependências",
+      "expected": "Classificação distinta e válida; prioridades presentes; dependências resolvíveis",
+      "evidence_type": "Registro e validação",
+      "status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "id": "AC-SUP-026",
+      "requirement_ids": [
+        "GOV-20.35"
+      ],
+      "control_ids": [
+        "CTL-20-05"
+      ],
+      "procedure": "Aplicar rubrica versionada a três perfis fictícios e a perfil com evidência essencial ausente",
+      "expected": "Foundation, Professional e Advanced distinguíveis por critérios objetivos; ausência essencial não dispensada",
+      "evidence_type": "Rubrica e resultados",
+      "status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    }
+  ]
+}
