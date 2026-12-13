@@ -1,0 +1,1289 @@
+{
+  "schema_version": "1.0",
+  "source_commit": "84aa8bd93937a95448ade548a5d0ae3d789e1a69",
+  "status": "draft_applicability_rules",
+  "policy": {
+    "states": [
+      "UNDETERMINED",
+      "APPLICABLE",
+      "NOT_APPLICABLE"
+    ],
+    "decision_evidence": [
+      "project scope",
+      "architecture",
+      "risk",
+      "technical feasibility",
+      "reason",
+      "reviewer",
+      "revision"
+    ],
+    "rules": [
+      "No automatic exemption from absent telemetry or tools.",
+      "Unknown applicability blocks applicable mandatory gate decisions.",
+      "Non-applicability requires documented justification and authorized review.",
+      "Reevaluate on scope, architecture or risk change.",
+      "Applicability is distinct from sufficiency and test result."
+    ]
+  },
+  "notes": "Candidate triggers are not final project decisions. No tests executed. Thresholds, evidence specificity and independent review remain pending.",
+  "counts": {
+    "requirements": 94,
+    "applicability_decided": 0,
+    "tests_executed": 0
+  },
+  "rows": [
+    {
+      "requirement_id": "GOV-02.06",
+      "requirement": "Aplicar princípios SOLID, DRY, KISS e YAGNI quando pertinentes.",
+      "base_criteria": [
+        "AC-02-04"
+      ],
+      "applicability_trigger": "Arquitetura ou código com decisões de modularidade ou abstração",
+      "procedure": "Definir princípios aplicáveis e revisão de arquitetura correspondente.",
+      "expected": "Revisão demonstra princípios pertinentes e justifica exclusões",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-02.09",
+      "requirement": "Utilizar tipagem e validação de dados quando suportadas.",
+      "base_criteria": [
+        "AC-02-03"
+      ],
+      "applicability_trigger": "Linguagem ou interface suporta tipos ou validação de entradas",
+      "procedure": "Verificar suporte a tipos e executar checagem de tipos quando disponível.",
+      "expected": "Checagem disponível executada e entradas inválidas rejeitadas",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-02.18",
+      "requirement": "Aplicar ferramentas de lint e formatação adequadas.",
+      "base_criteria": [
+        "AC-02-04"
+      ],
+      "applicability_trigger": "Ecossistema possui ferramentas compatíveis de lint ou formatação",
+      "procedure": "Configurar lint e formatação adequados e executar ambos.",
+      "expected": "Verificações configuradas executam sem violações impeditivas",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-03.02",
+      "requirement": "Consultar as diretrizes oficiais de Apple, Google, Microsoft, Meta, IBM e Vercel quando pertinentes.",
+      "base_criteria": [
+        "AC-03-04"
+      ],
+      "applicability_trigger": "Interface utiliza padrões de plataforma ou componentes abrangidos pelas referências",
+      "procedure": "Registrar diretrizes oficiais pertinentes consultadas e justificar exclusões.",
+      "expected": "Referências pertinentes identificadas e exclusões justificadas",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-03.14",
+      "requirement": "Adotar temas claro e escuro quando aplicável.",
+      "base_criteria": [
+        "AC-03-01"
+      ],
+      "applicability_trigger": "Interface requer temas alternativos por requisitos ou público",
+      "procedure": "Definir aplicabilidade e testar ambos os temas quando exigidos.",
+      "expected": "Ambos os temas atendem contraste e estados aprovados",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-03.18",
+      "requirement": "Aplicar acessibilidade conforme WCAG 2.2 AA quando pertinente.",
+      "base_criteria": [
+        "AC-03-03"
+      ],
+      "applicability_trigger": "Interface possui conteúdo ou interação acessível ao usuário",
+      "procedure": "Definir escopo WCAG 2.2 AA e testar critérios aplicáveis manual e automaticamente.",
+      "expected": "Critérios WCAG pertinentes avaliados manualmente e automaticamente",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-04.05",
+      "requirement": "Implementar transições fluidas entre páginas quando pertinentes.",
+      "base_criteria": [
+        "AC-04-01"
+      ],
+      "applicability_trigger": "Navegação entre páginas com transição prevista",
+      "procedure": "Definir páginas pertinentes e medir transições contra orçamento de frames aprovado.",
+      "expected": "Transições respeitam orçamento de frames e movimento reduzido",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-04.11",
+      "requirement": "Permitir experiências tridimensionais quando justificadas.",
+      "base_criteria": [
+        "AC-04-02"
+      ],
+      "applicability_trigger": "Caso de uso 3D tem benefício demonstrável",
+      "procedure": "Exigir justificativa para 3D e validar experiência e fallback quando aplicável.",
+      "expected": "Experiência e alternativa funcional atendem limites aprovados",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-04.15",
+      "requirement": "Permitir sequências cinematográficas em interfaces apropriadas.",
+      "base_criteria": [
+        "AC-04-02"
+      ],
+      "applicability_trigger": "Sequência cinematográfica tem finalidade aprovada",
+      "procedure": "Definir interfaces apropriadas e verificar sequência, interrupção e alternativa.",
+      "expected": "Sequência interrompível e alternativa funcional verificadas",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-04.18",
+      "requirement": "Priorizar aceleração por hardware quando vantajosa.",
+      "base_criteria": [
+        "AC-04-03",
+        "AC-11-02"
+      ],
+      "applicability_trigger": "Aceleração disponível com benefício potencial",
+      "procedure": "Comparar execução com e sem aceleração e registrar benefício mensurado.",
+      "expected": "Comparação demonstra ganho sem regressão impeditiva",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-05.07",
+      "requirement": "Utilizar análise semântica de código quando vantajosa.",
+      "base_criteria": [
+        "AC-05-02"
+      ],
+      "applicability_trigger": "Busca convencional insuficiente para casos representativos",
+      "procedure": "Comparar recuperação semântica com busca convencional em casos representativos e registrar benefício.",
+      "expected": "Comparação demonstra benefício sem perda de precisão exigida",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-05.14",
+      "requirement": "Utilizar CLAUDE.md e AGENTS.md conforme compatibilidade.",
+      "base_criteria": [
+        "AC-05-03"
+      ],
+      "applicability_trigger": "Cliente de desenvolvimento suporta arquivos de instruções correspondentes",
+      "procedure": "Verificar compatibilidade e leitura dos arquivos CLAUDE.md e AGENTS.md nos clientes pertinentes.",
+      "expected": "Cliente lê instruções vigentes e respeita precedência",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-05.24",
+      "requirement": "Monitorar consumo de tokens quando tecnicamente disponível.",
+      "base_criteria": [
+        "AC-17-02"
+      ],
+      "applicability_trigger": "Telemetria de tokens disponível",
+      "procedure": "Quando houver telemetria disponível, comparar contagem registrada com medição do fornecedor ou local e identificar estimativas.",
+      "expected": "Contagens reconciliadas e estimativas identificadas",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-05.26",
+      "requirement": "Utilizar cache e indexação quando houver benefício comprovado.",
+      "base_criteria": [
+        "AC-05-02",
+        "AC-11-02"
+      ],
+      "applicability_trigger": "Cache ou índice pode reduzir custo de recuperação",
+      "procedure": "Comparar cache e indexação com baseline sem cache, incluindo invalidação e custo de manutenção.",
+      "expected": "Benefício medido e invalidação correta",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-05.27",
+      "requirement": "Priorizar armazenamento e processamento local quando viável.",
+      "base_criteria": [
+        "AC-05-01",
+        "AC-12-01"
+      ],
+      "applicability_trigger": "Capacidade local atende requisitos de segurança e qualidade",
+      "procedure": "Documentar viabilidade local e comparar alternativas sem comprometer segurança e qualidade.",
+      "expected": "Alternativa local comparada e viabilidade registrada",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-06.16",
+      "requirement": "Utilizar ambientes isolados quando necessário.",
+      "base_criteria": [
+        "AC-12-01"
+      ],
+      "applicability_trigger": "Mudança ou teste pode afetar estado protegido ou compartilhado",
+      "procedure": "Verificar aplicabilidade e separação efetiva de ambientes.",
+      "expected": "Separação efetiva demonstrada",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-06.26",
+      "requirement": "Utilizar controles técnicos externos aos agentes quando disponíveis.",
+      "base_criteria": [
+        "AC-07-01",
+        "AC-07-06"
+      ],
+      "applicability_trigger": "Controle externo compatível disponível ou necessário por risco",
+      "procedure": "Inventariar controles externos disponíveis e testar bloqueio independente.",
+      "expected": "Bloqueio independente demonstrado; ausência impeditiva não dispensada",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-07.03",
+      "requirement": "Utilizar OWASP MASVS para aplicações móveis quando aplicável.",
+      "base_criteria": [
+        "AC-07-05"
+      ],
+      "applicability_trigger": "Aplicação móvel integra escopo aprovado",
+      "procedure": "Para aplicações móveis, mapear MASVS aplicável e verificar evidências.",
+      "expected": "MASVS pertinente mapeado e evidências verificadas",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-07.04",
+      "requirement": "Considerar OWASP API Security e riscos de IA quando pertinentes.",
+      "base_criteria": [
+        "AC-07-05"
+      ],
+      "applicability_trigger": "API ou IA integra superfície do sistema",
+      "procedure": "Identificar exposição de APIs e IA e mapear riscos e controles pertinentes.",
+      "expected": "Riscos pertinentes mapeados e controles vinculados",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-07.05",
+      "requirement": "Consultar referências NIST e CIS conforme a arquitetura.",
+      "base_criteria": [
+        "AC-07-05"
+      ],
+      "applicability_trigger": "Arquitetura possui componentes abrangidos pelas referências",
+      "procedure": "Registrar referências NIST e CIS pertinentes à arquitetura e justificativas.",
+      "expected": "Referências pertinentes e exclusões registradas",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-07.11",
+      "requirement": "Suportar autenticação multifator quando necessária.",
+      "base_criteria": [
+        "AC-07-02"
+      ],
+      "applicability_trigger": "Risco de autenticação ou política exige MFA",
+      "procedure": "Definir necessidade de MFA e testar segundo fator, recusa e recuperação.",
+      "expected": "Segundo fator, recusa e recuperação atendem política",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-07.19",
+      "requirement": "Executar verificações automatizadas antes de auditorias por IA quando vantajoso.",
+      "base_criteria": [
+        "AC-07-04",
+        "AC-20-01"
+      ],
+      "applicability_trigger": "Verificação convencional pode cobrir tarefa de auditoria",
+      "procedure": "Comparar verificações convencionais e auditoria por IA; verificar ordem quando vantajosa.",
+      "expected": "Ordem e benefício demonstrados",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-07.24",
+      "requirement": "Avaliar e utilizar skills da Trail of Bits quando pertinentes.",
+      "base_criteria": [
+        "AC-16-02",
+        "AC-16-06"
+      ],
+      "applicability_trigger": "Skill Trail of Bits possui caso de uso pertinente",
+      "procedure": "Avaliar pertinência, licença, permissões e resultados da skill Trail of Bits antes de uso autorizado.",
+      "expected": "Avaliação de licença, permissões e benefício precede uso autorizado",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-07.25",
+      "requirement": "Avaliar e utilizar a Cloudflare Security Audit Skill quando pertinente.",
+      "base_criteria": [
+        "AC-16-02",
+        "AC-16-06"
+      ],
+      "applicability_trigger": "Skill Cloudflare possui caso de uso pertinente",
+      "procedure": "Avaliar pertinência, licença, permissões e resultados da Cloudflare Security Audit Skill antes de uso autorizado.",
+      "expected": "Avaliação de licença, permissões e benefício precede uso autorizado",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-07.32",
+      "requirement": "Executar auditorias incrementais quando a referência permanecer válida.",
+      "base_criteria": [
+        "AC-20-01"
+      ],
+      "applicability_trigger": "Baseline válida e impacto delimitado",
+      "procedure": "Verificar validade da referência antes de selecionar auditoria incremental e registrar cobertura.",
+      "expected": "Cobertura incremental preserva verificações obrigatórias",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-08.07",
+      "requirement": "Utilizar chaves primárias e estrangeiras quando aplicáveis.",
+      "base_criteria": [
+        "AC-08-02"
+      ],
+      "applicability_trigger": "Modelo de dados exige identidade ou relações referenciais",
+      "procedure": "Definir aplicabilidade das chaves e testar unicidade e integridade referencial.",
+      "expected": "Unicidade e integridade verificadas",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-08.29",
+      "requirement": "Preservar compatibilidade durante atualizações quando necessária.",
+      "base_criteria": [
+        "AC-08-03"
+      ],
+      "applicability_trigger": "Atualização exige coexistência de versões",
+      "procedure": "Definir janela e versões compatíveis quando necessário e testar coexistência.",
+      "expected": "Versões declaradas compatíveis passam casos",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-08.34",
+      "requirement": "Adotar a estratégia 3-2-1 quando aplicável.",
+      "base_criteria": [
+        "AC-18-03"
+      ],
+      "applicability_trigger": "Risco de perda exige estratégia 3-2-1",
+      "procedure": "Justificar aplicabilidade de 3-2-1 e verificar três cópias, dois meios e uma cópia externa quando exigido.",
+      "expected": "Três cópias, dois meios e uma externa comprovados",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-08.47",
+      "requirement": "Priorizar soluções gratuitas e independentes de fornecedores quando viável.",
+      "base_criteria": [
+        "AC-16-01",
+        "AC-17-01"
+      ],
+      "applicability_trigger": "Alternativa gratuita e portável atende requisitos",
+      "procedure": "Comparar alternativas gratuitas e portabilidade; justificar restrições de viabilidade.",
+      "expected": "Comparação e decisão documentadas",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-09.14",
+      "requirement": "Testar contratos de APIs e integrações quando aplicável.",
+      "base_criteria": [
+        "AC-09-02",
+        "AC-14-01"
+      ],
+      "applicability_trigger": "API ou integração possui contrato",
+      "procedure": "Identificar contratos aplicáveis e testar mensagens válidas, inválidas e incompatíveis.",
+      "expected": "Mensagens válidas, inválidas e incompatíveis tratadas conforme contrato",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-09.16",
+      "requirement": "Executar testes de concorrência e integridade quando necessários.",
+      "base_criteria": [
+        "AC-08-02",
+        "AC-09-02"
+      ],
+      "applicability_trigger": "Operações compartilham estado ou invariantes",
+      "procedure": "Definir operações concorrentes relevantes e testar conflitos e invariantes.",
+      "expected": "Concorrência preserva invariantes",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-09.18",
+      "requirement": "Validar layouts em desktop, tablet e celular conforme aplicabilidade.",
+      "base_criteria": [
+        "AC-09-03",
+        "AC-13-01"
+      ],
+      "applicability_trigger": "Interface suporta os perfis de dispositivo declarados",
+      "procedure": "Definir matriz de dispositivos aplicáveis e executar fluxos e verificações visuais.",
+      "expected": "Fluxos e layouts passam matriz aprovada",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-09.21",
+      "requirement": "Executar testes automatizados e manuais de acessibilidade quando pertinentes.",
+      "base_criteria": [
+        "AC-09-03"
+      ],
+      "applicability_trigger": "Interface possui requisitos de acessibilidade",
+      "procedure": "Definir critérios de acessibilidade pertinentes e exigir verificações automatizadas e manuais.",
+      "expected": "Verificações manuais e automáticas pertinentes registradas",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-09.27",
+      "requirement": "Criar testes de regressão para defeitos corrigidos quando viável.",
+      "base_criteria": [
+        "AC-09-02"
+      ],
+      "applicability_trigger": "Defeito reproduzível permite teste de regressão",
+      "procedure": "Vincular defeito corrigido a teste que falha antes e passa depois; justificar inviabilidade.",
+      "expected": "Teste falha antes e passa depois",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-09.33",
+      "requirement": "Executar testes em ambientes controlados e isolados quando necessário.",
+      "base_criteria": [
+        "AC-09-04"
+      ],
+      "applicability_trigger": "Teste pode afetar dados ou serviços protegidos",
+      "procedure": "Definir necessidade de isolamento e verificar ambiente e credenciais separados.",
+      "expected": "Ambiente e credenciais separados",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-10.10",
+      "requirement": "Manter diagramas de arquitetura e fluxos quando pertinentes.",
+      "base_criteria": [
+        "AC-10-02"
+      ],
+      "applicability_trigger": "Arquitetura ou fluxo exige representação para compreensão",
+      "procedure": "Definir diagramas pertinentes e conferir fluxos com arquitetura.",
+      "expected": "Diagramas correspondem à revisão",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-10.18",
+      "requirement": "Manter manuais de usuário conforme a necessidade do projeto.",
+      "base_criteria": [
+        "AC-10-02"
+      ],
+      "applicability_trigger": "Usuários necessitam instruções operacionais",
+      "procedure": "Definir público e necessidade de manual; validar tarefas representativas.",
+      "expected": "Tarefas representativas executáveis pelo público",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-10.25",
+      "requirement": "Automatizar a geração de documentação quando vantajoso.",
+      "base_criteria": [
+        "AC-10-02"
+      ],
+      "applicability_trigger": "Geração automática oferece benefício potencial",
+      "procedure": "Comparar geração automática com manutenção manual e verificar benefício.",
+      "expected": "Comparação demonstra benefício e documentação correta",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-10.35",
+      "requirement": "Utilizar exemplos genéricos ou fictícios quando necessário.",
+      "base_criteria": [
+        "AC-09-04",
+        "AC-10-02"
+      ],
+      "applicability_trigger": "Exemplo poderia expor dados privados",
+      "procedure": "Identificar exemplos que exigem dados fictícios e verificar ausência de dados privados.",
+      "expected": "Somente dados fictícios ou genéricos autorizados presentes",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-11.10",
+      "requirement": "Utilizar carregamento progressivo quando vantajoso.",
+      "base_criteria": [
+        "AC-11-02"
+      ],
+      "applicability_trigger": "Carga inicial pode ser dividida em etapas úteis",
+      "procedure": "Comparar carregamento progressivo com alternativa e medir benefício.",
+      "expected": "Benefício medido sem perda funcional",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-11.19",
+      "requirement": "Utilizar cache quando houver benefício comprovado e estratégia de invalidação.",
+      "base_criteria": [
+        "AC-11-02"
+      ],
+      "applicability_trigger": "Cache apresenta benefício potencial",
+      "procedure": "Demonstrar benefício do cache e testar invalidação.",
+      "expected": "Ganho demonstrado e invalidação correta",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-11.21",
+      "requirement": "Utilizar processamento assíncrono quando tecnicamente vantajoso.",
+      "base_criteria": [
+        "AC-11-02"
+      ],
+      "applicability_trigger": "Processamento pode ser desacoplado com benefício",
+      "procedure": "Comparar execução assíncrona com alternativa e verificar benefício.",
+      "expected": "Comparação demonstra ganho e tratamento de falhas",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-11.28",
+      "requirement": "Implementar verificações de saúde quando aplicáveis.",
+      "base_criteria": [
+        "AC-11-03"
+      ],
+      "applicability_trigger": "Serviço exige monitoramento de saúde",
+      "procedure": "Definir serviços que exigem health checks e testar falhas.",
+      "expected": "Falha detectada conforme política",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-11.34",
+      "requirement": "Implementar inicialização automática de serviços contínuos quando aplicável.",
+      "base_criteria": [
+        "AC-11-04",
+        "AC-12-03"
+      ],
+      "applicability_trigger": "Serviço contínuo exige retomada automática",
+      "procedure": "Reiniciar ambiente de serviço contínuo e verificar inicialização automática.",
+      "expected": "Reinício restaura serviço conforme política",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-11.38",
+      "requirement": "Implementar degradação controlada de funcionalidades não essenciais quando viável.",
+      "base_criteria": [
+        "AC-11-04"
+      ],
+      "applicability_trigger": "Funções não essenciais podem ser degradadas com segurança",
+      "procedure": "Definir funções não essenciais e testar degradação segura quando viável.",
+      "expected": "Funções essenciais preservadas",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-11.40",
+      "requirement": "Testar recuperação após interrupções de energia, rede ou serviços quando aplicável.",
+      "base_criteria": [
+        "AC-09-02",
+        "AC-11-04"
+      ],
+      "applicability_trigger": "Interrupção pertinente ao ambiente pode afetar continuidade",
+      "procedure": "Testar interrupções aplicáveis de energia, rede e serviços separadamente.",
+      "expected": "Recuperação atende objetivos aprovados por cenário",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-11.42",
+      "requirement": "Executar testes de estabilidade prolongada quando necessários.",
+      "base_criteria": [
+        "AC-09-02",
+        "AC-11-01"
+      ],
+      "applicability_trigger": "Risco ou carga exige estabilidade prolongada",
+      "procedure": "Definir duração e condições de teste prolongado quando necessário.",
+      "expected": "Duração e carga aprovadas atendem limites",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-11.47",
+      "requirement": "Priorizar monitoramento local e gratuito quando suficiente.",
+      "base_criteria": [
+        "AC-11-03",
+        "AC-17-01"
+      ],
+      "applicability_trigger": "Monitoramento local gratuito pode atender requisitos",
+      "procedure": "Comparar monitoramento local gratuito com requisitos e alternativas.",
+      "expected": "Comparação demonstra suficiência",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-12.03",
+      "requirement": "Suportar infraestrutura local, remota ou híbrida quando aplicável.",
+      "base_criteria": [
+        "AC-12-01"
+      ],
+      "applicability_trigger": "Topologia integra escopo de implantação",
+      "procedure": "Definir topologias local, remota ou híbrida aplicáveis e testar implantação.",
+      "expected": "Implantação funciona nas topologias aprovadas",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-12.10",
+      "requirement": "Utilizar ambiente de homologação quando a criticidade exigir.",
+      "base_criteria": [
+        "AC-12-01"
+      ],
+      "applicability_trigger": "Criticidade exige homologação separada",
+      "procedure": "Definir criticidade que exige homologação e verificar ambiente separado.",
+      "expected": "Ambiente separado verificado",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-12.15",
+      "requirement": "Utilizar containers quando houver benefício técnico comprovado.",
+      "base_criteria": [
+        "AC-12-01"
+      ],
+      "applicability_trigger": "Container apresenta benefício potencial",
+      "procedure": "Comparar containers com alternativa e documentar benefício.",
+      "expected": "Comparação demonstra benefício",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-12.18",
+      "requirement": "Utilizar infraestrutura como código quando tecnicamente vantajoso.",
+      "base_criteria": [
+        "AC-12-02"
+      ],
+      "applicability_trigger": "IaC apresenta benefício potencial",
+      "procedure": "Comparar IaC com alternativa e validar reprodução quando vantajosa.",
+      "expected": "Reprodução e benefício demonstrados",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-12.20",
+      "requirement": "Automatizar tarefas repetitivas de infraestrutura quando seguro.",
+      "base_criteria": [
+        "AC-12-02"
+      ],
+      "applicability_trigger": "Tarefa repetitiva pode ser automatizada com segurança",
+      "procedure": "Inventariar tarefas repetitivas e testar automação segura quando aplicável.",
+      "expected": "Automação autorizada preserva estado protegido",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-12.22",
+      "requirement": "Implementar inicialização automática de serviços contínuos quando aplicável.",
+      "base_criteria": [
+        "AC-11-04",
+        "AC-12-03"
+      ],
+      "applicability_trigger": "Serviço contínuo exige retomada automática",
+      "procedure": "Reiniciar serviço contínuo e verificar autostart quando aplicável.",
+      "expected": "Autostart verificado após reinício",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-13.03",
+      "requirement": "Priorizar compartilhamento de código quando tecnicamente vantajoso.",
+      "base_criteria": [
+        "AC-02-02",
+        "AC-13-01"
+      ],
+      "applicability_trigger": "Plataformas compartilham lógica reutilizável",
+      "procedure": "Medir benefício do compartilhamento de código e verificar reutilização.",
+      "expected": "Benefício medido e reutilização demonstrada",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-13.06",
+      "requirement": "Preservar independência de fornecedores quando viável.",
+      "base_criteria": [
+        "AC-13-01",
+        "AC-16-01"
+      ],
+      "applicability_trigger": "Alternativa portável atende requisitos",
+      "procedure": "Avaliar portabilidade e dependência de fornecedor quando viável.",
+      "expected": "Dependência e portabilidade avaliadas",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-13.07",
+      "requirement": "Permitir utilização de recursos nativos quando necessários.",
+      "base_criteria": [
+        "AC-13-01"
+      ],
+      "applicability_trigger": "Requisito depende de recurso nativo",
+      "procedure": "Identificar necessidade de recursos nativos e testar integração.",
+      "expected": "Integração nativa atende fluxo aprovado",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-13.17",
+      "requirement": "Suportar aplicações web e PWA quando adequadas aos requisitos.",
+      "base_criteria": [
+        "AC-13-01"
+      ],
+      "applicability_trigger": "Web ou PWA atende requisitos de plataforma",
+      "procedure": "Definir adequação de web e PWA e testar recursos exigidos.",
+      "expected": "Recursos exigidos passam testes",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-13.18",
+      "requirement": "Implementar recursos offline quando necessários e tecnicamente viáveis.",
+      "base_criteria": [
+        "AC-13-02"
+      ],
+      "applicability_trigger": "Uso offline necessário e tecnicamente viável",
+      "procedure": "Definir necessidade e viabilidade offline e testar desconexão e reconexão.",
+      "expected": "Desconexão e reconexão preservam dados conforme política",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-13.20",
+      "requirement": "Suportar aplicações Android e iOS quando autorizadas.",
+      "base_criteria": [
+        "AC-01-02",
+        "AC-13-01"
+      ],
+      "applicability_trigger": "Android ou iOS autorizado no escopo",
+      "procedure": "Verificar autorização Android/iOS e executar fluxos quando aprovados.",
+      "expected": "Fluxos aprovados passam por plataforma",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-13.21",
+      "requirement": "Suportar aplicações desktop quando necessárias.",
+      "base_criteria": [
+        "AC-13-01"
+      ],
+      "applicability_trigger": "Desktop necessário no escopo",
+      "procedure": "Definir necessidade desktop e testar fluxos correspondentes.",
+      "expected": "Fluxos desktop passam testes",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-13.36",
+      "requirement": "Permitir distribuição privada quando tecnicamente e legalmente viável.",
+      "base_criteria": [
+        "AC-13-04"
+      ],
+      "applicability_trigger": "Distribuição privada autorizada e legalmente viável",
+      "procedure": "Verificar viabilidade legal e técnica e testar distribuição privada autorizada.",
+      "expected": "Canal privado respeita acesso e regras aplicáveis",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-13.43",
+      "requirement": "Monitorar falhas de instalação e atualização quando aplicável.",
+      "base_criteria": [
+        "AC-11-03",
+        "AC-13-04"
+      ],
+      "applicability_trigger": "Instalação ou atualização requer monitoramento",
+      "procedure": "Definir necessidade de monitoramento e simular falhas de instalação e atualização.",
+      "expected": "Falhas simuladas detectadas",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-14.05",
+      "requirement": "Utilizar adaptadores para reduzir dependência de fornecedores quando vantajoso.",
+      "base_criteria": [
+        "AC-14-01"
+      ],
+      "applicability_trigger": "Adaptador pode reduzir acoplamento relevante",
+      "procedure": "Demonstrar benefício de adaptador e substituição de fornecedor quando vantajoso.",
+      "expected": "Benefício e substituição demonstrados",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-14.07",
+      "requirement": "Preservar compatibilidade entre versões quando necessária.",
+      "base_criteria": [
+        "AC-14-01"
+      ],
+      "applicability_trigger": "Integração exige coexistência de versões",
+      "procedure": "Definir versões compatíveis necessárias e testar coexistência.",
+      "expected": "Versões compatíveis passam testes",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-14.11",
+      "requirement": "Suportar webhooks quando tecnicamente adequados.",
+      "base_criteria": [
+        "AC-14-01"
+      ],
+      "applicability_trigger": "Eventos externos adequados a webhook",
+      "procedure": "Definir adequação de webhook e testar entrega e falha.",
+      "expected": "Entrega e falha tratadas conforme contrato",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-14.12",
+      "requirement": "Suportar comunicação em tempo real quando exigida pelos requisitos.",
+      "base_criteria": [
+        "AC-14-01"
+      ],
+      "applicability_trigger": "Requisito exige comunicação em tempo real",
+      "procedure": "Definir requisitos de tempo real e medir latência e entrega.",
+      "expected": "Latência e entrega atendem limites aprovados",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-14.13",
+      "requirement": "Utilizar mensageria e processamento assíncrono quando vantajoso.",
+      "base_criteria": [
+        "AC-11-02",
+        "AC-14-01"
+      ],
+      "applicability_trigger": "Mensageria assíncrona oferece benefício potencial",
+      "procedure": "Comparar mensageria assíncrona com alternativa e medir benefício.",
+      "expected": "Comparação demonstra benefício",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-14.14",
+      "requirement": "Suportar comunicação de áudio e vídeo quando autorizada e necessária.",
+      "base_criteria": [
+        "AC-01-02",
+        "AC-14-02"
+      ],
+      "applicability_trigger": "Áudio ou vídeo necessário e autorizado",
+      "procedure": "Verificar autorização e necessidade de áudio/vídeo e testar comunicação e revogação.",
+      "expected": "Comunicação e revogação funcionam",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-14.15",
+      "requirement": "Suportar integração com dispositivos e sensores quando aplicável.",
+      "base_criteria": [
+        "AC-14-01"
+      ],
+      "applicability_trigger": "Dispositivo ou sensor integra escopo",
+      "procedure": "Definir dispositivos e sensores aplicáveis e testar mensagens e desconexão.",
+      "expected": "Mensagens e desconexão tratadas",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-14.28",
+      "requirement": "Utilizar Circuit Breaker quando a criticidade justificar.",
+      "base_criteria": [
+        "AC-14-03"
+      ],
+      "applicability_trigger": "Criticidade de dependência exige circuit breaker",
+      "procedure": "Definir criticidade que exige circuit breaker e testar abertura e recuperação.",
+      "expected": "Abertura e recuperação atendem política",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-14.29",
+      "requirement": "Controlar filas e mensagens não processadas quando aplicável.",
+      "base_criteria": [
+        "AC-11-02",
+        "AC-14-03"
+      ],
+      "applicability_trigger": "Integração utiliza filas",
+      "procedure": "Testar saturação, mensagens não processadas e recuperação de filas aplicáveis.",
+      "expected": "Saturação e mensagens pendentes tratadas",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-14.35",
+      "requirement": "Manter rastreabilidade das operações entre serviços quando aplicável.",
+      "base_criteria": [
+        "AC-14-01",
+        "AC-20-03"
+      ],
+      "applicability_trigger": "Operações atravessam serviços e exigem correlação",
+      "procedure": "Definir rastreabilidade aplicável e verificar correlação entre serviços.",
+      "expected": "Identificadores permitem rastreabilidade",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-14.38",
+      "requirement": "Utilizar ambientes isolados e dados fictícios em testes quando necessário.",
+      "base_criteria": [
+        "AC-09-04"
+      ],
+      "applicability_trigger": "Teste de integração pode afetar dados ou serviços protegidos",
+      "procedure": "Definir necessidade de isolamento e verificar fixtures fictícias e credenciais separadas.",
+      "expected": "Fixtures fictícias e credenciais isoladas verificadas",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-15.02",
+      "requirement": "Manter independência de modelos e fornecedores quando tecnicamente viável.",
+      "base_criteria": [
+        "AC-15-02"
+      ],
+      "applicability_trigger": "Alternativa de fornecedor tecnicamente viável",
+      "procedure": "Testar substituição de fornecedor quando viável.",
+      "expected": "Substituição preserva funções exigidas",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-15.11",
+      "requirement": "Permitir colaboração entre agentes especializados quando vantajoso.",
+      "base_criteria": [
+        "AC-15-01"
+      ],
+      "applicability_trigger": "Tarefa pode beneficiar-se de colaboração especializada",
+      "procedure": "Comparar colaboração especializada com execução simples.",
+      "expected": "Comparação demonstra benefício",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-15.34",
+      "requirement": "Utilizar modelos locais quando oferecerem qualidade e eficiência adequadas.",
+      "base_criteria": [
+        "AC-15-02"
+      ],
+      "applicability_trigger": "Modelo local pode atender qualidade e eficiência",
+      "procedure": "Comparar qualidade e eficiência local com alternativa.",
+      "expected": "Comparação atende limites aprovados",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-15.36",
+      "requirement": "Monitorar consumo de tokens e recursos quando tecnicamente possível.",
+      "base_criteria": [
+        "AC-17-02"
+      ],
+      "applicability_trigger": "Telemetria de tokens ou recursos disponível",
+      "procedure": "Medir tokens e recursos quando observáveis; registrar limitações.",
+      "expected": "Medições registradas com limitações",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-15.45",
+      "requirement": "Avaliar modelos e prompts com cenários representativos quando pertinente.",
+      "base_criteria": [
+        "AC-15-04"
+      ],
+      "applicability_trigger": "Modelo ou prompt influencia resultado relevante",
+      "procedure": "Avaliar modelos e prompts versionados quando pertinente.",
+      "expected": "Cenários versionados avaliados conforme rubrica",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-16.28",
+      "requirement": "Utilizar mecanismos reproduzíveis de instalação quando viável.",
+      "base_criteria": [
+        "AC-12-02",
+        "AC-16-03"
+      ],
+      "applicability_trigger": "Instalação reproduzível tecnicamente viável",
+      "procedure": "Repetir instalação limpa quando viável e comparar dependências.",
+      "expected": "Instalações limpas produzem dependências equivalentes",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-16.37",
+      "requirement": "Monitorar consumo de tokens e recursos das extensões quando possível.",
+      "base_criteria": [
+        "AC-17-02"
+      ],
+      "applicability_trigger": "Telemetria por extensão disponível",
+      "procedure": "Medir tokens e recursos por extensão quando observáveis.",
+      "expected": "Consumo atribuído à extensão com limitações",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-16.38",
+      "requirement": "Permitir desativação de extensões sem comprometer funcionalidades essenciais quando viável.",
+      "base_criteria": [
+        "AC-11-04",
+        "AC-16-03"
+      ],
+      "applicability_trigger": "Extensão pode ser desativada sem dependência essencial",
+      "procedure": "Desativar extensão e verificar funções essenciais quando viável.",
+      "expected": "Funções essenciais preservadas",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "EXT-002.26",
+      "requirement": "Catalogar mecanismos de RAG e recuperação de conhecimento quando necessários.",
+      "base_criteria": [
+        "AC-16-07"
+      ],
+      "applicability_trigger": "Recuperação RAG necessária ao escopo",
+      "procedure": "Catalogar mecanismos RAG quando necessários e verificar proveniência.",
+      "expected": "Catálogo registra mecanismos e proveniência",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-17.12",
+      "requirement": "Monitorar limites de planos gratuitos quando tecnicamente possível.",
+      "base_criteria": [
+        "AC-17-02"
+      ],
+      "applicability_trigger": "Fornecedor disponibiliza dados de limites gratuitos",
+      "procedure": "Medir limites gratuitos observáveis e registrar limitações.",
+      "expected": "Limites observáveis registrados",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-17.17",
+      "requirement": "Monitorar consumo de tokens e recursos computacionais quando tecnicamente possível.",
+      "base_criteria": [
+        "AC-17-02"
+      ],
+      "applicability_trigger": "Telemetria de tokens ou recursos disponível",
+      "procedure": "Medir tokens e recursos quando observáveis.",
+      "expected": "Medições registradas com limitações",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-17.34",
+      "requirement": "Gerar inventários SBOM quando aplicável à criticidade do projeto.",
+      "base_criteria": [
+        "AC-17-04"
+      ],
+      "applicability_trigger": "Criticidade ou distribuição exige SBOM",
+      "procedure": "Gerar e validar SBOM quando exigido pela criticidade.",
+      "expected": "Inventário validado contra dependências resolvidas",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-17.38",
+      "requirement": "Configurar alertas de consumo e limites econômicos quando possível.",
+      "base_criteria": [
+        "AC-11-03",
+        "AC-17-02"
+      ],
+      "applicability_trigger": "Consumo observável permite alertas",
+      "procedure": "Testar alertas de consumo quando observáveis.",
+      "expected": "Alertas disparam nos limites aprovados",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-18.03",
+      "requirement": "Adotar versionamento semântico quando adequado ao projeto.",
+      "base_criteria": [
+        "AC-18-01"
+      ],
+      "applicability_trigger": "Projeto possui versões com contrato de compatibilidade adequado a SemVer",
+      "procedure": "Justificar SemVer e validar versões quando adequado.",
+      "expected": "Versões respeitam política semântica aprovada",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-18.15",
+      "requirement": "Utilizar ambientes ou branches isolados para alterações relevantes quando necessário.",
+      "base_criteria": [
+        "AC-12-01",
+        "AC-18-01"
+      ],
+      "applicability_trigger": "Alteração relevante pode afetar estado compartilhado",
+      "procedure": "Definir necessidade de isolamento e testar branch ou ambiente.",
+      "expected": "Branch ou ambiente isolado verificado",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-18.26",
+      "requirement": "Automatizar backups quando tecnicamente seguro e necessário.",
+      "base_criteria": [
+        "AC-18-03"
+      ],
+      "applicability_trigger": "Backup necessário e automação tecnicamente segura",
+      "procedure": "Testar automação segura de backup quando necessária.",
+      "expected": "Automação executa e preserva integridade",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-18.28",
+      "requirement": "Adotar a estratégia de backup 3-2-1 quando a criticidade justificar.",
+      "base_criteria": [
+        "AC-18-03"
+      ],
+      "applicability_trigger": "Criticidade exige estratégia 3-2-1",
+      "procedure": "Verificar estratégia 3-2-1 quando justificada.",
+      "expected": "Três cópias, dois meios e uma externa comprovados",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-18.29",
+      "requirement": "Manter cópias independentes do ambiente principal quando necessário.",
+      "base_criteria": [
+        "AC-18-03"
+      ],
+      "applicability_trigger": "Perda do ambiente principal exige cópia independente",
+      "procedure": "Testar independência das cópias quando necessária.",
+      "expected": "Cópia recuperável sem ambiente principal",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-18.38",
+      "requirement": "Preservar informações legítimas geradas após o ponto de recuperação quando tecnicamente possível.",
+      "base_criteria": [
+        "AC-08-02",
+        "AC-18-04"
+      ],
+      "applicability_trigger": "Dados legítimos posteriores podem ser reconciliados",
+      "procedure": "Testar reconciliação de dados posteriores quando viável.",
+      "expected": "Reconciliação preserva dados conforme política",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    },
+    {
+      "requirement_id": "GOV-20.47",
+      "requirement": "Manter independência de fornecedores de auditoria e modelos de inteligência artificial.",
+      "base_criteria": [
+        "AC-15-02",
+        "AC-16-01"
+      ],
+      "applicability_trigger": "Alternativa de fornecedor de auditoria ou IA tecnicamente viável",
+      "procedure": "Testar substituição de fornecedor quando viável.",
+      "expected": "Substituição preserva verificações obrigatórias",
+      "applicability_status": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "review_status": "draft_pending_independent_review"
+    }
+  ]
+}
