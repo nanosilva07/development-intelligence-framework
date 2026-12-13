@@ -1,0 +1,1833 @@
+{
+  "status": "structural_screening_only",
+  "notes": "No semantic equivalence or reuse approved. Nonmember links may be reconsidered with explicit evidence.",
+  "rows": [
+    {
+      "requirement_id": "GOV-01.08",
+      "criterion_id": "AC-SUP-011",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-01.15",
+      "criterion_id": "AC-SUP-008",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-01.15",
+      "criterion_id": "AC-SUP-023",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-01.15",
+      "criterion_id": "AC-SUP-024",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-01.16",
+      "criterion_id": "AC-SUP-016",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-01.18",
+      "criterion_id": "AC-SUP-016",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-01.24",
+      "criterion_id": "AC-SUP-017",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-02.02",
+      "criterion_id": "AC-SUP-015",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-02.15",
+      "criterion_id": "AC-SUP-003",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-02.15",
+      "criterion_id": "AC-SUP-016",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-02.20",
+      "criterion_id": "AC-SUP-015",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-02.24",
+      "criterion_id": "AC-SUP-016",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-06.07",
+      "criterion_id": "AC-SUP-009",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-06.13",
+      "criterion_id": "AC-SUP-009",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-06.17",
+      "criterion_id": "AC-SUP-010",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-06.21",
+      "criterion_id": "AC-SUP-015",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-06.30",
+      "criterion_id": "AC-SUP-016",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-03.30",
+      "criterion_id": "AC-SUP-016",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "DIS-EXT-001.11",
+      "criterion_id": "AC-SUP-008",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "DIS-EXT-001.11",
+      "criterion_id": "AC-SUP-023",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "DIS-EXT-001.11",
+      "criterion_id": "AC-SUP-024",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-04.26",
+      "criterion_id": "AC-SUP-008",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-04.26",
+      "criterion_id": "AC-SUP-023",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-04.26",
+      "criterion_id": "AC-SUP-024",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-04.30",
+      "criterion_id": "AC-SUP-018",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-05.02",
+      "criterion_id": "AC-SUP-008",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-05.03",
+      "criterion_id": "AC-SUP-007",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-05.32",
+      "criterion_id": "AC-SUP-016",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-05.32",
+      "criterion_id": "AC-SUP-018",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-07.01",
+      "criterion_id": "AC-SUP-011",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-07.28",
+      "criterion_id": "AC-SUP-017",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-07.30",
+      "criterion_id": "AC-SUP-010",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-07.31",
+      "criterion_id": "AC-SUP-010",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-07.36",
+      "criterion_id": "AC-SUP-010",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-07.40",
+      "criterion_id": "AC-SUP-010",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-07.40",
+      "criterion_id": "AC-SUP-016",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-07.42",
+      "criterion_id": "AC-SUP-008",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-07.42",
+      "criterion_id": "AC-SUP-023",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-07.45",
+      "criterion_id": "AC-SUP-017",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-07.46",
+      "criterion_id": "AC-SUP-016",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-08.16",
+      "criterion_id": "AC-SUP-010",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-08.25",
+      "criterion_id": "AC-SUP-021",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-08.46",
+      "criterion_id": "AC-SUP-008",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-08.46",
+      "criterion_id": "AC-SUP-023",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-08.46",
+      "criterion_id": "AC-SUP-024",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-08.48",
+      "criterion_id": "AC-SUP-016",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-09.01",
+      "criterion_id": "AC-SUP-015",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-09.02",
+      "criterion_id": "AC-SUP-015",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-09.02",
+      "criterion_id": "AC-SUP-025",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-09.08",
+      "criterion_id": "AC-SUP-016",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-09.25",
+      "criterion_id": "AC-SUP-010",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-09.25",
+      "criterion_id": "AC-SUP-015",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-09.26",
+      "criterion_id": "AC-SUP-015",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-09.28",
+      "criterion_id": "AC-SUP-009",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-09.28",
+      "criterion_id": "AC-SUP-015",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-09.29",
+      "criterion_id": "AC-SUP-016",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-09.32",
+      "criterion_id": "AC-SUP-010",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-09.32",
+      "criterion_id": "AC-SUP-016",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-09.35",
+      "criterion_id": "AC-SUP-017",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-09.38",
+      "criterion_id": "AC-SUP-015",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-09.39",
+      "criterion_id": "AC-SUP-008",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-09.39",
+      "criterion_id": "AC-SUP-023",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-09.39",
+      "criterion_id": "AC-SUP-024",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-09.40",
+      "criterion_id": "AC-SUP-008",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-09.40",
+      "criterion_id": "AC-SUP-023",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-09.42",
+      "criterion_id": "AC-SUP-001",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-09.42",
+      "criterion_id": "AC-SUP-016",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-09.42",
+      "criterion_id": "AC-SUP-026",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-09.46",
+      "criterion_id": "AC-SUP-010",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-09.46",
+      "criterion_id": "AC-SUP-016",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-09.48",
+      "criterion_id": "AC-SUP-017",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-10.06",
+      "criterion_id": "AC-SUP-021",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-10.17",
+      "criterion_id": "AC-SUP-002",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-10.17",
+      "criterion_id": "AC-SUP-025",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-10.20",
+      "criterion_id": "AC-SUP-002",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-10.23",
+      "criterion_id": "AC-SUP-021",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-10.28",
+      "criterion_id": "AC-SUP-002",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-10.28",
+      "criterion_id": "AC-SUP-016",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-10.36",
+      "criterion_id": "AC-SUP-002",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-10.36",
+      "criterion_id": "AC-SUP-016",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-10.37",
+      "criterion_id": "AC-SUP-008",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-10.37",
+      "criterion_id": "AC-SUP-023",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-10.37",
+      "criterion_id": "AC-SUP-024",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-10.38",
+      "criterion_id": "AC-SUP-008",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-10.38",
+      "criterion_id": "AC-SUP-023",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-10.40",
+      "criterion_id": "AC-SUP-017",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-11.01",
+      "criterion_id": "AC-SUP-018",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-11.01",
+      "criterion_id": "AC-SUP-025",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-11.41",
+      "criterion_id": "AC-SUP-015",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-11.41",
+      "criterion_id": "AC-SUP-018",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-11.44",
+      "criterion_id": "AC-SUP-018",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-11.48",
+      "criterion_id": "AC-SUP-017",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-12.01",
+      "criterion_id": "AC-SUP-025",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-12.05",
+      "criterion_id": "AC-SUP-002",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-12.06",
+      "criterion_id": "AC-SUP-008",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-12.06",
+      "criterion_id": "AC-SUP-023",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-12.08",
+      "criterion_id": "AC-SUP-018",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-12.17",
+      "criterion_id": "AC-SUP-021",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-12.29",
+      "criterion_id": "AC-SUP-012",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-12.32",
+      "criterion_id": "AC-SUP-009",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-12.41",
+      "criterion_id": "AC-SUP-008",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-12.41",
+      "criterion_id": "AC-SUP-023",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-12.41",
+      "criterion_id": "AC-SUP-024",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-12.43",
+      "criterion_id": "AC-SUP-008",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-12.43",
+      "criterion_id": "AC-SUP-023",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-12.47",
+      "criterion_id": "AC-SUP-016",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-12.48",
+      "criterion_id": "AC-SUP-017",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-13.01",
+      "criterion_id": "AC-SUP-025",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-13.26",
+      "criterion_id": "AC-SUP-021",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-13.34",
+      "criterion_id": "AC-SUP-019",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-13.39",
+      "criterion_id": "AC-SUP-019",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-13.46",
+      "criterion_id": "AC-SUP-008",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-13.46",
+      "criterion_id": "AC-SUP-023",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-13.47",
+      "criterion_id": "AC-SUP-016",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-13.48",
+      "criterion_id": "AC-SUP-017",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-14.01",
+      "criterion_id": "AC-SUP-025",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-14.06",
+      "criterion_id": "AC-SUP-021",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-14.17",
+      "criterion_id": "AC-SUP-012",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-14.41",
+      "criterion_id": "AC-SUP-024",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-14.42",
+      "criterion_id": "AC-SUP-008",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-14.42",
+      "criterion_id": "AC-SUP-023",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-14.47",
+      "criterion_id": "AC-SUP-016",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-14.48",
+      "criterion_id": "AC-SUP-017",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-15.01",
+      "criterion_id": "AC-SUP-020",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-15.01",
+      "criterion_id": "AC-SUP-025",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-15.08",
+      "criterion_id": "AC-SUP-008",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-15.08",
+      "criterion_id": "AC-SUP-023",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-15.10",
+      "criterion_id": "AC-SUP-025",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-15.24",
+      "criterion_id": "AC-SUP-016",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-15.39",
+      "criterion_id": "AC-SUP-008",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-15.39",
+      "criterion_id": "AC-SUP-023",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-15.41",
+      "criterion_id": "AC-SUP-015",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-15.43",
+      "criterion_id": "AC-SUP-016",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-15.44",
+      "criterion_id": "AC-SUP-015",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-15.46",
+      "criterion_id": "AC-SUP-016",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-15.48",
+      "criterion_id": "AC-SUP-016",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-15.50",
+      "criterion_id": "AC-SUP-020",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-15.50",
+      "criterion_id": "AC-SUP-021",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-15.51",
+      "criterion_id": "AC-SUP-010",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-15.54",
+      "criterion_id": "AC-SUP-002",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-15.54",
+      "criterion_id": "AC-SUP-008",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-15.54",
+      "criterion_id": "AC-SUP-023",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-15.55",
+      "criterion_id": "AC-SUP-016",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-15.56",
+      "criterion_id": "AC-SUP-017",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-16.18",
+      "criterion_id": "AC-SUP-010",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-16.26",
+      "criterion_id": "AC-SUP-017",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-16.27",
+      "criterion_id": "AC-SUP-021",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-16.43",
+      "criterion_id": "AC-SUP-008",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-16.43",
+      "criterion_id": "AC-SUP-023",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-16.43",
+      "criterion_id": "AC-SUP-024",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-16.45",
+      "criterion_id": "AC-SUP-008",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-16.45",
+      "criterion_id": "AC-SUP-023",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-16.46",
+      "criterion_id": "AC-SUP-010",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-16.49",
+      "criterion_id": "AC-SUP-016",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-16.53",
+      "criterion_id": "AC-SUP-016",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-16.56",
+      "criterion_id": "AC-SUP-017",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "EXT-002.04",
+      "criterion_id": "AC-SUP-022",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "EXT-002.06",
+      "criterion_id": "AC-SUP-022",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "EXT-002.07",
+      "criterion_id": "AC-SUP-022",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "EXT-002.29",
+      "criterion_id": "AC-SUP-008",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "EXT-002.29",
+      "criterion_id": "AC-SUP-023",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "EXT-002.31",
+      "criterion_id": "AC-SUP-016",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "EXT-002.32",
+      "criterion_id": "AC-SUP-017",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-17.01",
+      "criterion_id": "AC-SUP-008",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-17.01",
+      "criterion_id": "AC-SUP-023",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-17.02",
+      "criterion_id": "AC-SUP-008",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-17.02",
+      "criterion_id": "AC-SUP-023",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-17.04",
+      "criterion_id": "AC-SUP-008",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-17.04",
+      "criterion_id": "AC-SUP-023",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-17.04",
+      "criterion_id": "AC-SUP-024",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-17.05",
+      "criterion_id": "AC-SUP-008",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-17.05",
+      "criterion_id": "AC-SUP-023",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-17.07",
+      "criterion_id": "AC-SUP-008",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-17.07",
+      "criterion_id": "AC-SUP-023",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-17.10",
+      "criterion_id": "AC-SUP-008",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-17.10",
+      "criterion_id": "AC-SUP-023",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-17.13",
+      "criterion_id": "AC-SUP-008",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-17.13",
+      "criterion_id": "AC-SUP-023",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-17.14",
+      "criterion_id": "AC-SUP-008",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-17.14",
+      "criterion_id": "AC-SUP-023",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-17.15",
+      "criterion_id": "AC-SUP-008",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-17.15",
+      "criterion_id": "AC-SUP-023",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-17.21",
+      "criterion_id": "AC-SUP-008",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-17.21",
+      "criterion_id": "AC-SUP-023",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-17.36",
+      "criterion_id": "AC-SUP-001",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-17.36",
+      "criterion_id": "AC-SUP-008",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-17.36",
+      "criterion_id": "AC-SUP-023",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-17.36",
+      "criterion_id": "AC-SUP-026",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-17.37",
+      "criterion_id": "AC-SUP-008",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-17.37",
+      "criterion_id": "AC-SUP-023",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-17.37",
+      "criterion_id": "AC-SUP-024",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-17.39",
+      "criterion_id": "AC-SUP-008",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-17.39",
+      "criterion_id": "AC-SUP-023",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-17.41",
+      "criterion_id": "AC-SUP-008",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-17.41",
+      "criterion_id": "AC-SUP-009",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-17.41",
+      "criterion_id": "AC-SUP-023",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-17.42",
+      "criterion_id": "AC-SUP-008",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-17.42",
+      "criterion_id": "AC-SUP-023",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-17.43",
+      "criterion_id": "AC-SUP-008",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-17.43",
+      "criterion_id": "AC-SUP-023",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-17.44",
+      "criterion_id": "AC-SUP-024",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-17.46",
+      "criterion_id": "AC-SUP-008",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-17.46",
+      "criterion_id": "AC-SUP-023",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-17.47",
+      "criterion_id": "AC-SUP-008",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-17.47",
+      "criterion_id": "AC-SUP-016",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-17.47",
+      "criterion_id": "AC-SUP-023",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-17.48",
+      "criterion_id": "AC-SUP-017",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-18.01",
+      "criterion_id": "AC-SUP-021",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-18.02",
+      "criterion_id": "AC-SUP-021",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-18.04",
+      "criterion_id": "AC-SUP-010",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-18.04",
+      "criterion_id": "AC-SUP-021",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-18.06",
+      "criterion_id": "AC-SUP-021",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-18.07",
+      "criterion_id": "AC-SUP-021",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-18.08",
+      "criterion_id": "AC-SUP-021",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-18.09",
+      "criterion_id": "AC-SUP-021",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-18.10",
+      "criterion_id": "AC-SUP-021",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-18.14",
+      "criterion_id": "AC-SUP-010",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-18.44",
+      "criterion_id": "AC-SUP-008",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-18.44",
+      "criterion_id": "AC-SUP-023",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-18.47",
+      "criterion_id": "AC-SUP-016",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-18.48",
+      "criterion_id": "AC-SUP-017",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-19.01",
+      "criterion_id": "AC-SUP-025",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-19.05",
+      "criterion_id": "AC-SUP-025",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-19.07",
+      "criterion_id": "AC-SUP-025",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-19.09",
+      "criterion_id": "AC-SUP-025",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-19.10",
+      "criterion_id": "AC-SUP-015",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-19.10",
+      "criterion_id": "AC-SUP-025",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-19.11",
+      "criterion_id": "AC-SUP-025",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-19.13",
+      "criterion_id": "AC-SUP-025",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-19.15",
+      "criterion_id": "AC-SUP-021",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-19.15",
+      "criterion_id": "AC-SUP-025",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-19.20",
+      "criterion_id": "AC-SUP-021",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-19.28",
+      "criterion_id": "AC-SUP-021",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-19.31",
+      "criterion_id": "AC-SUP-015",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-19.34",
+      "criterion_id": "AC-SUP-016",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-19.36",
+      "criterion_id": "AC-SUP-016",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-19.40",
+      "criterion_id": "AC-SUP-001",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-19.40",
+      "criterion_id": "AC-SUP-026",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-19.43",
+      "criterion_id": "AC-SUP-025",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-19.46",
+      "criterion_id": "AC-SUP-008",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-19.46",
+      "criterion_id": "AC-SUP-023",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-19.47",
+      "criterion_id": "AC-SUP-016",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-19.48",
+      "criterion_id": "AC-SUP-017",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-20.02",
+      "criterion_id": "AC-SUP-021",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-20.02",
+      "criterion_id": "AC-SUP-025",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-20.14",
+      "criterion_id": "AC-SUP-010",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-20.15",
+      "criterion_id": "AC-SUP-010",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-20.16",
+      "criterion_id": "AC-SUP-010",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-20.24",
+      "criterion_id": "AC-SUP-010",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-20.26",
+      "criterion_id": "AC-SUP-025",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-20.27",
+      "criterion_id": "AC-SUP-010",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-20.32",
+      "criterion_id": "AC-SUP-010",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-20.36",
+      "criterion_id": "AC-SUP-001",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-20.36",
+      "criterion_id": "AC-SUP-026",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-20.38",
+      "criterion_id": "AC-SUP-010",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-20.41",
+      "criterion_id": "AC-SUP-010",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-20.44",
+      "criterion_id": "AC-SUP-008",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-20.44",
+      "criterion_id": "AC-SUP-023",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-20.50",
+      "criterion_id": "AC-SUP-010",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-20.53",
+      "criterion_id": "AC-SUP-017",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    },
+    {
+      "requirement_id": "GOV-20.56",
+      "criterion_id": "AC-SUP-016",
+      "explicit_membership": false,
+      "decision": "NO_AUTOMATIC_REUSE",
+      "reason": "Shared control alone is insufficient; require explicit semantic mapping and review."
+    }
+  ]
+}
