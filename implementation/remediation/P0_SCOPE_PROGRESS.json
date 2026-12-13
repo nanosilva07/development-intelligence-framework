@@ -1,0 +1,1338 @@
+{
+  "status": "partial_consolidation_not_ready_for_review",
+  "total": 430,
+  "reviewed": 223,
+  "counts": {
+    "APPLICABLE": 12,
+    "UNDETERMINED": 2,
+    "DEFERRED": 41,
+    "PARTIAL": 100,
+    "IN_SCOPE": 68
+  },
+  "rows": [
+    {
+      "requirement_id": "GOV-05.27",
+      "source": "P0_CONDITIONAL_REVIEW.json",
+      "proposed_classification": "APPLICABLE"
+    },
+    {
+      "requirement_id": "GOV-06.16",
+      "source": "P0_CONDITIONAL_REVIEW.json",
+      "proposed_classification": "APPLICABLE"
+    },
+    {
+      "requirement_id": "GOV-06.26",
+      "source": "P0_CONDITIONAL_REVIEW.json",
+      "proposed_classification": "APPLICABLE"
+    },
+    {
+      "requirement_id": "GOV-07.19",
+      "source": "P0_CONDITIONAL_REVIEW.json",
+      "proposed_classification": "APPLICABLE"
+    },
+    {
+      "requirement_id": "GOV-07.32",
+      "source": "P0_CONDITIONAL_REVIEW.json",
+      "proposed_classification": "UNDETERMINED"
+    },
+    {
+      "requirement_id": "GOV-08.47",
+      "source": "P0_CONDITIONAL_REVIEW.json",
+      "proposed_classification": "APPLICABLE"
+    },
+    {
+      "requirement_id": "GOV-09.33",
+      "source": "P0_CONDITIONAL_REVIEW.json",
+      "proposed_classification": "APPLICABLE"
+    },
+    {
+      "requirement_id": "GOV-10.35",
+      "source": "P0_CONDITIONAL_REVIEW.json",
+      "proposed_classification": "APPLICABLE"
+    },
+    {
+      "requirement_id": "GOV-11.47",
+      "source": "P0_CONDITIONAL_REVIEW.json",
+      "proposed_classification": "DEFERRED"
+    },
+    {
+      "requirement_id": "GOV-12.03",
+      "source": "P0_CONDITIONAL_REVIEW.json",
+      "proposed_classification": "APPLICABLE"
+    },
+    {
+      "requirement_id": "GOV-12.10",
+      "source": "P0_CONDITIONAL_REVIEW.json",
+      "proposed_classification": "APPLICABLE"
+    },
+    {
+      "requirement_id": "GOV-12.15",
+      "source": "P0_CONDITIONAL_REVIEW.json",
+      "proposed_classification": "UNDETERMINED"
+    },
+    {
+      "requirement_id": "GOV-13.20",
+      "source": "P0_CONDITIONAL_REVIEW.json",
+      "proposed_classification": "DEFERRED"
+    },
+    {
+      "requirement_id": "GOV-14.14",
+      "source": "P0_CONDITIONAL_REVIEW.json",
+      "proposed_classification": "DEFERRED"
+    },
+    {
+      "requirement_id": "GOV-14.35",
+      "source": "P0_CONDITIONAL_REVIEW.json",
+      "proposed_classification": "DEFERRED"
+    },
+    {
+      "requirement_id": "GOV-14.38",
+      "source": "P0_CONDITIONAL_REVIEW.json",
+      "proposed_classification": "APPLICABLE"
+    },
+    {
+      "requirement_id": "GOV-18.03",
+      "source": "P0_CONDITIONAL_REVIEW.json",
+      "proposed_classification": "APPLICABLE"
+    },
+    {
+      "requirement_id": "GOV-18.15",
+      "source": "P0_CONDITIONAL_REVIEW.json",
+      "proposed_classification": "APPLICABLE"
+    },
+    {
+      "requirement_id": "GOV-01.01",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-01.02",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-01.03",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-01.04",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-01.05",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-01.06",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-01.08",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-01.09",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-01.12",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-01.13",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-01.14",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-01.15",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-01.16",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-01.18",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-01.19",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-01.20",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-01.22",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-01.24",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-06.01",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-06.02",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-06.05",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-06.06",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-06.07",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-06.10",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-06.11",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-06.13",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-06.17",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-06.21",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-06.22",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-06.23",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-06.24",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-06.25",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-06.28",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-06.30",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-02.02",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-02.15",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-02.20",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-02.24",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-03.24",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-03.30",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "DEFERRED"
+    },
+    {
+      "requirement_id": "GOV-04.26",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "DEFERRED"
+    },
+    {
+      "requirement_id": "GOV-04.30",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "DEFERRED"
+    },
+    {
+      "requirement_id": "GOV-05.01",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-05.02",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-05.03",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-05.18",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-05.21",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-05.22",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-05.23",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-05.28",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-05.29",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "DEFERRED"
+    },
+    {
+      "requirement_id": "GOV-05.32",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "DEFERRED"
+    },
+    {
+      "requirement_id": "GOV-07.01",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-07.06",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-07.09",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-07.12",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-07.14",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "DEFERRED"
+    },
+    {
+      "requirement_id": "GOV-07.15",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-07.17",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-07.18",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-07.20",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-07.26",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-07.27",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-07.28",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-07.29",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-07.30",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-07.31",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-07.33",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-07.34",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-07.36",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-07.37",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-07.38",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-07.40",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-07.42",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-07.43",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-07.45",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-07.46",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-08.14",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-08.16",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-08.17",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-08.18",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-08.19",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "DEFERRED"
+    },
+    {
+      "requirement_id": "GOV-08.21",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-08.22",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-08.23",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-08.25",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-08.27",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-08.28",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "DEFERRED"
+    },
+    {
+      "requirement_id": "GOV-08.30",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-08.36",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "DEFERRED"
+    },
+    {
+      "requirement_id": "GOV-08.40",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-08.46",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-08.48",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-09.01",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-09.02",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-09.03",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-09.04",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-09.06",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-09.07",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-09.08",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-09.15",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-09.25",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-09.26",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-09.28",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-09.29",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-09.30",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-09.31",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-09.32",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-09.34",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-09.35",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-09.36",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-09.38",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-09.39",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-09.40",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-09.41",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-09.42",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-09.43",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-09.44",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-09.45",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-09.46",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-09.47",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-09.48",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-10.03",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-10.04",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-10.05",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-10.06",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-10.07",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-10.08",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-10.17",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-10.20",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-10.23",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-10.28",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-10.33",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-10.34",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-10.36",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-10.37",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-10.38",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-10.39",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-10.40",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "DEFERRED"
+    },
+    {
+      "requirement_id": "GOV-11.01",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-11.07",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-11.31",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-11.41",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED"
+    },
+    {
+      "requirement_id": "GOV-11.44",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED"
+    },
+    {
+      "requirement_id": "GOV-11.45",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-11.48",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED"
+    },
+    {
+      "requirement_id": "GOV-12.01",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-12.02",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-12.04",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-12.05",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-12.06",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-12.07",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-12.08",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED"
+    },
+    {
+      "requirement_id": "GOV-12.09",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-12.11",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-12.12",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-12.14",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-12.16",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-12.17",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-12.24",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-12.25",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-12.26",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-12.27",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-12.28",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED"
+    },
+    {
+      "requirement_id": "GOV-12.29",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED"
+    },
+    {
+      "requirement_id": "GOV-12.30",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED"
+    },
+    {
+      "requirement_id": "GOV-12.32",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-12.41",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-12.42",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-12.43",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED"
+    },
+    {
+      "requirement_id": "GOV-12.45",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-12.47",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-12.48",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-13.01",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-13.22",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED"
+    },
+    {
+      "requirement_id": "GOV-13.23",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-13.26",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED"
+    },
+    {
+      "requirement_id": "GOV-13.27",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED"
+    },
+    {
+      "requirement_id": "GOV-13.30",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED"
+    },
+    {
+      "requirement_id": "GOV-13.31",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED"
+    },
+    {
+      "requirement_id": "GOV-13.34",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED"
+    },
+    {
+      "requirement_id": "GOV-13.35",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-13.38",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED"
+    },
+    {
+      "requirement_id": "GOV-13.39",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-13.45",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-13.46",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-13.47",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED"
+    },
+    {
+      "requirement_id": "GOV-13.48",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED"
+    },
+    {
+      "requirement_id": "GOV-14.01",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-14.06",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-14.17",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED"
+    },
+    {
+      "requirement_id": "GOV-14.18",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED"
+    },
+    {
+      "requirement_id": "GOV-14.19",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "IN_SCOPE"
+    },
+    {
+      "requirement_id": "GOV-14.20",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED"
+    },
+    {
+      "requirement_id": "GOV-14.22",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-14.23",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED"
+    },
+    {
+      "requirement_id": "GOV-14.24",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-14.34",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED"
+    },
+    {
+      "requirement_id": "GOV-14.40",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED"
+    },
+    {
+      "requirement_id": "GOV-14.41",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED"
+    },
+    {
+      "requirement_id": "GOV-14.42",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED"
+    },
+    {
+      "requirement_id": "GOV-14.44",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-14.45",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL"
+    },
+    {
+      "requirement_id": "GOV-14.47",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED"
+    },
+    {
+      "requirement_id": "GOV-14.48",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED"
+    }
+  ],
+  "pending": [
+    "DIS-EXT-001.08",
+    "DIS-EXT-001.11",
+    "DIS-EXT-001.12",
+    "GOV-15.01",
+    "GOV-15.08",
+    "GOV-15.10",
+    "GOV-15.15",
+    "GOV-15.16",
+    "GOV-15.20",
+    "GOV-15.21",
+    "GOV-15.23",
+    "GOV-15.24",
+    "GOV-15.25",
+    "GOV-15.26",
+    "GOV-15.27",
+    "GOV-15.30",
+    "GOV-15.31",
+    "GOV-15.32",
+    "GOV-15.39",
+    "GOV-15.40",
+    "GOV-15.41",
+    "GOV-15.43",
+    "GOV-15.44",
+    "GOV-15.46",
+    "GOV-15.47",
+    "GOV-15.48",
+    "GOV-15.50",
+    "GOV-15.51",
+    "GOV-15.52",
+    "GOV-15.54",
+    "GOV-15.55",
+    "GOV-15.56",
+    "GOV-16.08",
+    "GOV-16.15",
+    "GOV-16.18",
+    "GOV-16.19",
+    "GOV-16.22",
+    "GOV-16.23",
+    "GOV-16.24",
+    "GOV-16.25",
+    "GOV-16.26",
+    "GOV-16.27",
+    "GOV-16.29",
+    "GOV-16.39",
+    "GOV-16.43",
+    "GOV-16.44",
+    "GOV-16.45",
+    "GOV-16.46",
+    "GOV-16.49",
+    "GOV-16.50",
+    "GOV-16.53",
+    "GOV-16.54",
+    "GOV-16.56",
+    "GOV-17.01",
+    "GOV-17.02",
+    "GOV-17.03",
+    "GOV-17.04",
+    "GOV-17.05",
+    "GOV-17.06",
+    "GOV-17.07",
+    "GOV-17.08",
+    "GOV-17.09",
+    "GOV-17.10",
+    "GOV-17.11",
+    "GOV-17.13",
+    "GOV-17.14",
+    "GOV-17.15",
+    "GOV-17.16",
+    "GOV-17.21",
+    "GOV-17.22",
+    "GOV-17.31",
+    "GOV-17.35",
+    "GOV-17.36",
+    "GOV-17.37",
+    "GOV-17.39",
+    "GOV-17.40",
+    "GOV-17.41",
+    "GOV-17.42",
+    "GOV-17.43",
+    "GOV-17.44",
+    "GOV-17.45",
+    "GOV-17.46",
+    "GOV-17.47",
+    "GOV-17.48",
+    "GOV-18.01",
+    "GOV-18.02",
+    "GOV-18.04",
+    "GOV-18.05",
+    "GOV-18.06",
+    "GOV-18.07",
+    "GOV-18.08",
+    "GOV-18.09",
+    "GOV-18.10",
+    "GOV-18.11",
+    "GOV-18.14",
+    "GOV-18.16",
+    "GOV-18.17",
+    "GOV-18.18",
+    "GOV-18.19",
+    "GOV-18.20",
+    "GOV-18.21",
+    "GOV-18.23",
+    "GOV-18.24",
+    "GOV-18.30",
+    "GOV-18.32",
+    "GOV-18.39",
+    "GOV-18.44",
+    "GOV-18.45",
+    "GOV-18.46",
+    "GOV-18.47",
+    "GOV-18.48",
+    "GOV-19.01",
+    "GOV-19.02",
+    "GOV-19.03",
+    "GOV-19.04",
+    "GOV-19.05",
+    "GOV-19.06",
+    "GOV-19.07",
+    "GOV-19.08",
+    "GOV-19.09",
+    "GOV-19.10",
+    "GOV-19.11",
+    "GOV-19.12",
+    "GOV-19.13",
+    "GOV-19.14",
+    "GOV-19.15",
+    "GOV-19.16",
+    "GOV-19.19",
+    "GOV-19.20",
+    "GOV-19.22",
+    "GOV-19.23",
+    "GOV-19.24",
+    "GOV-19.27",
+    "GOV-19.28",
+    "GOV-19.29",
+    "GOV-19.30",
+    "GOV-19.31",
+    "GOV-19.32",
+    "GOV-19.33",
+    "GOV-19.34",
+    "GOV-19.35",
+    "GOV-19.36",
+    "GOV-19.37",
+    "GOV-19.38",
+    "GOV-19.39",
+    "GOV-19.40",
+    "GOV-19.43",
+    "GOV-19.44",
+    "GOV-19.46",
+    "GOV-19.47",
+    "GOV-19.48",
+    "GOV-20.01",
+    "GOV-20.02",
+    "GOV-20.03",
+    "GOV-20.04",
+    "GOV-20.05",
+    "GOV-20.06",
+    "GOV-20.07",
+    "GOV-20.08",
+    "GOV-20.09",
+    "GOV-20.10",
+    "GOV-20.11",
+    "GOV-20.12",
+    "GOV-20.13",
+    "GOV-20.14",
+    "GOV-20.15",
+    "GOV-20.16",
+    "GOV-20.17",
+    "GOV-20.18",
+    "GOV-20.19",
+    "GOV-20.20",
+    "GOV-20.21",
+    "GOV-20.22",
+    "GOV-20.23",
+    "GOV-20.24",
+    "GOV-20.25",
+    "GOV-20.26",
+    "GOV-20.27",
+    "GOV-20.28",
+    "GOV-20.30",
+    "GOV-20.31",
+    "GOV-20.32",
+    "GOV-20.36",
+    "GOV-20.38",
+    "GOV-20.40",
+    "GOV-20.41",
+    "GOV-20.42",
+    "GOV-20.44",
+    "GOV-20.46",
+    "GOV-20.48",
+    "GOV-20.49",
+    "GOV-20.50",
+    "GOV-20.53",
+    "GOV-20.55",
+    "GOV-20.56",
+    "EXT-002.03",
+    "EXT-002.04",
+    "EXT-002.06",
+    "EXT-002.07",
+    "EXT-002.19",
+    "EXT-002.21",
+    "EXT-002.22",
+    "EXT-002.28",
+    "EXT-002.29",
+    "EXT-002.30",
+    "EXT-002.31",
+    "EXT-002.32"
+  ]
+}
