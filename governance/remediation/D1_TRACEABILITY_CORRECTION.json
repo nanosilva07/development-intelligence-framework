@@ -1,0 +1,413 @@
+{
+  "status": "draft_pending_review",
+  "notes": "Explicit links preserve existing matrix. Removed cross-product links are proposed only; semantic coverage must be independently checked.",
+  "unmatched_count": 15,
+  "rows": [
+    {
+      "criterion_id": "AC-SUP-001",
+      "links": [],
+      "unmatched": [
+        {
+          "criterion": "AC-SUP-001",
+          "requirement_id": "GOV-01.09",
+          "control_id": "CTL-20-05"
+        }
+      ]
+    },
+    {
+      "criterion_id": "AC-SUP-002",
+      "links": [
+        {
+          "requirement_id": "GOV-02.13",
+          "control_id": "CTL-10-02"
+        },
+        {
+          "requirement_id": "GOV-04.02",
+          "control_id": "CTL-04-01"
+        }
+      ],
+      "unmatched": [
+        {
+          "criterion": "AC-SUP-002",
+          "requirement_id": "GOV-02.13",
+          "control_id": "CTL-04-01"
+        },
+        {
+          "criterion": "AC-SUP-002",
+          "requirement_id": "GOV-04.02",
+          "control_id": "CTL-10-02"
+        }
+      ]
+    },
+    {
+      "criterion_id": "AC-SUP-003",
+      "links": [
+        {
+          "requirement_id": "GOV-02.21",
+          "control_id": "CTL-02-03"
+        }
+      ],
+      "unmatched": []
+    },
+    {
+      "criterion_id": "AC-SUP-004",
+      "links": [
+        {
+          "requirement_id": "GOV-03.05",
+          "control_id": "CTL-03-01"
+        },
+        {
+          "requirement_id": "GOV-03.23",
+          "control_id": "CTL-03-04"
+        }
+      ],
+      "unmatched": [
+        {
+          "criterion": "AC-SUP-004",
+          "requirement_id": "GOV-03.05",
+          "control_id": "CTL-03-04"
+        },
+        {
+          "criterion": "AC-SUP-004",
+          "requirement_id": "GOV-03.23",
+          "control_id": "CTL-03-01"
+        }
+      ]
+    },
+    {
+      "criterion_id": "AC-SUP-005",
+      "links": [
+        {
+          "requirement_id": "DIS-EXT-001.02",
+          "control_id": "CTL-03-01"
+        },
+        {
+          "requirement_id": "DIS-EXT-001.03",
+          "control_id": "CTL-03-04"
+        }
+      ],
+      "unmatched": [
+        {
+          "criterion": "AC-SUP-005",
+          "requirement_id": "DIS-EXT-001.02",
+          "control_id": "CTL-03-04"
+        },
+        {
+          "criterion": "AC-SUP-005",
+          "requirement_id": "DIS-EXT-001.03",
+          "control_id": "CTL-03-01"
+        }
+      ]
+    },
+    {
+      "criterion_id": "AC-SUP-006",
+      "links": [
+        {
+          "requirement_id": "GOV-04.21",
+          "control_id": "CTL-04-03"
+        }
+      ],
+      "unmatched": []
+    },
+    {
+      "criterion_id": "AC-SUP-007",
+      "links": [
+        {
+          "requirement_id": "GOV-05.06",
+          "control_id": "CTL-05-02"
+        }
+      ],
+      "unmatched": []
+    },
+    {
+      "criterion_id": "AC-SUP-008",
+      "links": [
+        {
+          "requirement_id": "GOV-05.28",
+          "control_id": "CTL-17-01"
+        }
+      ],
+      "unmatched": [
+        {
+          "criterion": "AC-SUP-008",
+          "requirement_id": "GOV-05.28",
+          "control_id": "CTL-05-01"
+        }
+      ]
+    },
+    {
+      "criterion_id": "AC-SUP-009",
+      "links": [
+        {
+          "requirement_id": "GOV-06.03",
+          "control_id": "CTL-06-02"
+        }
+      ],
+      "unmatched": []
+    },
+    {
+      "criterion_id": "AC-SUP-010",
+      "links": [
+        {
+          "requirement_id": "GOV-06.24",
+          "control_id": "CTL-06-03"
+        },
+        {
+          "requirement_id": "GOV-06.24",
+          "control_id": "CTL-20-03"
+        },
+        {
+          "requirement_id": "GOV-06.29",
+          "control_id": "CTL-06-04"
+        }
+      ],
+      "unmatched": [
+        {
+          "criterion": "AC-SUP-010",
+          "requirement_id": "GOV-06.24",
+          "control_id": "CTL-06-04"
+        },
+        {
+          "criterion": "AC-SUP-010",
+          "requirement_id": "GOV-06.29",
+          "control_id": "CTL-06-03"
+        },
+        {
+          "criterion": "AC-SUP-010",
+          "requirement_id": "GOV-06.29",
+          "control_id": "CTL-20-03"
+        }
+      ]
+    },
+    {
+      "criterion_id": "AC-SUP-011",
+      "links": [
+        {
+          "requirement_id": "GOV-07.02",
+          "control_id": "CTL-07-05"
+        }
+      ],
+      "unmatched": []
+    },
+    {
+      "criterion_id": "AC-SUP-012",
+      "links": [
+        {
+          "requirement_id": "GOV-07.13",
+          "control_id": "CTL-07-02"
+        }
+      ],
+      "unmatched": []
+    },
+    {
+      "criterion_id": "AC-SUP-013",
+      "links": [
+        {
+          "requirement_id": "GOV-08.01",
+          "control_id": "CTL-08-01"
+        },
+        {
+          "requirement_id": "GOV-08.06",
+          "control_id": "CTL-08-01"
+        }
+      ],
+      "unmatched": []
+    },
+    {
+      "criterion_id": "AC-SUP-014",
+      "links": [
+        {
+          "requirement_id": "GOV-08.15",
+          "control_id": "CTL-08-01"
+        }
+      ],
+      "unmatched": []
+    },
+    {
+      "criterion_id": "AC-SUP-015",
+      "links": [
+        {
+          "requirement_id": "GOV-09.06",
+          "control_id": "CTL-09-01"
+        }
+      ],
+      "unmatched": []
+    },
+    {
+      "criterion_id": "AC-SUP-016",
+      "links": [
+        {
+          "requirement_id": "GOV-09.30",
+          "control_id": "CTL-09-05"
+        }
+      ],
+      "unmatched": []
+    },
+    {
+      "criterion_id": "AC-SUP-017",
+      "links": [
+        {
+          "requirement_id": "GOV-09.36",
+          "control_id": "CTL-09-04"
+        }
+      ],
+      "unmatched": []
+    },
+    {
+      "criterion_id": "AC-SUP-018",
+      "links": [
+        {
+          "requirement_id": "GOV-11.26",
+          "control_id": "CTL-11-01"
+        }
+      ],
+      "unmatched": []
+    },
+    {
+      "criterion_id": "AC-SUP-019",
+      "links": [
+        {
+          "requirement_id": "GOV-13.33",
+          "control_id": "CTL-13-04"
+        }
+      ],
+      "unmatched": []
+    },
+    {
+      "criterion_id": "AC-SUP-020",
+      "links": [
+        {
+          "requirement_id": "GOV-15.05",
+          "control_id": "CTL-15-01"
+        },
+        {
+          "requirement_id": "GOV-15.05",
+          "control_id": "CTL-16-05"
+        },
+        {
+          "requirement_id": "EXT-002.09",
+          "control_id": "CTL-16-05"
+        }
+      ],
+      "unmatched": [
+        {
+          "criterion": "AC-SUP-020",
+          "requirement_id": "EXT-002.09",
+          "control_id": "CTL-15-01"
+        }
+      ]
+    },
+    {
+      "criterion_id": "AC-SUP-021",
+      "links": [
+        {
+          "requirement_id": "GOV-15.20",
+          "control_id": "CTL-18-01"
+        },
+        {
+          "requirement_id": "GOV-18.05",
+          "control_id": "CTL-18-01"
+        },
+        {
+          "requirement_id": "GOV-18.11",
+          "control_id": "CTL-18-01"
+        }
+      ],
+      "unmatched": []
+    },
+    {
+      "criterion_id": "AC-SUP-022",
+      "links": [
+        {
+          "requirement_id": "EXT-002.01",
+          "control_id": "CTL-16-04"
+        },
+        {
+          "requirement_id": "EXT-002.02",
+          "control_id": "CTL-16-04"
+        },
+        {
+          "requirement_id": "EXT-002.17",
+          "control_id": "CTL-16-06"
+        }
+      ],
+      "unmatched": [
+        {
+          "criterion": "AC-SUP-022",
+          "requirement_id": "EXT-002.01",
+          "control_id": "CTL-16-06"
+        },
+        {
+          "criterion": "AC-SUP-022",
+          "requirement_id": "EXT-002.02",
+          "control_id": "CTL-16-06"
+        },
+        {
+          "criterion": "AC-SUP-022",
+          "requirement_id": "EXT-002.17",
+          "control_id": "CTL-16-04"
+        }
+      ]
+    },
+    {
+      "criterion_id": "AC-SUP-023",
+      "links": [
+        {
+          "requirement_id": "GOV-17.06",
+          "control_id": "CTL-17-01"
+        },
+        {
+          "requirement_id": "GOV-17.09",
+          "control_id": "CTL-17-01"
+        },
+        {
+          "requirement_id": "GOV-17.11",
+          "control_id": "CTL-17-01"
+        },
+        {
+          "requirement_id": "GOV-17.35",
+          "control_id": "CTL-17-01"
+        }
+      ],
+      "unmatched": []
+    },
+    {
+      "criterion_id": "AC-SUP-024",
+      "links": [
+        {
+          "requirement_id": "GOV-17.28",
+          "control_id": "CTL-17-03"
+        }
+      ],
+      "unmatched": []
+    },
+    {
+      "criterion_id": "AC-SUP-025",
+      "links": [
+        {
+          "requirement_id": "GOV-19.03",
+          "control_id": "CTL-19-01"
+        },
+        {
+          "requirement_id": "GOV-19.04",
+          "control_id": "CTL-19-01"
+        },
+        {
+          "requirement_id": "GOV-19.06",
+          "control_id": "CTL-19-01"
+        }
+      ],
+      "unmatched": []
+    },
+    {
+      "criterion_id": "AC-SUP-026",
+      "links": [
+        {
+          "requirement_id": "GOV-20.35",
+          "control_id": "CTL-20-05"
+        }
+      ],
+      "unmatched": []
+    }
+  ]
+}
