@@ -1,0 +1,820 @@
+{
+  "schema_version": "1.0",
+  "status": "preliminary_taxonomy",
+  "requirements_commit": "935accc79f5daaeb714c88dce45c1aa93103ed62",
+  "notes": "Logical control candidates, not implemented mechanisms. Individual semantic mapping, deduplication, applicability and acceptance remain pending. Approved requirements remain authoritative.",
+  "families": [
+    {
+      "id": "CTL-01",
+      "name": "Governança e autorizações",
+      "source_category": "GOV-01",
+      "controls": [
+        {
+          "id": "CTL-01-01",
+          "name": "Política e precedência",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-01-02",
+          "name": "Autorizações humanas",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-01-03",
+          "name": "Isolamento de projetos",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-01-04",
+          "name": "Registro de decisões",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        }
+      ]
+    },
+    {
+      "id": "CTL-02",
+      "name": "Engenharia e arquitetura",
+      "source_category": "GOV-02",
+      "controls": [
+        {
+          "id": "CTL-02-01",
+          "name": "Arquitetura modular",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-02-02",
+          "name": "Reutilização e regras de negócio",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-02-03",
+          "name": "Validação e erros",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-02-04",
+          "name": "Qualidade de código e dívida técnica",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        }
+      ]
+    },
+    {
+      "id": "CTL-03",
+      "name": "Design System",
+      "source_category": "GOV-03",
+      "controls": [
+        {
+          "id": "CTL-03-01",
+          "name": "Identidade e tokens",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-03-02",
+          "name": "Componentes e estados",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-03-03",
+          "name": "Responsividade e acessibilidade",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-03-04",
+          "name": "Catálogo visual e protótipos",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        }
+      ]
+    },
+    {
+      "id": "CTL-04",
+      "name": "Animações e interações",
+      "source_category": "GOV-04",
+      "controls": [
+        {
+          "id": "CTL-04-01",
+          "name": "Tokens e microinterações",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-04-02",
+          "name": "Efeitos avançados e NIC",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-04-03",
+          "name": "Desempenho adaptativo e movimento reduzido",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        }
+      ]
+    },
+    {
+      "id": "CTL-05",
+      "name": "Memória e contexto",
+      "source_category": "GOV-05",
+      "controls": [
+        {
+          "id": "CTL-05-01",
+          "name": "Memória persistente",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-05-02",
+          "name": "Recuperação seletiva",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-05-03",
+          "name": "Transferência de contexto",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-05-04",
+          "name": "Atualidade e integridade",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        }
+      ]
+    },
+    {
+      "id": "CTL-06",
+      "name": "Escopo e alterações",
+      "source_category": "GOV-06",
+      "controls": [
+        {
+          "id": "CTL-06-01",
+          "name": "Escopo autorizado",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-06-02",
+          "name": "Impacto e módulos protegidos",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-06-03",
+          "name": "Diff e preservação de alterações",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-06-04",
+          "name": "Exceções e reversão",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        }
+      ]
+    },
+    {
+      "id": "CTL-07",
+      "name": "Segurança e permissões",
+      "source_category": "GOV-07",
+      "controls": [
+        {
+          "id": "CTL-07-01",
+          "name": "Permissões e menor privilégio",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-07-02",
+          "name": "Autenticação e sessões",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-07-03",
+          "name": "Segredos e privacidade",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-07-04",
+          "name": "Análise de vulnerabilidades e cadeia de fornecimento",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-07-05",
+          "name": "Ameaças e incidentes",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-07-06",
+          "name": "Proteção contra instruções externas",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        }
+      ]
+    },
+    {
+      "id": "CTL-08",
+      "name": "Integridade de dados",
+      "source_category": "GOV-08",
+      "controls": [
+        {
+          "id": "CTL-08-01",
+          "name": "Modelo e persistência",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-08-02",
+          "name": "Integridade e concorrência",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-08-03",
+          "name": "Migrações e compatibilidade",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-08-04",
+          "name": "Privacidade e retenção",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        }
+      ]
+    },
+    {
+      "id": "CTL-09",
+      "name": "Testes e qualidade",
+      "source_category": "GOV-09",
+      "controls": [
+        {
+          "id": "CTL-09-01",
+          "name": "Planejamento e cobertura",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-09-02",
+          "name": "Testes funcionais e contratos",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-09-03",
+          "name": "Regressão visual e acessibilidade",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-09-04",
+          "name": "Ambientes e dados de teste",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-09-05",
+          "name": "Qualidade das evidências",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        }
+      ]
+    },
+    {
+      "id": "CTL-10",
+      "name": "Documentação",
+      "source_category": "GOV-10",
+      "controls": [
+        {
+          "id": "CTL-10-01",
+          "name": "Fonte oficial e versionamento",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-10-02",
+          "name": "Documentação técnica e operacional",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-10-03",
+          "name": "Decisões arquiteturais e sincronização",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        }
+      ]
+    },
+    {
+      "id": "CTL-11",
+      "name": "Desempenho e monitoramento",
+      "source_category": "GOV-11",
+      "controls": [
+        {
+          "id": "CTL-11-01",
+          "name": "Métricas e baselines",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-11-02",
+          "name": "Eficiência e limites de recursos",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-11-03",
+          "name": "Disponibilidade e alertas",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-11-04",
+          "name": "Recuperação operacional e degradação",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        }
+      ]
+    },
+    {
+      "id": "CTL-12",
+      "name": "Infraestrutura e ambientes",
+      "source_category": "GOV-12",
+      "controls": [
+        {
+          "id": "CTL-12-01",
+          "name": "Ambientes reproduzíveis e isolamento",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-12-02",
+          "name": "Configuração e instalação",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-12-03",
+          "name": "Operação e infraestrutura protegida",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        }
+      ]
+    },
+    {
+      "id": "CTL-13",
+      "name": "Plataformas e distribuição",
+      "source_category": "GOV-13",
+      "controls": [
+        {
+          "id": "CTL-13-01",
+          "name": "Compatibilidade de plataformas",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-13-02",
+          "name": "Offline e sincronização",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-13-03",
+          "name": "Compilação e assinatura",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-13-04",
+          "name": "Distribuição e atualização",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        }
+      ]
+    },
+    {
+      "id": "CTL-14",
+      "name": "Integrações externas",
+      "source_category": "GOV-14",
+      "controls": [
+        {
+          "id": "CTL-14-01",
+          "name": "Contratos e adaptadores",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-14-02",
+          "name": "Comunicação autorizada",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-14-03",
+          "name": "Timeout e idempotência",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-14-04",
+          "name": "Reconciliação e falhas",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        }
+      ]
+    },
+    {
+      "id": "CTL-15",
+      "name": "Orquestração de IA",
+      "source_category": "GOV-15",
+      "controls": [
+        {
+          "id": "CTL-15-01",
+          "name": "Agentes e delegação",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-15-02",
+          "name": "Seleção de modelos",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-15-03",
+          "name": "Concorrência e interrupção",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-15-04",
+          "name": "Avaliação de IA",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        }
+      ]
+    },
+    {
+      "id": "CTL-16",
+      "name": "Gerenciamento de extensões",
+      "source_category": "GOV-16",
+      "controls": [
+        {
+          "id": "CTL-16-01",
+          "name": "Catálogo e compatibilidade",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-16-02",
+          "name": "Auditoria de extensões",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-16-03",
+          "name": "Instalação e ciclo de vida",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-16-04",
+          "name": "MCP Gateway",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-16-05",
+          "name": "LLM Manager",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-16-06",
+          "name": "Plugins e skills",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-16-07",
+          "name": "RAG",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        }
+      ]
+    },
+    {
+      "id": "CTL-17",
+      "name": "Custos e licenciamento",
+      "source_category": "GOV-17",
+      "controls": [
+        {
+          "id": "CTL-17-01",
+          "name": "Orçamento e bloqueio de despesas",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-17-02",
+          "name": "Consumo e tokens",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-17-03",
+          "name": "Licenças e direitos",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-17-04",
+          "name": "Inventário e SBOM",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        }
+      ]
+    },
+    {
+      "id": "CTL-18",
+      "name": "Versionamento e recuperação",
+      "source_category": "GOV-18",
+      "controls": [
+        {
+          "id": "CTL-18-01",
+          "name": "Versionamento e branches",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-18-02",
+          "name": "Checkpoints",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-18-03",
+          "name": "Backup e retenção",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-18-04",
+          "name": "Restauração e recuperação",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        }
+      ]
+    },
+    {
+      "id": "CTL-19",
+      "name": "Requisitos e rastreabilidade",
+      "source_category": "GOV-19",
+      "controls": [
+        {
+          "id": "CTL-19-01",
+          "name": "Identificação e aprovação",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-19-02",
+          "name": "Rastreabilidade",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-19-03",
+          "name": "Mudanças e impactos",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-19-04",
+          "name": "Estados e aplicabilidade",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        }
+      ]
+    },
+    {
+      "id": "CTL-20",
+      "name": "Auditoria e homologação",
+      "source_category": "GOV-20",
+      "controls": [
+        {
+          "id": "CTL-20-01",
+          "name": "Auditoria por risco",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-20-02",
+          "name": "Quality Gates",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-20-03",
+          "name": "Integridade de evidências",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-20-04",
+          "name": "Homologação e publicação",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        },
+        {
+          "id": "CTL-20-05",
+          "name": "Maturidade e indicadores",
+          "status": "proposed_design",
+          "implementation": "unverified",
+          "applicability": "pending_definition",
+          "acceptance": "pending_definition"
+        }
+      ]
+    }
+  ]
+}
