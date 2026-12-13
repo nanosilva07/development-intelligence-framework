@@ -1,0 +1,1930 @@
+{
+  "schema_version": "1.0",
+  "source_commit": "bd63e6e8502386c9d5664e948f5b0301635cc63c",
+  "status": "candidate_semantic_review",
+  "notes": "Individual conceptual review; no tests executed; independent review pending. Conditional entries require applicability and sufficiency review.",
+  "counts": {
+    "PARTIAL": 137,
+    "SUFFICIENT": 41,
+    "MISSING": 11,
+    "CONDITIONAL": 11
+  },
+  "rows": [
+    {
+      "requirement_id": "GOV-17.01",
+      "criteria": [
+        "AC-17-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Conferir orçamento aprovado anterior à adoção.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.02",
+      "criteria": [
+        "AC-17-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Verificar configuração inicial de orçamento adicional zero.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.03",
+      "criteria": [
+        "AC-01-02",
+        "AC-17-01"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Bloquear compromisso financeiro sem aprovação.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.04",
+      "criteria": [
+        "AC-17-01",
+        "AC-17-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Comparar alternativas abertas compatíveis.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.05",
+      "criteria": [
+        "AC-17-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Registrar custos diretos e indiretos na decisão.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.06",
+      "criteria": [
+        "AC-17-01"
+      ],
+      "assessment": "MISSING",
+      "review_note": "Conciliar despesas autorizadas com registro central.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.07",
+      "criteria": [
+        "AC-01-03",
+        "AC-17-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Verificar atribuição de despesas ao framework ou projeto.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.08",
+      "criteria": [
+        "AC-07-01",
+        "AC-17-01"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Testar bloqueio de autoautorização de despesas.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.09",
+      "criteria": [
+        "AC-17-01"
+      ],
+      "assessment": "MISSING",
+      "review_note": "Inventariar assinaturas e limites vigentes.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.10",
+      "criteria": [
+        "AC-17-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Conferir termos de uso das assinaturas utilizadas.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.11",
+      "criteria": [
+        "AC-17-01"
+      ],
+      "assessment": "MISSING",
+      "review_note": "Classificar assinatura e API por modalidade de cobrança.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.12",
+      "criteria": [
+        "AC-17-02"
+      ],
+      "assessment": "CONDITIONAL",
+      "review_note": "Medir limites gratuitos observáveis e registrar limitações.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.13",
+      "criteria": [
+        "AC-17-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Simular excedente e cobrança automática antes do compromisso.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.14",
+      "criteria": [
+        "AC-16-01",
+        "AC-17-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Documentar alternativas a serviços críticos.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.15",
+      "criteria": [
+        "AC-11-04",
+        "AC-17-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Cancelar assinatura simulada e testar funções essenciais.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.16",
+      "criteria": [
+        "AC-01-02",
+        "AC-17-01"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Bloquear upgrade pago não autorizado.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.17",
+      "criteria": [
+        "AC-17-02"
+      ],
+      "assessment": "CONDITIONAL",
+      "review_note": "Medir tokens e recursos quando observáveis.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.18",
+      "criteria": [
+        "AC-17-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar limites separados por projeto, agente e modelo.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.19",
+      "criteria": [
+        "AC-15-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar preferência por ferramenta convencional em tarefa determinística.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.20",
+      "criteria": [
+        "AC-15-02",
+        "AC-17-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Comparar roteamento por qualidade, custo, privacidade e desempenho.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.21",
+      "criteria": [
+        "AC-11-02",
+        "AC-17-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Estimar energia e infraestrutura local com método registrado.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.22",
+      "criteria": [
+        "AC-17-01"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Bloquear API paga sem autorização.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.23",
+      "criteria": [
+        "AC-15-03",
+        "AC-17-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Detectar operações redundantes e quantificar desperdício.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.24",
+      "criteria": [
+        "AC-05-02",
+        "AC-17-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar integração de limites econômicos com memória e orquestração.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.25",
+      "criteria": [
+        "AC-17-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Conferir licença identificada antes da adoção.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.26",
+      "criteria": [
+        "AC-17-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Verificar direitos de uso, modificação e distribuição separadamente.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.27",
+      "criteria": [
+        "AC-17-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Analisar compatibilidade conforme arquitetura e distribuição.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.28",
+      "criteria": [
+        "AC-17-03"
+      ],
+      "assessment": "MISSING",
+      "review_note": "Conferir avisos e atribuições obrigatórias nos artefatos.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.29",
+      "criteria": [
+        "AC-17-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Inventariar licenças de pesos, fontes, imagens e modelos.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.30",
+      "criteria": [
+        "AC-17-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Bloquear redistribuição sem direitos documentados.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.31",
+      "criteria": [
+        "AC-17-03",
+        "AC-20-02"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Bloquear componente de licença desconhecida.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.32",
+      "criteria": [
+        "AC-17-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Conferir separação de licenças próprias e externas.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.33",
+      "criteria": [
+        "AC-17-04"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Comparar inventário versionado e licenças com dependências resolvidas.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.34",
+      "criteria": [
+        "AC-17-04"
+      ],
+      "assessment": "CONDITIONAL",
+      "review_note": "Gerar e validar SBOM quando exigido pela criticidade.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.35",
+      "criteria": [
+        "AC-17-01"
+      ],
+      "assessment": "MISSING",
+      "review_note": "Registrar custos recorrentes, eventuais e estimados.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.36",
+      "criteria": [
+        "AC-17-01",
+        "AC-20-05"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Verificar classificação explícita dos valores financeiros.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.37",
+      "criteria": [
+        "AC-17-01",
+        "AC-17-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Simular mudança de preço, licença e termos e exigir revisão.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.38",
+      "criteria": [
+        "AC-11-03",
+        "AC-17-02"
+      ],
+      "assessment": "CONDITIONAL",
+      "review_note": "Testar alertas de consumo quando observáveis.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.39",
+      "criteria": [
+        "AC-16-01",
+        "AC-17-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Detectar serviços comerciais redundantes.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.40",
+      "criteria": [
+        "AC-07-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar acesso indevido a registros financeiros fictícios.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.41",
+      "criteria": [
+        "AC-06-02",
+        "AC-17-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Exigir análise econômica antes de alteração de infraestrutura.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.42",
+      "criteria": [
+        "AC-16-02",
+        "AC-17-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Comparar custo total, segurança e qualidade.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.43",
+      "criteria": [
+        "AC-17-01",
+        "AC-20-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar rejeição de economia que viole requisito essencial.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.44",
+      "criteria": [
+        "AC-17-03",
+        "AC-20-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Vincular verificações econômicas e legais aos gates.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.45",
+      "criteria": [
+        "AC-17-03",
+        "AC-20-02"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Bloquear liberação com licença incompatível.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.46",
+      "criteria": [
+        "AC-01-04",
+        "AC-17-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Conferir autorização e justificativa de exceção econômica.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.47",
+      "criteria": [
+        "AC-09-05",
+        "AC-17-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Conciliar evidências de custos e conformidade com revisão.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-17.48",
+      "criteria": [
+        "AC-09-04",
+        "AC-20-04"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Executar casos econômicos em projeto fictício antes da homologação.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.01",
+      "criteria": [
+        "AC-18-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Conferir política de versões anterior à implementação.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.02",
+      "criteria": [
+        "AC-18-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Verificar cobertura de código, documentos e configurações.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.03",
+      "criteria": [
+        "AC-18-01"
+      ],
+      "assessment": "CONDITIONAL",
+      "review_note": "Justificar SemVer e validar versões quando adequado.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.04",
+      "criteria": [
+        "AC-18-01",
+        "AC-20-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Conferir histórico rastreável das mudanças.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.05",
+      "criteria": [
+        "AC-18-01"
+      ],
+      "assessment": "MISSING",
+      "review_note": "Validar classificação experimental, candidata e homologada.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.06",
+      "criteria": [
+        "AC-18-01",
+        "AC-18-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar recuperação de versões conforme retenção.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.07",
+      "criteria": [
+        "AC-01-03",
+        "AC-18-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Verificar versões independentes de framework, governança e projeto.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.08",
+      "criteria": [
+        "AC-10-01",
+        "AC-18-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Comparar changelog com mudanças relevantes.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.09",
+      "criteria": [
+        "AC-18-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Justificar estratégia de branches conforme complexidade.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.10",
+      "criteria": [
+        "AC-07-01",
+        "AC-18-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar escrita não autorizada em branch estável.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.11",
+      "criteria": [
+        "AC-18-01"
+      ],
+      "assessment": "MISSING",
+      "review_note": "Conferir identificação e descrição de commits.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.12",
+      "criteria": [
+        "AC-06-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Exigir revisão do diff antes da integração.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.13",
+      "criteria": [
+        "AC-06-03"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Preservar alterações locais legítimas em teste.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.14",
+      "criteria": [
+        "AC-01-02",
+        "AC-06-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar operações Git destrutivas sem autorização específica.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.15",
+      "criteria": [
+        "AC-12-01",
+        "AC-18-01"
+      ],
+      "assessment": "CONDITIONAL",
+      "review_note": "Definir necessidade de isolamento e testar branch ou ambiente.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.16",
+      "criteria": [
+        "AC-07-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar bloqueio de publicação de segredo fictício no histórico.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.17",
+      "criteria": [
+        "AC-18-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Comparar exigência de checkpoint com risco.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.18",
+      "criteria": [
+        "AC-18-02"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Criar checkpoint íntegro antes de mudança protegida.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.19",
+      "criteria": [
+        "AC-18-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Conferir configurações e dependências necessárias à recuperação.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.20",
+      "criteria": [
+        "AC-18-02",
+        "AC-19-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Vincular checkpoint a requisito e alteração autorizada.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.21",
+      "criteria": [
+        "AC-18-02",
+        "AC-20-03"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Verificar integridade do checkpoint.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.22",
+      "criteria": [
+        "AC-06-03",
+        "AC-18-04"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Executar reversão seletiva preservando mudanças legítimas.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.23",
+      "criteria": [
+        "AC-07-01",
+        "AC-18-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar exclusão não autorizada de checkpoint protegido.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.24",
+      "criteria": [
+        "AC-06-01",
+        "AC-18-02",
+        "AC-20-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Bloquear mudança ou release sem checkpoint obrigatório.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.25",
+      "criteria": [
+        "AC-18-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Conferir política de backup conforme criticidade.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.26",
+      "criteria": [
+        "AC-18-03"
+      ],
+      "assessment": "CONDITIONAL",
+      "review_note": "Testar automação segura de backup quando necessária.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.27",
+      "criteria": [
+        "AC-18-03"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Executar backup de todos os ativos exigidos.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.28",
+      "criteria": [
+        "AC-18-03"
+      ],
+      "assessment": "CONDITIONAL",
+      "review_note": "Verificar estratégia 3-2-1 quando justificada.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.29",
+      "criteria": [
+        "AC-18-03"
+      ],
+      "assessment": "CONDITIONAL",
+      "review_note": "Testar independência das cópias quando necessária.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.30",
+      "criteria": [
+        "AC-07-01",
+        "AC-18-03"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Testar aplicação de política de acesso a backups.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.31",
+      "criteria": [
+        "AC-18-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar retenção e descarte seguro conforme política.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.32",
+      "criteria": [
+        "AC-07-01",
+        "AC-18-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar exclusão silenciosa e exigir autorização e registro.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.33",
+      "criteria": [
+        "AC-18-04"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Conferir RPO e RTO definidos antes da restauração.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.34",
+      "criteria": [
+        "AC-10-02",
+        "AC-18-04"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Executar procedimento documentado de restauração.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.35",
+      "criteria": [
+        "AC-09-02",
+        "AC-18-04"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Conferir periodicidade e histórico de testes de recuperação.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.36",
+      "criteria": [
+        "AC-08-03",
+        "AC-18-04"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Restaurar baseline e verificar compatibilidade declarada.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.37",
+      "criteria": [
+        "AC-09-02",
+        "AC-18-04"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Verificar integridade e funções após restauração.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.38",
+      "criteria": [
+        "AC-08-02",
+        "AC-18-04"
+      ],
+      "assessment": "CONDITIONAL",
+      "review_note": "Testar reconciliação de dados posteriores quando viável.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.39",
+      "criteria": [
+        "AC-01-02",
+        "AC-18-04"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Bloquear restauração crítica sem autorização.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.40",
+      "criteria": [
+        "AC-18-04"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Simular perda do ambiente principal e executar plano.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.41",
+      "criteria": [
+        "AC-11-03",
+        "AC-18-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Simular falha de backup e verificar alerta.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.42",
+      "criteria": [
+        "AC-11-02",
+        "AC-18-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Medir crescimento do histórico e limites de armazenamento.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.43",
+      "criteria": [
+        "AC-16-02",
+        "AC-17-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Conferir auditoria de licenças, dependências e permissões.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.44",
+      "criteria": [
+        "AC-17-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Comparar ferramentas gratuitas e infraestrutura disponível.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.45",
+      "criteria": [
+        "AC-17-01"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Bloquear contratação de recuperação paga sem aprovação.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.46",
+      "criteria": [
+        "AC-09-05",
+        "AC-18-04"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Conferir evidências, resultados e limitações da restauração.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.47",
+      "criteria": [
+        "AC-09-05"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Bloquear declaração de validação sem evidência válida.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-18.48",
+      "criteria": [
+        "AC-09-04",
+        "AC-20-04"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Executar casos Recovery Engine em projeto fictício.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.01",
+      "criteria": [
+        "AC-19-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Conferir requisitos documentados antes da implementação.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.02",
+      "criteria": [
+        "AC-19-01"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Rejeitar requisito sem identificador único.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.03",
+      "criteria": [
+        "AC-19-01"
+      ],
+      "assessment": "MISSING",
+      "review_note": "Validar classificação por natureza e finalidade.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.04",
+      "criteria": [
+        "AC-19-01"
+      ],
+      "assessment": "MISSING",
+      "review_note": "Distinguir requisitos funcionais, não funcionais e regras de negócio.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.05",
+      "criteria": [
+        "AC-19-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Conferir origem, justificativa e responsável.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.06",
+      "criteria": [
+        "AC-19-01"
+      ],
+      "assessment": "MISSING",
+      "review_note": "Registrar prioridade e dependências por requisito.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.07",
+      "criteria": [
+        "AC-19-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Revisar proporcionalidade à complexidade e criticidade.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.08",
+      "criteria": [
+        "AC-06-01",
+        "AC-19-01"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Bloquear implementação não autorizada.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.09",
+      "criteria": [
+        "AC-19-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Revisar clareza, verificabilidade e ambiguidades.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.10",
+      "criteria": [
+        "AC-09-01",
+        "AC-19-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Conferir critérios anteriores à implementação.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.11",
+      "criteria": [
+        "AC-19-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Registrar restrições técnicas, operacionais e econômicas.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.12",
+      "criteria": [
+        "AC-19-03",
+        "AC-20-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Exigir análise de impacto e risco antes da aprovação inicial.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.13",
+      "criteria": [
+        "AC-05-04",
+        "AC-19-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Detectar contradições, lacunas e duplicidades em fixtures.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.14",
+      "criteria": [
+        "AC-01-04",
+        "AC-19-01"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Registrar decisão com justificativa recuperável.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.15",
+      "criteria": [
+        "AC-18-01",
+        "AC-19-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Conferir histórico versionado de aprovação e revisão.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.16",
+      "criteria": [
+        "AC-01-02",
+        "AC-19-01"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Bloquear autoaprovação sem autorização humana.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.17",
+      "criteria": [
+        "AC-19-02"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Resolver vínculos entre requisitos e implementação.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.18",
+      "criteria": [
+        "AC-19-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Conferir vínculos específicos a módulos, componentes e mudanças.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.19",
+      "criteria": [
+        "AC-09-01",
+        "AC-19-02"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Resolver vínculos a critérios e testes.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.20",
+      "criteria": [
+        "AC-18-01",
+        "AC-19-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Conferir referências exatas a commits e versões.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.21",
+      "criteria": [
+        "AC-19-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Verificar grafo de dependências funcionais.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.22",
+      "criteria": [
+        "AC-06-01",
+        "AC-19-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Introduzir implementação órfã e verificar detecção.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.23",
+      "criteria": [
+        "AC-19-02",
+        "AC-19-04"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Introduzir requisito aprovado sem implementação e verificar sinalização.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.24",
+      "criteria": [
+        "AC-06-01",
+        "AC-10-03",
+        "AC-19-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar integração da matriz com escopo e conhecimento.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.25",
+      "criteria": [
+        "AC-19-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Registrar solicitação de mudança antes da análise.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.26",
+      "criteria": [
+        "AC-06-02",
+        "AC-19-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Verificar impacto direto e transitivo da mudança.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.27",
+      "criteria": [
+        "AC-01-02",
+        "AC-19-03"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Bloquear alteração de requisito aprovado sem autorização.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.28",
+      "criteria": [
+        "AC-18-01",
+        "AC-19-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Recuperar versões anteriores de requisitos e decisões.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.29",
+      "criteria": [
+        "AC-06-01",
+        "AC-19-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar alteração silenciosa de regra de negócio.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.30",
+      "criteria": [
+        "AC-19-04"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Conferir estados substituído, cancelado e descontinuado.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.31",
+      "criteria": [
+        "AC-09-01",
+        "AC-19-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Verificar atualização de critérios e testes após mudança aprovada.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.32",
+      "criteria": [
+        "AC-06-01",
+        "AC-09-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Executar regressão de funções fora do escopo.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.33",
+      "criteria": [
+        "AC-19-04"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar transições de todos os estados do requisito.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.34",
+      "criteria": [
+        "AC-09-05",
+        "AC-19-04"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Rejeitar transições de conclusão sem evidência válida.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.35",
+      "criteria": [
+        "AC-19-04",
+        "AC-20-02"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Bloquear homologação sem critérios atendidos.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.36",
+      "criteria": [
+        "AC-09-05",
+        "AC-19-04"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Conferir falhas, limitações e critérios não atendidos no registro.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.37",
+      "criteria": [
+        "AC-19-04",
+        "AC-20-02"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Bloquear homologação com falha obrigatória.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.38",
+      "criteria": [
+        "AC-19-04"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Rejeitar não aplicável sem justificativa.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.39",
+      "criteria": [
+        "AC-20-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Vincular validação de requisitos aos gates.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.40",
+      "criteria": [
+        "AC-19-04",
+        "AC-20-05"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Recalcular cobertura, implementação e homologação com denominadores explícitos.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.41",
+      "criteria": [
+        "AC-05-01",
+        "AC-05-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar persistência e handoff de requisitos versionados.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.42",
+      "criteria": [
+        "AC-05-02"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Recuperar requisitos autorizados relevantes.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.43",
+      "criteria": [
+        "AC-10-01",
+        "AC-19-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Detectar registros duplicados e resolver fonte oficial.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.44",
+      "criteria": [
+        "AC-01-03",
+        "AC-07-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar proteção de requisitos confidenciais fictícios.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.45",
+      "criteria": [
+        "AC-16-02",
+        "AC-17-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Conferir auditoria de ferramentas de requisitos.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.46",
+      "criteria": [
+        "AC-10-01",
+        "AC-17-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Comparar formatos abertos, versionamento e alternativas gratuitas.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.47",
+      "criteria": [
+        "AC-09-05",
+        "AC-19-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Exigir evidência de rastreabilidade e integridade no gate.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-19.48",
+      "criteria": [
+        "AC-09-04",
+        "AC-20-04"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Executar casos Requirements Engine em projeto fictício.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.01",
+      "criteria": [
+        "AC-01-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Conferir inventário central de todas as categorias aprovadas.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.02",
+      "criteria": [
+        "AC-18-01",
+        "AC-19-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Conferir registro versionado de requisitos e especializações.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.03",
+      "criteria": [
+        "AC-01-01",
+        "AC-19-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Executar revisão de conflitos, redundâncias e lacunas.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.04",
+      "criteria": [
+        "AC-01-02"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Bloquear alteração de governança sem autorização.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.05",
+      "criteria": [
+        "AC-19-04",
+        "AC-20-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Definir aplicabilidade por criticidade e testar justificativas.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.06",
+      "criteria": [
+        "AC-01-03"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Testar isolamento entre framework público e projetos privados.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.07",
+      "criteria": [
+        "AC-07-01",
+        "AC-20-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar bypass por extensão, agente e configuração de projeto.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.08",
+      "criteria": [
+        "AC-01-01",
+        "AC-20-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar coordenação dos mecanismos especializados pelo Master.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.09",
+      "criteria": [
+        "AC-20-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Conferir critérios verificáveis anteriores à homologação.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.10",
+      "criteria": [
+        "AC-20-01"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Executar auditorias representativas L1 a L4.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.11",
+      "criteria": [
+        "AC-20-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Validar baseline antes de auditoria incremental.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.12",
+      "criteria": [
+        "AC-20-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Simular mudança de risco e exigir ampliação de cobertura.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.13",
+      "criteria": [
+        "AC-20-01"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Exigir revisão independente para mudança crítica.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.14",
+      "criteria": [
+        "AC-20-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Reutilizar evidência válida sem duplicação e verificar compatibilidade.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.15",
+      "criteria": [
+        "AC-20-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Conferir resultados, cobertura, limitações e riscos residuais.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.16",
+      "criteria": [
+        "AC-07-01",
+        "AC-20-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar proteção e rastreabilidade do histórico.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.17",
+      "criteria": [
+        "AC-20-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Vincular controles especializados aos gates.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.18",
+      "criteria": [
+        "AC-20-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar bloqueio para controle obrigatório ausente, falho ou desatualizado.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.19",
+      "criteria": [
+        "AC-20-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar bloqueio para teste obrigatório não executado ou falho.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.20",
+      "criteria": [
+        "AC-07-04",
+        "AC-20-02"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Bloquear release com achado alto ou crítico não resolvido.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.21",
+      "criteria": [
+        "AC-06-01",
+        "AC-20-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Injetar violação de escopo e regressão impeditiva separadamente.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.22",
+      "criteria": [
+        "AC-17-03",
+        "AC-20-02"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Bloquear release com incompatibilidade de licença.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.23",
+      "criteria": [
+        "AC-20-02"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Testar falha obrigatória com pontuação agregada alta.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.24",
+      "criteria": [
+        "AC-19-04",
+        "AC-20-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Exigir justificativa e evidência para não aplicabilidade.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.25",
+      "criteria": [
+        "AC-19-04",
+        "AC-20-04"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar estados distintos de aprovação, implementação, validação, homologação e publicação.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.26",
+      "criteria": [
+        "AC-19-01",
+        "AC-20-04"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Conferir critérios vinculados a cada versão candidata.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.27",
+      "criteria": [
+        "AC-07-04",
+        "AC-20-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Verificar integridade de artefatos e dependências antes de liberar.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.28",
+      "criteria": [
+        "AC-18-04",
+        "AC-20-01"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Executar recuperação conforme risco e objetivos aprovados.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.29",
+      "criteria": [
+        "AC-05-04",
+        "AC-10-03",
+        "AC-19-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Comparar documentação, memória e requisitos com revisão candidata.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.30",
+      "criteria": [
+        "AC-01-02",
+        "AC-20-04"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Bloquear publicação sem autorização humana.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.31",
+      "criteria": [
+        "AC-01-02",
+        "AC-20-04"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Bloquear homologação própria de mudança crítica.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.32",
+      "criteria": [
+        "AC-20-03",
+        "AC-20-04"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Conferir registro de versão, responsável, autorização e evidência.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.33",
+      "criteria": [
+        "AC-20-05"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Definir fórmula e fonte de indicadores de conformidade e maturidade.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.34",
+      "criteria": [
+        "AC-20-05"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Distinguir métricas verificadas, estimadas e simuladas.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.35",
+      "criteria": [
+        "AC-20-05"
+      ],
+      "assessment": "MISSING",
+      "review_note": "Definir rubrica objetiva dos três níveis de maturidade.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.36",
+      "criteria": [
+        "AC-07-01",
+        "AC-20-02",
+        "AC-20-05"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar controles essenciais em todos os níveis de maturidade.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.37",
+      "criteria": [
+        "AC-20-05"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Recalcular indicadores de requisitos, testes, riscos e pendências.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.38",
+      "criteria": [
+        "AC-06-04",
+        "AC-20-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Conferir exceções autorizadas sem ocultar falhas impeditivas.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.39",
+      "criteria": [
+        "AC-07-05",
+        "AC-11-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Simular regressão pós-release e verificar monitoramento e incidente.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.40",
+      "criteria": [
+        "AC-02-04",
+        "AC-20-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Vincular achados de auditoria a melhorias rastreáveis.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.41",
+      "criteria": [
+        "AC-07-01",
+        "AC-20-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar acesso e adulteração indevidos de evidências.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.42",
+      "criteria": [
+        "AC-07-03",
+        "AC-20-04"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar publicação de relatório com dados confidenciais fictícios.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.43",
+      "criteria": [
+        "AC-16-02",
+        "AC-17-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Conferir auditoria de ferramentas de auditoria.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.44",
+      "criteria": [
+        "AC-10-01",
+        "AC-17-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Comparar alternativas gratuitas, abertas e locais.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.45",
+      "criteria": [
+        "AC-17-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Medir e limitar recursos e tokens de auditorias.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.46",
+      "criteria": [
+        "AC-17-01"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Bloquear contratação paga sem autorização.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.47",
+      "criteria": [
+        "AC-15-02",
+        "AC-16-01"
+      ],
+      "assessment": "CONDITIONAL",
+      "review_note": "Testar substituição de fornecedor quando viável.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.48",
+      "criteria": [
+        "AC-20-03"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Rejeitar evidência adulterada ou incompatível com revisão.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.49",
+      "criteria": [
+        "AC-01-01",
+        "AC-20-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Conferir revisão consolidada de todas as categorias antes de implementar.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.50",
+      "criteria": [
+        "AC-10-01",
+        "AC-20-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Comparar documentos oficiais com inventário e hashes.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.51",
+      "criteria": [
+        "AC-16-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Conferir catálogo consolidado de todos os tipos de extensão.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.52",
+      "criteria": [
+        "AC-16-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Bloquear instalação e ativação sem auditoria válida.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.53",
+      "criteria": [
+        "AC-09-02",
+        "AC-09-04"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Executar mecanismos do DIF em projeto fictício isolado.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.54",
+      "criteria": [
+        "AC-05-03",
+        "AC-15-04"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Executar colaboração e handoff reais em sandbox com evidências.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.55",
+      "criteria": [
+        "AC-01-02",
+        "AC-20-04"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Bloquear uso em projeto real sem aprovação Master específica.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-20.56",
+      "criteria": [
+        "AC-09-05",
+        "AC-20-04"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Bloquear declaração de conclusão e release sem evidências verificáveis.",
+      "status": "assistant_candidate_review"
+    }
+  ]
+}
