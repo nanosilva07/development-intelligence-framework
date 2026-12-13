@@ -1,0 +1,2959 @@
+{
+  "schema_version": "1.0",
+  "registry_commit": "c4b03d56ea6017f18a1c48c02f90f541e094dd41",
+  "status": "semantic_candidate_mapping",
+  "notes": "Assistant-reviewed candidate links; independent review, pillar-level semantic mapping and acceptance remain pending. Not implementation evidence.",
+  "rows": [
+    {
+      "requirement_id": "GOV-15.01",
+      "control_ids": [
+        "CTL-15-01",
+        "CTL-19-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.02",
+      "control_ids": [
+        "CTL-15-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.03",
+      "control_ids": [
+        "CTL-15-02",
+        "CTL-16-05"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.04",
+      "control_ids": [
+        "CTL-15-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.05",
+      "control_ids": [
+        "CTL-15-01",
+        "CTL-16-05"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.06",
+      "control_ids": [
+        "CTL-15-02",
+        "CTL-17-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.07",
+      "control_ids": [
+        "CTL-15-02",
+        "CTL-11-04"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.08",
+      "control_ids": [
+        "CTL-17-01",
+        "CTL-15-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.09",
+      "control_ids": [
+        "CTL-15-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.10",
+      "control_ids": [
+        "CTL-06-01",
+        "CTL-19-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.11",
+      "control_ids": [
+        "CTL-15-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.12",
+      "control_ids": [
+        "CTL-15-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.13",
+      "control_ids": [
+        "CTL-15-03",
+        "CTL-06-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.14",
+      "control_ids": [
+        "CTL-15-01",
+        "CTL-19-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.15",
+      "control_ids": [
+        "CTL-20-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.16",
+      "control_ids": [
+        "CTL-01-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.17",
+      "control_ids": [
+        "CTL-05-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.18",
+      "control_ids": [
+        "CTL-05-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.19",
+      "control_ids": [
+        "CTL-05-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.20",
+      "control_ids": [
+        "CTL-18-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.21",
+      "control_ids": [
+        "CTL-05-03",
+        "CTL-19-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.22",
+      "control_ids": [
+        "CTL-05-04"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.23",
+      "control_ids": [
+        "CTL-01-03",
+        "CTL-07-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.24",
+      "control_ids": [
+        "CTL-15-04",
+        "CTL-09-05"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.25",
+      "control_ids": [
+        "CTL-07-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.26",
+      "control_ids": [
+        "CTL-07-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.27",
+      "control_ids": [
+        "CTL-07-01",
+        "CTL-06-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.28",
+      "control_ids": [
+        "CTL-07-06"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.29",
+      "control_ids": [
+        "CTL-07-06"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.30",
+      "control_ids": [
+        "CTL-01-02",
+        "CTL-07-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.31",
+      "control_ids": [
+        "CTL-07-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.32",
+      "control_ids": [
+        "CTL-07-03",
+        "CTL-07-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.33",
+      "control_ids": [
+        "CTL-15-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.34",
+      "control_ids": [
+        "CTL-15-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.35",
+      "control_ids": [
+        "CTL-15-02",
+        "CTL-17-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.36",
+      "control_ids": [
+        "CTL-17-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.37",
+      "control_ids": [
+        "CTL-15-03",
+        "CTL-17-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.38",
+      "control_ids": [
+        "CTL-15-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.39",
+      "control_ids": [
+        "CTL-17-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.40",
+      "control_ids": [
+        "CTL-17-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.41",
+      "control_ids": [
+        "CTL-15-04",
+        "CTL-09-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.42",
+      "control_ids": [
+        "CTL-15-04",
+        "CTL-09-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.43",
+      "control_ids": [
+        "CTL-09-05"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.44",
+      "control_ids": [
+        "CTL-09-01",
+        "CTL-20-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.45",
+      "control_ids": [
+        "CTL-15-04"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.46",
+      "control_ids": [
+        "CTL-15-04",
+        "CTL-09-05"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.47",
+      "control_ids": [
+        "CTL-20-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.48",
+      "control_ids": [
+        "CTL-09-05",
+        "CTL-20-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.49",
+      "control_ids": [
+        "CTL-16-02",
+        "CTL-17-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.50",
+      "control_ids": [
+        "CTL-16-05",
+        "CTL-18-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.51",
+      "control_ids": [
+        "CTL-20-03",
+        "CTL-07-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.52",
+      "control_ids": [
+        "CTL-15-03",
+        "CTL-07-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.53",
+      "control_ids": [
+        "CTL-18-04"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.54",
+      "control_ids": [
+        "CTL-10-02",
+        "CTL-17-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.55",
+      "control_ids": [
+        "CTL-09-05",
+        "CTL-20-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-15.56",
+      "control_ids": [
+        "CTL-09-04",
+        "CTL-20-04"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.01",
+      "control_ids": [
+        "CTL-16-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.02",
+      "control_ids": [
+        "CTL-16-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.03",
+      "control_ids": [
+        "CTL-16-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.04",
+      "control_ids": [
+        "CTL-16-01",
+        "CTL-17-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.05",
+      "control_ids": [
+        "CTL-16-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.06",
+      "control_ids": [
+        "CTL-16-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.07",
+      "control_ids": [
+        "CTL-16-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.08",
+      "control_ids": [
+        "CTL-01-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.09",
+      "control_ids": [
+        "CTL-16-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.10",
+      "control_ids": [
+        "CTL-16-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.11",
+      "control_ids": [
+        "CTL-16-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.12",
+      "control_ids": [
+        "CTL-16-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.13",
+      "control_ids": [
+        "CTL-16-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.14",
+      "control_ids": [
+        "CTL-16-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.15",
+      "control_ids": [
+        "CTL-01-04",
+        "CTL-16-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.16",
+      "control_ids": [
+        "CTL-16-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.17",
+      "control_ids": [
+        "CTL-16-02",
+        "CTL-07-04"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.18",
+      "control_ids": [
+        "CTL-16-02",
+        "CTL-20-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.19",
+      "control_ids": [
+        "CTL-16-02",
+        "CTL-07-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.20",
+      "control_ids": [
+        "CTL-07-04"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.21",
+      "control_ids": [
+        "CTL-07-06"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.22",
+      "control_ids": [
+        "CTL-16-02",
+        "CTL-07-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.23",
+      "control_ids": [
+        "CTL-07-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.24",
+      "control_ids": [
+        "CTL-20-02",
+        "CTL-07-04"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.25",
+      "control_ids": [
+        "CTL-01-02",
+        "CTL-16-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.26",
+      "control_ids": [
+        "CTL-09-04",
+        "CTL-16-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.27",
+      "control_ids": [
+        "CTL-16-03",
+        "CTL-18-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.28",
+      "control_ids": [
+        "CTL-16-03",
+        "CTL-12-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.29",
+      "control_ids": [
+        "CTL-01-02",
+        "CTL-16-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.30",
+      "control_ids": [
+        "CTL-16-02",
+        "CTL-16-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.31",
+      "control_ids": [
+        "CTL-16-03",
+        "CTL-18-04"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.32",
+      "control_ids": [
+        "CTL-09-02",
+        "CTL-16-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.33",
+      "control_ids": [
+        "CTL-16-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.34",
+      "control_ids": [
+        "CTL-16-06"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.35",
+      "control_ids": [
+        "CTL-05-02",
+        "CTL-16-06"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.36",
+      "control_ids": [
+        "CTL-15-03",
+        "CTL-16-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.37",
+      "control_ids": [
+        "CTL-17-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.38",
+      "control_ids": [
+        "CTL-16-03",
+        "CTL-11-04"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.39",
+      "control_ids": [
+        "CTL-07-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.40",
+      "control_ids": [
+        "CTL-15-01",
+        "CTL-16-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.41",
+      "control_ids": [
+        "CTL-17-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.42",
+      "control_ids": [
+        "CTL-17-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.43",
+      "control_ids": [
+        "CTL-17-01",
+        "CTL-17-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.44",
+      "control_ids": [
+        "CTL-17-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.45",
+      "control_ids": [
+        "CTL-17-01",
+        "CTL-17-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.46",
+      "control_ids": [
+        "CTL-16-03",
+        "CTL-20-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.47",
+      "control_ids": [
+        "CTL-07-04",
+        "CTL-16-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.48",
+      "control_ids": [
+        "CTL-16-01",
+        "CTL-10-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.49",
+      "control_ids": [
+        "CTL-09-05",
+        "CTL-16-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.50",
+      "control_ids": [
+        "CTL-20-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.51",
+      "control_ids": [
+        "CTL-19-02",
+        "CTL-16-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.52",
+      "control_ids": [
+        "CTL-10-02",
+        "CTL-16-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.53",
+      "control_ids": [
+        "CTL-09-05"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.54",
+      "control_ids": [
+        "CTL-20-01",
+        "CTL-16-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.55",
+      "control_ids": [
+        "CTL-18-04",
+        "CTL-16-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-16.56",
+      "control_ids": [
+        "CTL-09-04",
+        "CTL-20-04"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.01",
+      "control_ids": [
+        "CTL-17-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.02",
+      "control_ids": [
+        "CTL-17-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.03",
+      "control_ids": [
+        "CTL-17-01",
+        "CTL-01-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.04",
+      "control_ids": [
+        "CTL-17-01",
+        "CTL-17-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.05",
+      "control_ids": [
+        "CTL-17-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.06",
+      "control_ids": [
+        "CTL-17-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.07",
+      "control_ids": [
+        "CTL-17-01",
+        "CTL-01-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.08",
+      "control_ids": [
+        "CTL-17-01",
+        "CTL-07-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.09",
+      "control_ids": [
+        "CTL-17-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.10",
+      "control_ids": [
+        "CTL-17-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.11",
+      "control_ids": [
+        "CTL-17-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.12",
+      "control_ids": [
+        "CTL-17-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.13",
+      "control_ids": [
+        "CTL-17-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.14",
+      "control_ids": [
+        "CTL-17-01",
+        "CTL-16-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.15",
+      "control_ids": [
+        "CTL-17-01",
+        "CTL-11-04"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.16",
+      "control_ids": [
+        "CTL-17-01",
+        "CTL-01-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.17",
+      "control_ids": [
+        "CTL-17-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.18",
+      "control_ids": [
+        "CTL-17-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.19",
+      "control_ids": [
+        "CTL-15-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.20",
+      "control_ids": [
+        "CTL-15-02",
+        "CTL-17-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.21",
+      "control_ids": [
+        "CTL-17-01",
+        "CTL-11-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.22",
+      "control_ids": [
+        "CTL-17-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.23",
+      "control_ids": [
+        "CTL-17-02",
+        "CTL-15-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.24",
+      "control_ids": [
+        "CTL-17-02",
+        "CTL-05-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.25",
+      "control_ids": [
+        "CTL-17-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.26",
+      "control_ids": [
+        "CTL-17-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.27",
+      "control_ids": [
+        "CTL-17-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.28",
+      "control_ids": [
+        "CTL-17-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.29",
+      "control_ids": [
+        "CTL-17-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.30",
+      "control_ids": [
+        "CTL-17-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.31",
+      "control_ids": [
+        "CTL-17-03",
+        "CTL-20-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.32",
+      "control_ids": [
+        "CTL-17-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.33",
+      "control_ids": [
+        "CTL-17-04"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.34",
+      "control_ids": [
+        "CTL-17-04"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.35",
+      "control_ids": [
+        "CTL-17-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.36",
+      "control_ids": [
+        "CTL-17-01",
+        "CTL-20-05"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.37",
+      "control_ids": [
+        "CTL-17-01",
+        "CTL-17-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.38",
+      "control_ids": [
+        "CTL-17-02",
+        "CTL-11-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.39",
+      "control_ids": [
+        "CTL-17-01",
+        "CTL-16-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.40",
+      "control_ids": [
+        "CTL-07-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.41",
+      "control_ids": [
+        "CTL-17-01",
+        "CTL-06-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.42",
+      "control_ids": [
+        "CTL-17-01",
+        "CTL-16-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.43",
+      "control_ids": [
+        "CTL-17-01",
+        "CTL-20-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.44",
+      "control_ids": [
+        "CTL-20-02",
+        "CTL-17-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.45",
+      "control_ids": [
+        "CTL-20-02",
+        "CTL-17-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.46",
+      "control_ids": [
+        "CTL-17-01",
+        "CTL-01-04"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.47",
+      "control_ids": [
+        "CTL-09-05",
+        "CTL-17-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-17.48",
+      "control_ids": [
+        "CTL-09-04",
+        "CTL-20-04"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.01",
+      "control_ids": [
+        "CTL-18-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.02",
+      "control_ids": [
+        "CTL-18-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.03",
+      "control_ids": [
+        "CTL-18-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.04",
+      "control_ids": [
+        "CTL-18-01",
+        "CTL-20-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.05",
+      "control_ids": [
+        "CTL-18-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.06",
+      "control_ids": [
+        "CTL-18-01",
+        "CTL-18-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.07",
+      "control_ids": [
+        "CTL-18-01",
+        "CTL-01-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.08",
+      "control_ids": [
+        "CTL-18-01",
+        "CTL-10-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.09",
+      "control_ids": [
+        "CTL-18-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.10",
+      "control_ids": [
+        "CTL-18-01",
+        "CTL-07-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.11",
+      "control_ids": [
+        "CTL-18-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.12",
+      "control_ids": [
+        "CTL-06-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.13",
+      "control_ids": [
+        "CTL-06-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.14",
+      "control_ids": [
+        "CTL-01-02",
+        "CTL-06-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.15",
+      "control_ids": [
+        "CTL-12-01",
+        "CTL-18-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.16",
+      "control_ids": [
+        "CTL-07-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.17",
+      "control_ids": [
+        "CTL-18-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.18",
+      "control_ids": [
+        "CTL-18-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.19",
+      "control_ids": [
+        "CTL-18-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.20",
+      "control_ids": [
+        "CTL-18-02",
+        "CTL-19-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.21",
+      "control_ids": [
+        "CTL-18-02",
+        "CTL-20-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.22",
+      "control_ids": [
+        "CTL-18-04",
+        "CTL-06-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.23",
+      "control_ids": [
+        "CTL-18-02",
+        "CTL-07-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.24",
+      "control_ids": [
+        "CTL-18-02",
+        "CTL-20-02",
+        "CTL-06-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.25",
+      "control_ids": [
+        "CTL-18-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.26",
+      "control_ids": [
+        "CTL-18-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.27",
+      "control_ids": [
+        "CTL-18-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.28",
+      "control_ids": [
+        "CTL-18-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.29",
+      "control_ids": [
+        "CTL-18-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.30",
+      "control_ids": [
+        "CTL-18-03",
+        "CTL-07-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.31",
+      "control_ids": [
+        "CTL-18-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.32",
+      "control_ids": [
+        "CTL-18-03",
+        "CTL-07-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.33",
+      "control_ids": [
+        "CTL-18-04"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.34",
+      "control_ids": [
+        "CTL-18-04",
+        "CTL-10-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.35",
+      "control_ids": [
+        "CTL-18-04",
+        "CTL-09-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.36",
+      "control_ids": [
+        "CTL-18-04",
+        "CTL-08-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.37",
+      "control_ids": [
+        "CTL-18-04",
+        "CTL-09-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.38",
+      "control_ids": [
+        "CTL-18-04",
+        "CTL-08-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.39",
+      "control_ids": [
+        "CTL-18-04",
+        "CTL-01-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.40",
+      "control_ids": [
+        "CTL-18-04"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.41",
+      "control_ids": [
+        "CTL-18-03",
+        "CTL-11-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.42",
+      "control_ids": [
+        "CTL-11-02",
+        "CTL-18-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.43",
+      "control_ids": [
+        "CTL-16-02",
+        "CTL-17-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.44",
+      "control_ids": [
+        "CTL-17-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.45",
+      "control_ids": [
+        "CTL-17-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.46",
+      "control_ids": [
+        "CTL-09-05",
+        "CTL-18-04"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.47",
+      "control_ids": [
+        "CTL-09-05"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-18.48",
+      "control_ids": [
+        "CTL-09-04",
+        "CTL-20-04"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.01",
+      "control_ids": [
+        "CTL-19-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.02",
+      "control_ids": [
+        "CTL-19-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.03",
+      "control_ids": [
+        "CTL-19-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.04",
+      "control_ids": [
+        "CTL-19-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.05",
+      "control_ids": [
+        "CTL-19-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.06",
+      "control_ids": [
+        "CTL-19-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.07",
+      "control_ids": [
+        "CTL-19-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.08",
+      "control_ids": [
+        "CTL-19-01",
+        "CTL-06-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.09",
+      "control_ids": [
+        "CTL-19-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.10",
+      "control_ids": [
+        "CTL-19-01",
+        "CTL-09-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.11",
+      "control_ids": [
+        "CTL-19-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.12",
+      "control_ids": [
+        "CTL-19-03",
+        "CTL-20-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.13",
+      "control_ids": [
+        "CTL-19-01",
+        "CTL-05-04"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.14",
+      "control_ids": [
+        "CTL-01-04",
+        "CTL-19-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.15",
+      "control_ids": [
+        "CTL-19-01",
+        "CTL-18-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.16",
+      "control_ids": [
+        "CTL-01-02",
+        "CTL-19-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.17",
+      "control_ids": [
+        "CTL-19-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.18",
+      "control_ids": [
+        "CTL-19-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.19",
+      "control_ids": [
+        "CTL-19-02",
+        "CTL-09-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.20",
+      "control_ids": [
+        "CTL-19-02",
+        "CTL-18-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.21",
+      "control_ids": [
+        "CTL-19-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.22",
+      "control_ids": [
+        "CTL-19-02",
+        "CTL-06-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.23",
+      "control_ids": [
+        "CTL-19-02",
+        "CTL-19-04"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.24",
+      "control_ids": [
+        "CTL-19-02",
+        "CTL-06-01",
+        "CTL-10-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.25",
+      "control_ids": [
+        "CTL-19-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.26",
+      "control_ids": [
+        "CTL-19-03",
+        "CTL-06-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.27",
+      "control_ids": [
+        "CTL-19-03",
+        "CTL-01-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.28",
+      "control_ids": [
+        "CTL-19-03",
+        "CTL-18-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.29",
+      "control_ids": [
+        "CTL-19-03",
+        "CTL-06-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.30",
+      "control_ids": [
+        "CTL-19-04"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.31",
+      "control_ids": [
+        "CTL-19-03",
+        "CTL-09-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.32",
+      "control_ids": [
+        "CTL-06-01",
+        "CTL-09-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.33",
+      "control_ids": [
+        "CTL-19-04"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.34",
+      "control_ids": [
+        "CTL-19-04",
+        "CTL-09-05"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.35",
+      "control_ids": [
+        "CTL-19-04",
+        "CTL-20-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.36",
+      "control_ids": [
+        "CTL-19-04",
+        "CTL-09-05"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.37",
+      "control_ids": [
+        "CTL-20-02",
+        "CTL-19-04"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.38",
+      "control_ids": [
+        "CTL-19-04"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.39",
+      "control_ids": [
+        "CTL-20-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.40",
+      "control_ids": [
+        "CTL-20-05",
+        "CTL-19-04"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.41",
+      "control_ids": [
+        "CTL-05-01",
+        "CTL-05-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.42",
+      "control_ids": [
+        "CTL-05-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.43",
+      "control_ids": [
+        "CTL-10-01",
+        "CTL-19-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.44",
+      "control_ids": [
+        "CTL-07-03",
+        "CTL-01-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.45",
+      "control_ids": [
+        "CTL-16-02",
+        "CTL-17-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.46",
+      "control_ids": [
+        "CTL-17-01",
+        "CTL-10-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.47",
+      "control_ids": [
+        "CTL-09-05",
+        "CTL-19-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-19.48",
+      "control_ids": [
+        "CTL-09-04",
+        "CTL-20-04"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.01",
+      "control_ids": [
+        "CTL-01-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.02",
+      "control_ids": [
+        "CTL-19-01",
+        "CTL-18-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.03",
+      "control_ids": [
+        "CTL-01-01",
+        "CTL-19-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.04",
+      "control_ids": [
+        "CTL-01-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.05",
+      "control_ids": [
+        "CTL-19-04",
+        "CTL-20-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.06",
+      "control_ids": [
+        "CTL-01-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.07",
+      "control_ids": [
+        "CTL-07-01",
+        "CTL-20-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.08",
+      "control_ids": [
+        "CTL-01-01",
+        "CTL-20-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.09",
+      "control_ids": [
+        "CTL-20-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.10",
+      "control_ids": [
+        "CTL-20-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.11",
+      "control_ids": [
+        "CTL-20-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.12",
+      "control_ids": [
+        "CTL-20-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.13",
+      "control_ids": [
+        "CTL-20-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.14",
+      "control_ids": [
+        "CTL-20-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.15",
+      "control_ids": [
+        "CTL-20-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.16",
+      "control_ids": [
+        "CTL-20-03",
+        "CTL-07-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.17",
+      "control_ids": [
+        "CTL-20-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.18",
+      "control_ids": [
+        "CTL-20-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.19",
+      "control_ids": [
+        "CTL-20-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.20",
+      "control_ids": [
+        "CTL-20-02",
+        "CTL-07-04"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.21",
+      "control_ids": [
+        "CTL-20-02",
+        "CTL-06-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.22",
+      "control_ids": [
+        "CTL-20-02",
+        "CTL-17-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.23",
+      "control_ids": [
+        "CTL-20-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.24",
+      "control_ids": [
+        "CTL-19-04",
+        "CTL-20-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.25",
+      "control_ids": [
+        "CTL-19-04",
+        "CTL-20-04"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.26",
+      "control_ids": [
+        "CTL-19-01",
+        "CTL-20-04"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.27",
+      "control_ids": [
+        "CTL-20-03",
+        "CTL-07-04"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.28",
+      "control_ids": [
+        "CTL-18-04",
+        "CTL-20-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.29",
+      "control_ids": [
+        "CTL-10-03",
+        "CTL-05-04",
+        "CTL-19-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.30",
+      "control_ids": [
+        "CTL-01-02",
+        "CTL-20-04"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.31",
+      "control_ids": [
+        "CTL-20-04",
+        "CTL-01-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.32",
+      "control_ids": [
+        "CTL-20-04",
+        "CTL-20-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.33",
+      "control_ids": [
+        "CTL-20-05"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.34",
+      "control_ids": [
+        "CTL-20-05"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.35",
+      "control_ids": [
+        "CTL-20-05"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.36",
+      "control_ids": [
+        "CTL-20-05",
+        "CTL-20-02",
+        "CTL-07-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.37",
+      "control_ids": [
+        "CTL-20-05"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.38",
+      "control_ids": [
+        "CTL-20-03",
+        "CTL-06-04"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.39",
+      "control_ids": [
+        "CTL-11-03",
+        "CTL-07-05"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.40",
+      "control_ids": [
+        "CTL-20-01",
+        "CTL-02-04"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.41",
+      "control_ids": [
+        "CTL-20-03",
+        "CTL-07-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.42",
+      "control_ids": [
+        "CTL-07-03",
+        "CTL-20-04"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.43",
+      "control_ids": [
+        "CTL-16-02",
+        "CTL-17-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.44",
+      "control_ids": [
+        "CTL-17-01",
+        "CTL-10-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.45",
+      "control_ids": [
+        "CTL-17-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.46",
+      "control_ids": [
+        "CTL-17-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.47",
+      "control_ids": [
+        "CTL-16-01",
+        "CTL-15-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.48",
+      "control_ids": [
+        "CTL-20-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.49",
+      "control_ids": [
+        "CTL-20-01",
+        "CTL-01-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.50",
+      "control_ids": [
+        "CTL-20-03",
+        "CTL-10-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.51",
+      "control_ids": [
+        "CTL-16-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.52",
+      "control_ids": [
+        "CTL-16-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.53",
+      "control_ids": [
+        "CTL-09-04",
+        "CTL-09-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.54",
+      "control_ids": [
+        "CTL-15-04",
+        "CTL-05-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.55",
+      "control_ids": [
+        "CTL-20-04",
+        "CTL-01-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "GOV-20.56",
+      "control_ids": [
+        "CTL-20-04",
+        "CTL-09-05"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "EXT-002.01",
+      "control_ids": [
+        "CTL-16-04"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "EXT-002.02",
+      "control_ids": [
+        "CTL-16-04"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "EXT-002.03",
+      "control_ids": [
+        "CTL-16-04",
+        "CTL-07-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "EXT-002.04",
+      "control_ids": [
+        "CTL-16-04",
+        "CTL-20-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "EXT-002.05",
+      "control_ids": [
+        "CTL-16-04",
+        "CTL-16-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "EXT-002.06",
+      "control_ids": [
+        "CTL-16-04",
+        "CTL-07-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "EXT-002.07",
+      "control_ids": [
+        "CTL-16-04",
+        "CTL-07-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "EXT-002.08",
+      "control_ids": [
+        "CTL-16-04"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "EXT-002.09",
+      "control_ids": [
+        "CTL-16-05"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "EXT-002.10",
+      "control_ids": [
+        "CTL-16-05"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "EXT-002.11",
+      "control_ids": [
+        "CTL-16-05",
+        "CTL-15-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "EXT-002.12",
+      "control_ids": [
+        "CTL-17-03",
+        "CTL-16-05"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "EXT-002.13",
+      "control_ids": [
+        "CTL-15-04",
+        "CTL-11-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "EXT-002.14",
+      "control_ids": [
+        "CTL-17-02",
+        "CTL-16-05"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "EXT-002.15",
+      "control_ids": [
+        "CTL-15-02",
+        "CTL-11-04"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "EXT-002.16",
+      "control_ids": [
+        "CTL-16-05",
+        "CTL-15-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "EXT-002.17",
+      "control_ids": [
+        "CTL-16-06"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "EXT-002.18",
+      "control_ids": [
+        "CTL-16-06",
+        "CTL-16-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "EXT-002.19",
+      "control_ids": [
+        "CTL-16-02",
+        "CTL-07-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "EXT-002.20",
+      "control_ids": [
+        "CTL-16-01",
+        "CTL-16-06"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "EXT-002.21",
+      "control_ids": [
+        "CTL-16-06",
+        "CTL-07-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "EXT-002.22",
+      "control_ids": [
+        "CTL-07-03",
+        "CTL-14-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "EXT-002.23",
+      "control_ids": [
+        "CTL-16-03",
+        "CTL-16-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "EXT-002.24",
+      "control_ids": [
+        "CTL-16-03",
+        "CTL-18-04"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "EXT-002.25",
+      "control_ids": [
+        "CTL-16-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "EXT-002.26",
+      "control_ids": [
+        "CTL-16-07"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "EXT-002.27",
+      "control_ids": [
+        "CTL-16-01",
+        "CTL-16-05"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "EXT-002.28",
+      "control_ids": [
+        "CTL-07-01",
+        "CTL-01-01"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "EXT-002.29",
+      "control_ids": [
+        "CTL-17-01",
+        "CTL-15-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "EXT-002.30",
+      "control_ids": [
+        "CTL-01-02",
+        "CTL-16-03"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "EXT-002.31",
+      "control_ids": [
+        "CTL-09-05",
+        "CTL-20-02"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    },
+    {
+      "requirement_id": "EXT-002.32",
+      "control_ids": [
+        "CTL-09-04",
+        "CTL-20-04"
+      ],
+      "mapping_status": "semantic_candidate_reviewed_by_assistant",
+      "evidence_status": "unverified"
+    }
+  ]
+}
