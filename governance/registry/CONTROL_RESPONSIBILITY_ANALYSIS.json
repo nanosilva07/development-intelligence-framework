@@ -1,0 +1,1176 @@
+{
+  "schema_version": "1.0",
+  "status": "candidate_responsibility_analysis",
+  "source_commit": "19b0a0c8395ceb0236c75af3af9ca90a08c94c43",
+  "notes": "Proposed logical ownership only; no control removed, no service architecture mandated. Frequency is not proof of redundancy or criticality. Independent review pending.",
+  "groups": [
+    {
+      "name": "Governance Core",
+      "families": [
+        "CTL-01",
+        "CTL-06",
+        "CTL-19"
+      ]
+    },
+    {
+      "name": "Engineering Core",
+      "families": [
+        "CTL-02",
+        "CTL-08",
+        "CTL-14"
+      ]
+    },
+    {
+      "name": "Design & Motion",
+      "families": [
+        "CTL-03",
+        "CTL-04"
+      ]
+    },
+    {
+      "name": "Memory & Knowledge",
+      "families": [
+        "CTL-05",
+        "CTL-10"
+      ]
+    },
+    {
+      "name": "Security & Quality",
+      "families": [
+        "CTL-07",
+        "CTL-09",
+        "CTL-20"
+      ]
+    },
+    {
+      "name": "AI & Extensions",
+      "families": [
+        "CTL-15",
+        "CTL-16"
+      ]
+    },
+    {
+      "name": "Infrastructure & Data",
+      "families": [
+        "CTL-11",
+        "CTL-12",
+        "CTL-17"
+      ]
+    },
+    {
+      "name": "Release & Recovery",
+      "families": [
+        "CTL-13",
+        "CTL-18"
+      ]
+    }
+  ],
+  "controls": [
+    {
+      "id": "CTL-07-01",
+      "name": "Permissões e menor privilégio",
+      "requirements": 61,
+      "source_families": [
+        "CTL-01",
+        "CTL-03",
+        "CTL-05",
+        "CTL-06",
+        "CTL-07",
+        "CTL-08",
+        "CTL-09",
+        "CTL-10",
+        "CTL-12",
+        "CTL-13",
+        "CTL-14",
+        "CTL-15",
+        "CTL-16",
+        "CTL-17",
+        "CTL-18",
+        "CTL-20"
+      ]
+    },
+    {
+      "id": "CTL-17-01",
+      "name": "Orçamento e bloqueio de despesas",
+      "requirements": 61,
+      "source_families": [
+        "CTL-01",
+        "CTL-03",
+        "CTL-04",
+        "CTL-05",
+        "CTL-07",
+        "CTL-08",
+        "CTL-09",
+        "CTL-10",
+        "CTL-11",
+        "CTL-12",
+        "CTL-13",
+        "CTL-14",
+        "CTL-15",
+        "CTL-16",
+        "CTL-17",
+        "CTL-18",
+        "CTL-19",
+        "CTL-20"
+      ]
+    },
+    {
+      "id": "CTL-20-02",
+      "name": "Quality Gates",
+      "requirements": 43,
+      "source_families": [
+        "CTL-01",
+        "CTL-03",
+        "CTL-04",
+        "CTL-06",
+        "CTL-07",
+        "CTL-08",
+        "CTL-09",
+        "CTL-10",
+        "CTL-11",
+        "CTL-12",
+        "CTL-14",
+        "CTL-15",
+        "CTL-16",
+        "CTL-17",
+        "CTL-18",
+        "CTL-19",
+        "CTL-20"
+      ]
+    },
+    {
+      "id": "CTL-09-05",
+      "name": "Qualidade das evidências",
+      "requirements": 40,
+      "source_families": [
+        "CTL-01",
+        "CTL-02",
+        "CTL-03",
+        "CTL-05",
+        "CTL-06",
+        "CTL-07",
+        "CTL-08",
+        "CTL-09",
+        "CTL-10",
+        "CTL-12",
+        "CTL-13",
+        "CTL-14",
+        "CTL-15",
+        "CTL-16",
+        "CTL-17",
+        "CTL-18",
+        "CTL-19",
+        "CTL-20"
+      ]
+    },
+    {
+      "id": "CTL-16-01",
+      "name": "Catálogo e compatibilidade",
+      "requirements": 37,
+      "source_families": [
+        "CTL-01",
+        "CTL-02",
+        "CTL-03",
+        "CTL-04",
+        "CTL-08",
+        "CTL-09",
+        "CTL-12",
+        "CTL-13",
+        "CTL-16",
+        "CTL-17",
+        "CTL-20"
+      ]
+    },
+    {
+      "id": "CTL-09-02",
+      "name": "Testes funcionais e contratos",
+      "requirements": 36,
+      "source_families": [
+        "CTL-02",
+        "CTL-03",
+        "CTL-04",
+        "CTL-06",
+        "CTL-07",
+        "CTL-08",
+        "CTL-09",
+        "CTL-11",
+        "CTL-12",
+        "CTL-13",
+        "CTL-14",
+        "CTL-15",
+        "CTL-16",
+        "CTL-18",
+        "CTL-19",
+        "CTL-20"
+      ]
+    },
+    {
+      "id": "CTL-10-02",
+      "name": "Documentação técnica e operacional",
+      "requirements": 36,
+      "source_families": [
+        "CTL-02",
+        "CTL-03",
+        "CTL-04",
+        "CTL-08",
+        "CTL-10",
+        "CTL-12",
+        "CTL-13",
+        "CTL-14",
+        "CTL-15",
+        "CTL-16",
+        "CTL-18"
+      ]
+    },
+    {
+      "id": "CTL-17-03",
+      "name": "Licenças e direitos",
+      "requirements": 35,
+      "source_families": [
+        "CTL-01",
+        "CTL-03",
+        "CTL-04",
+        "CTL-07",
+        "CTL-08",
+        "CTL-09",
+        "CTL-10",
+        "CTL-11",
+        "CTL-12",
+        "CTL-13",
+        "CTL-14",
+        "CTL-15",
+        "CTL-16",
+        "CTL-17",
+        "CTL-18",
+        "CTL-19",
+        "CTL-20"
+      ]
+    },
+    {
+      "id": "CTL-11-02",
+      "name": "Eficiência e limites de recursos",
+      "requirements": 33,
+      "source_families": [
+        "CTL-03",
+        "CTL-04",
+        "CTL-05",
+        "CTL-07",
+        "CTL-08",
+        "CTL-09",
+        "CTL-11",
+        "CTL-12",
+        "CTL-14",
+        "CTL-17",
+        "CTL-18"
+      ]
+    },
+    {
+      "id": "CTL-01-02",
+      "name": "Autorizações humanas",
+      "requirements": 32,
+      "source_families": [
+        "CTL-01",
+        "CTL-03",
+        "CTL-06",
+        "CTL-08",
+        "CTL-09",
+        "CTL-12",
+        "CTL-13",
+        "CTL-14",
+        "CTL-15",
+        "CTL-16",
+        "CTL-17",
+        "CTL-18",
+        "CTL-19",
+        "CTL-20"
+      ]
+    },
+    {
+      "id": "CTL-07-03",
+      "name": "Segredos e privacidade",
+      "requirements": 31,
+      "source_families": [
+        "CTL-01",
+        "CTL-05",
+        "CTL-07",
+        "CTL-08",
+        "CTL-10",
+        "CTL-11",
+        "CTL-12",
+        "CTL-13",
+        "CTL-14",
+        "CTL-15",
+        "CTL-16",
+        "CTL-17",
+        "CTL-18",
+        "CTL-19",
+        "CTL-20"
+      ]
+    },
+    {
+      "id": "CTL-18-04",
+      "name": "Restauração e recuperação",
+      "requirements": 31,
+      "source_families": [
+        "CTL-01",
+        "CTL-05",
+        "CTL-06",
+        "CTL-07",
+        "CTL-08",
+        "CTL-10",
+        "CTL-11",
+        "CTL-12",
+        "CTL-13",
+        "CTL-14",
+        "CTL-15",
+        "CTL-16",
+        "CTL-18",
+        "CTL-20"
+      ]
+    },
+    {
+      "id": "CTL-16-02",
+      "name": "Auditoria de extensões",
+      "requirements": 29,
+      "source_families": [
+        "CTL-04",
+        "CTL-05",
+        "CTL-07",
+        "CTL-08",
+        "CTL-09",
+        "CTL-10",
+        "CTL-11",
+        "CTL-12",
+        "CTL-13",
+        "CTL-14",
+        "CTL-15",
+        "CTL-16",
+        "CTL-17",
+        "CTL-18",
+        "CTL-19",
+        "CTL-20"
+      ]
+    },
+    {
+      "id": "CTL-20-04",
+      "name": "Homologação e publicação",
+      "requirements": 29,
+      "source_families": [
+        "CTL-01",
+        "CTL-05",
+        "CTL-06",
+        "CTL-07",
+        "CTL-09",
+        "CTL-10",
+        "CTL-11",
+        "CTL-12",
+        "CTL-13",
+        "CTL-14",
+        "CTL-15",
+        "CTL-16",
+        "CTL-17",
+        "CTL-18",
+        "CTL-19",
+        "CTL-20"
+      ]
+    },
+    {
+      "id": "CTL-19-01",
+      "name": "Identificação e aprovação",
+      "requirements": 28,
+      "source_families": [
+        "CTL-01",
+        "CTL-09",
+        "CTL-10",
+        "CTL-11",
+        "CTL-12",
+        "CTL-13",
+        "CTL-14",
+        "CTL-15",
+        "CTL-19",
+        "CTL-20"
+      ]
+    },
+    {
+      "id": "CTL-20-01",
+      "name": "Auditoria por risco",
+      "requirements": 27,
+      "source_families": [
+        "CTL-06",
+        "CTL-07",
+        "CTL-09",
+        "CTL-11",
+        "CTL-15",
+        "CTL-16",
+        "CTL-19",
+        "CTL-20"
+      ]
+    },
+    {
+      "id": "CTL-09-04",
+      "name": "Ambientes e dados de teste",
+      "requirements": 26,
+      "source_families": [
+        "CTL-01",
+        "CTL-07",
+        "CTL-08",
+        "CTL-09",
+        "CTL-10",
+        "CTL-11",
+        "CTL-12",
+        "CTL-13",
+        "CTL-14",
+        "CTL-15",
+        "CTL-16",
+        "CTL-17",
+        "CTL-18",
+        "CTL-19",
+        "CTL-20"
+      ]
+    },
+    {
+      "id": "CTL-18-01",
+      "name": "Versionamento e branches",
+      "requirements": 26,
+      "source_families": [
+        "CTL-08",
+        "CTL-10",
+        "CTL-12",
+        "CTL-13",
+        "CTL-14",
+        "CTL-15",
+        "CTL-16",
+        "CTL-18",
+        "CTL-19",
+        "CTL-20"
+      ]
+    },
+    {
+      "id": "CTL-20-03",
+      "name": "Integridade de evidências",
+      "requirements": 26,
+      "source_families": [
+        "CTL-01",
+        "CTL-06",
+        "CTL-07",
+        "CTL-08",
+        "CTL-09",
+        "CTL-13",
+        "CTL-14",
+        "CTL-15",
+        "CTL-16",
+        "CTL-18",
+        "CTL-20"
+      ]
+    },
+    {
+      "id": "CTL-11-01",
+      "name": "Métricas e baselines",
+      "requirements": 24,
+      "source_families": [
+        "CTL-04",
+        "CTL-05",
+        "CTL-08",
+        "CTL-09",
+        "CTL-11",
+        "CTL-12",
+        "CTL-14",
+        "CTL-16"
+      ]
+    },
+    {
+      "id": "CTL-12-01",
+      "name": "Ambientes reproduzíveis e isolamento",
+      "requirements": 22,
+      "source_families": [
+        "CTL-05",
+        "CTL-06",
+        "CTL-08",
+        "CTL-12",
+        "CTL-13",
+        "CTL-18"
+      ]
+    },
+    {
+      "id": "CTL-06-01",
+      "name": "Escopo autorizado",
+      "requirements": 21,
+      "source_families": [
+        "CTL-01",
+        "CTL-02",
+        "CTL-06",
+        "CTL-07",
+        "CTL-09",
+        "CTL-15",
+        "CTL-18",
+        "CTL-19",
+        "CTL-20"
+      ]
+    },
+    {
+      "id": "CTL-17-02",
+      "name": "Consumo e tokens",
+      "requirements": 21,
+      "source_families": [
+        "CTL-05",
+        "CTL-07",
+        "CTL-11",
+        "CTL-12",
+        "CTL-14",
+        "CTL-15",
+        "CTL-16",
+        "CTL-17",
+        "CTL-20"
+      ]
+    },
+    {
+      "id": "CTL-13-01",
+      "name": "Compatibilidade de plataformas",
+      "requirements": 20,
+      "source_families": [
+        "CTL-03",
+        "CTL-04",
+        "CTL-09",
+        "CTL-11",
+        "CTL-12",
+        "CTL-13"
+      ]
+    },
+    {
+      "id": "CTL-14-01",
+      "name": "Contratos e adaptadores",
+      "requirements": 20,
+      "source_families": [
+        "CTL-09",
+        "CTL-10",
+        "CTL-14"
+      ]
+    },
+    {
+      "id": "CTL-18-03",
+      "name": "Backup e retenção",
+      "requirements": 20,
+      "source_families": [
+        "CTL-01",
+        "CTL-05",
+        "CTL-08",
+        "CTL-12",
+        "CTL-18"
+      ]
+    },
+    {
+      "id": "CTL-04-02",
+      "name": "Efeitos avançados e NIC",
+      "requirements": 19,
+      "source_families": [
+        "CTL-03",
+        "CTL-04"
+      ]
+    },
+    {
+      "id": "CTL-07-04",
+      "name": "Análise de vulnerabilidades e cadeia de fornecimento",
+      "requirements": 18,
+      "source_families": [
+        "CTL-07",
+        "CTL-08",
+        "CTL-09",
+        "CTL-12",
+        "CTL-13",
+        "CTL-16",
+        "CTL-20"
+      ]
+    },
+    {
+      "id": "CTL-09-01",
+      "name": "Planejamento e cobertura",
+      "requirements": 17,
+      "source_families": [
+        "CTL-02",
+        "CTL-06",
+        "CTL-09",
+        "CTL-11",
+        "CTL-15",
+        "CTL-19"
+      ]
+    },
+    {
+      "id": "CTL-16-03",
+      "name": "Instalação e ciclo de vida",
+      "requirements": 17,
+      "source_families": [
+        "CTL-06",
+        "CTL-16"
+      ]
+    },
+    {
+      "id": "CTL-04-03",
+      "name": "Desempenho adaptativo e movimento reduzido",
+      "requirements": 16,
+      "source_families": [
+        "CTL-03",
+        "CTL-04",
+        "CTL-11",
+        "CTL-13"
+      ]
+    },
+    {
+      "id": "CTL-06-02",
+      "name": "Impacto e módulos protegidos",
+      "requirements": 16,
+      "source_families": [
+        "CTL-02",
+        "CTL-06",
+        "CTL-08",
+        "CTL-09",
+        "CTL-12",
+        "CTL-14",
+        "CTL-17",
+        "CTL-19"
+      ]
+    },
+    {
+      "id": "CTL-08-02",
+      "name": "Integridade e concorrência",
+      "requirements": 16,
+      "source_families": [
+        "CTL-08",
+        "CTL-09",
+        "CTL-11",
+        "CTL-13",
+        "CTL-18"
+      ]
+    },
+    {
+      "id": "CTL-11-03",
+      "name": "Disponibilidade e alertas",
+      "requirements": 15,
+      "source_families": [
+        "CTL-08",
+        "CTL-11",
+        "CTL-13",
+        "CTL-14",
+        "CTL-17",
+        "CTL-18",
+        "CTL-20"
+      ]
+    },
+    {
+      "id": "CTL-15-02",
+      "name": "Seleção de modelos",
+      "requirements": 15,
+      "source_families": [
+        "CTL-15",
+        "CTL-16",
+        "CTL-17",
+        "CTL-20"
+      ]
+    },
+    {
+      "id": "CTL-05-02",
+      "name": "Recuperação seletiva",
+      "requirements": 14,
+      "source_families": [
+        "CTL-02",
+        "CTL-05",
+        "CTL-10",
+        "CTL-15",
+        "CTL-16",
+        "CTL-17",
+        "CTL-19"
+      ]
+    },
+    {
+      "id": "CTL-06-03",
+      "name": "Diff e preservação de alterações",
+      "requirements": 14,
+      "source_families": [
+        "CTL-01",
+        "CTL-02",
+        "CTL-06",
+        "CTL-09",
+        "CTL-15",
+        "CTL-18"
+      ]
+    },
+    {
+      "id": "CTL-19-02",
+      "name": "Rastreabilidade",
+      "requirements": 14,
+      "source_families": [
+        "CTL-09",
+        "CTL-15",
+        "CTL-16",
+        "CTL-18",
+        "CTL-19",
+        "CTL-20"
+      ]
+    },
+    {
+      "id": "CTL-01-03",
+      "name": "Isolamento de projetos",
+      "requirements": 13,
+      "source_families": [
+        "CTL-01",
+        "CTL-03",
+        "CTL-05",
+        "CTL-07",
+        "CTL-10",
+        "CTL-12",
+        "CTL-15",
+        "CTL-16",
+        "CTL-17",
+        "CTL-18",
+        "CTL-19",
+        "CTL-20"
+      ]
+    },
+    {
+      "id": "CTL-03-03",
+      "name": "Responsividade e acessibilidade",
+      "requirements": 13,
+      "source_families": [
+        "CTL-03",
+        "CTL-04",
+        "CTL-13"
+      ]
+    },
+    {
+      "id": "CTL-07-05",
+      "name": "Ameaças e incidentes",
+      "requirements": 13,
+      "source_families": [
+        "CTL-01",
+        "CTL-07",
+        "CTL-11",
+        "CTL-12",
+        "CTL-20"
+      ]
+    },
+    {
+      "id": "CTL-09-03",
+      "name": "Regressão visual e acessibilidade",
+      "requirements": 13,
+      "source_families": [
+        "CTL-03",
+        "CTL-04",
+        "CTL-09",
+        "CTL-13"
+      ]
+    },
+    {
+      "id": "CTL-10-01",
+      "name": "Fonte oficial e versionamento",
+      "requirements": 13,
+      "source_families": [
+        "CTL-10",
+        "CTL-18",
+        "CTL-19",
+        "CTL-20"
+      ]
+    },
+    {
+      "id": "CTL-11-04",
+      "name": "Recuperação operacional e degradação",
+      "requirements": 13,
+      "source_families": [
+        "CTL-11",
+        "CTL-12",
+        "CTL-14",
+        "CTL-15",
+        "CTL-16",
+        "CTL-17"
+      ]
+    },
+    {
+      "id": "CTL-19-04",
+      "name": "Estados e aplicabilidade",
+      "requirements": 13,
+      "source_families": [
+        "CTL-10",
+        "CTL-19",
+        "CTL-20"
+      ]
+    },
+    {
+      "id": "CTL-03-01",
+      "name": "Identidade e tokens",
+      "requirements": 12,
+      "source_families": [
+        "CTL-03",
+        "CTL-06",
+        "CTL-09",
+        "CTL-13"
+      ]
+    },
+    {
+      "id": "CTL-05-01",
+      "name": "Memória persistente",
+      "requirements": 11,
+      "source_families": [
+        "CTL-05",
+        "CTL-07",
+        "CTL-10",
+        "CTL-15",
+        "CTL-19"
+      ]
+    },
+    {
+      "id": "CTL-05-04",
+      "name": "Atualidade e integridade",
+      "requirements": 11,
+      "source_families": [
+        "CTL-01",
+        "CTL-05",
+        "CTL-10",
+        "CTL-15",
+        "CTL-19",
+        "CTL-20"
+      ]
+    },
+    {
+      "id": "CTL-08-01",
+      "name": "Modelo e persistência",
+      "requirements": 11,
+      "source_families": [
+        "CTL-08",
+        "CTL-10"
+      ]
+    },
+    {
+      "id": "CTL-10-03",
+      "name": "Decisões arquiteturais e sincronização",
+      "requirements": 11,
+      "source_families": [
+        "CTL-01",
+        "CTL-05",
+        "CTL-10",
+        "CTL-19",
+        "CTL-20"
+      ]
+    },
+    {
+      "id": "CTL-04-01",
+      "name": "Tokens e microinterações",
+      "requirements": 10,
+      "source_families": [
+        "CTL-03",
+        "CTL-04"
+      ]
+    },
+    {
+      "id": "CTL-13-04",
+      "name": "Distribuição e atualização",
+      "requirements": 10,
+      "source_families": [
+        "CTL-13"
+      ]
+    },
+    {
+      "id": "CTL-16-05",
+      "name": "LLM Manager",
+      "requirements": 10,
+      "source_families": [
+        "CTL-15",
+        "CTL-16"
+      ]
+    },
+    {
+      "id": "CTL-18-02",
+      "name": "Checkpoints",
+      "requirements": 10,
+      "source_families": [
+        "CTL-06",
+        "CTL-08",
+        "CTL-09",
+        "CTL-18"
+      ]
+    },
+    {
+      "id": "CTL-01-01",
+      "name": "Política e precedência",
+      "requirements": 9,
+      "source_families": [
+        "CTL-01",
+        "CTL-05",
+        "CTL-16",
+        "CTL-20"
+      ]
+    },
+    {
+      "id": "CTL-12-02",
+      "name": "Configuração e instalação",
+      "requirements": 9,
+      "source_families": [
+        "CTL-10",
+        "CTL-12",
+        "CTL-16"
+      ]
+    },
+    {
+      "id": "CTL-12-03",
+      "name": "Operação e infraestrutura protegida",
+      "requirements": 9,
+      "source_families": [
+        "CTL-06",
+        "CTL-11",
+        "CTL-12"
+      ]
+    },
+    {
+      "id": "CTL-14-02",
+      "name": "Comunicação autorizada",
+      "requirements": 9,
+      "source_families": [
+        "CTL-03",
+        "CTL-04",
+        "CTL-14",
+        "CTL-16"
+      ]
+    },
+    {
+      "id": "CTL-16-06",
+      "name": "Plugins e skills",
+      "requirements": 9,
+      "source_families": [
+        "CTL-05",
+        "CTL-07",
+        "CTL-16"
+      ]
+    },
+    {
+      "id": "CTL-03-02",
+      "name": "Componentes e estados",
+      "requirements": 8,
+      "source_families": [
+        "CTL-03"
+      ]
+    },
+    {
+      "id": "CTL-08-03",
+      "name": "Migrações e compatibilidade",
+      "requirements": 8,
+      "source_families": [
+        "CTL-06",
+        "CTL-08",
+        "CTL-18"
+      ]
+    },
+    {
+      "id": "CTL-16-04",
+      "name": "MCP Gateway",
+      "requirements": 8,
+      "source_families": [
+        "CTL-16"
+      ]
+    },
+    {
+      "id": "CTL-19-03",
+      "name": "Mudanças e impactos",
+      "requirements": 8,
+      "source_families": [
+        "CTL-19",
+        "CTL-20"
+      ]
+    },
+    {
+      "id": "CTL-20-05",
+      "name": "Maturidade e indicadores",
+      "requirements": 8,
+      "source_families": [
+        "CTL-09",
+        "CTL-17",
+        "CTL-19",
+        "CTL-20"
+      ]
+    },
+    {
+      "id": "CTL-01-04",
+      "name": "Registro de decisões",
+      "requirements": 7,
+      "source_families": [
+        "CTL-01",
+        "CTL-05",
+        "CTL-16",
+        "CTL-17",
+        "CTL-19"
+      ]
+    },
+    {
+      "id": "CTL-02-02",
+      "name": "Reutilização e regras de negócio",
+      "requirements": 7,
+      "source_families": [
+        "CTL-02",
+        "CTL-13",
+        "CTL-14"
+      ]
+    },
+    {
+      "id": "CTL-02-04",
+      "name": "Qualidade de código e dívida técnica",
+      "requirements": 7,
+      "source_families": [
+        "CTL-01",
+        "CTL-02",
+        "CTL-20"
+      ]
+    },
+    {
+      "id": "CTL-05-03",
+      "name": "Transferência de contexto",
+      "requirements": 7,
+      "source_families": [
+        "CTL-05",
+        "CTL-15",
+        "CTL-19",
+        "CTL-20"
+      ]
+    },
+    {
+      "id": "CTL-07-02",
+      "name": "Autenticação e sessões",
+      "requirements": 7,
+      "source_families": [
+        "CTL-07",
+        "CTL-12",
+        "CTL-14"
+      ]
+    },
+    {
+      "id": "CTL-14-03",
+      "name": "Timeout e idempotência",
+      "requirements": 7,
+      "source_families": [
+        "CTL-14"
+      ]
+    },
+    {
+      "id": "CTL-15-01",
+      "name": "Agentes e delegação",
+      "requirements": 7,
+      "source_families": [
+        "CTL-15",
+        "CTL-16"
+      ]
+    },
+    {
+      "id": "CTL-15-03",
+      "name": "Concorrência e interrupção",
+      "requirements": 7,
+      "source_families": [
+        "CTL-15",
+        "CTL-16",
+        "CTL-17"
+      ]
+    },
+    {
+      "id": "CTL-15-04",
+      "name": "Avaliação de IA",
+      "requirements": 7,
+      "source_families": [
+        "CTL-15",
+        "CTL-16",
+        "CTL-20"
+      ]
+    },
+    {
+      "id": "CTL-02-03",
+      "name": "Validação e erros",
+      "requirements": 6,
+      "source_families": [
+        "CTL-02",
+        "CTL-08",
+        "CTL-14"
+      ]
+    },
+    {
+      "id": "CTL-03-04",
+      "name": "Catálogo visual e protótipos",
+      "requirements": 6,
+      "source_families": [
+        "CTL-03"
+      ]
+    },
+    {
+      "id": "CTL-13-03",
+      "name": "Compilação e assinatura",
+      "requirements": 6,
+      "source_families": [
+        "CTL-13"
+      ]
+    },
+    {
+      "id": "CTL-07-06",
+      "name": "Proteção contra instruções externas",
+      "requirements": 5,
+      "source_families": [
+        "CTL-01",
+        "CTL-06",
+        "CTL-15",
+        "CTL-16"
+      ]
+    },
+    {
+      "id": "CTL-14-04",
+      "name": "Reconciliação e falhas",
+      "requirements": 5,
+      "source_families": [
+        "CTL-14"
+      ]
+    },
+    {
+      "id": "CTL-02-01",
+      "name": "Arquitetura modular",
+      "requirements": 4,
+      "source_families": [
+        "CTL-01",
+        "CTL-02"
+      ]
+    },
+    {
+      "id": "CTL-06-04",
+      "name": "Exceções e reversão",
+      "requirements": 4,
+      "source_families": [
+        "CTL-06",
+        "CTL-12",
+        "CTL-20"
+      ]
+    },
+    {
+      "id": "CTL-13-02",
+      "name": "Offline e sincronização",
+      "requirements": 3,
+      "source_families": [
+        "CTL-13",
+        "CTL-14"
+      ]
+    },
+    {
+      "id": "CTL-08-04",
+      "name": "Privacidade e retenção",
+      "requirements": 2,
+      "source_families": [
+        "CTL-07",
+        "CTL-08"
+      ]
+    },
+    {
+      "id": "CTL-17-04",
+      "name": "Inventário e SBOM",
+      "requirements": 2,
+      "source_families": [
+        "CTL-17"
+      ]
+    },
+    {
+      "id": "CTL-16-07",
+      "name": "RAG",
+      "requirements": 1,
+      "source_families": [
+        "CTL-16"
+      ]
+    }
+  ]
+}
