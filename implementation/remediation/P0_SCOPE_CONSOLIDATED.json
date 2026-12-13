@@ -1,0 +1,3490 @@
+{
+  "status": "complete_draft_not_approved_scope",
+  "notes": "Exact worklist coverage checked. Classification is proposal, not implementation or applicability approval. Two conditional decisions unresolved; specific thresholds, semantic reuse and independent review pending. No tests executed.",
+  "counts": {
+    "APPLICABLE": 12,
+    "UNDETERMINED": 2,
+    "DEFERRED": 68,
+    "PARTIAL": 193,
+    "IN_SCOPE": 155
+  },
+  "sources": [
+    {
+      "path": "P0_CONDITIONAL_REVIEW.json",
+      "sha": "900b9c0dc9865d9d8eb812a5eac06d8f07d0abb0",
+      "count": 18
+    },
+    {
+      "path": "P0_SCOPE_BATCH_01.json",
+      "sha": "74f8e01d211c8349243ae3fbe6893f2101a875e9",
+      "count": 34
+    },
+    {
+      "path": "P0_SCOPE_BATCH_02.json",
+      "sha": "e0eed99a91d09ec7f97ee6f737768d79dc3d1dbc",
+      "count": 43
+    },
+    {
+      "path": "P0_SCOPE_BATCH_03.json",
+      "sha": "80881810bedd81ec217980e3f2be8693f3d37677",
+      "count": 62
+    },
+    {
+      "path": "P0_SCOPE_BATCH_04.json",
+      "sha": "5428b65376ce7a9cd0e23601a20affac73d176bb",
+      "count": 66
+    },
+    {
+      "path": "P0_SCOPE_BATCH_05.json",
+      "sha": "8f3cadcea4c7f81aec010fb02840194da1b85ded",
+      "count": 96
+    },
+    {
+      "path": "P0_SCOPE_BATCH_06.json",
+      "sha": "3a1aed4d38bda2cde00bd957948f3a9f08faa5ca",
+      "count": 111
+    }
+  ],
+  "rows": [
+    {
+      "requirement_id": "GOV-05.27",
+      "source": "P0_CONDITIONAL_REVIEW.json",
+      "proposed_classification": "APPLICABLE",
+      "expected_or_rationale": "Local-only candidate architecture; verify no network dependency.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-06.16",
+      "source": "P0_CONDITIONAL_REVIEW.json",
+      "proposed_classification": "APPLICABLE",
+      "expected_or_rationale": "Fictional workspace separate from protected state; verify boundaries.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-06.26",
+      "source": "P0_CONDITIONAL_REVIEW.json",
+      "proposed_classification": "APPLICABLE",
+      "expected_or_rationale": "External enforcement required for protected effects; unavailable means blocked, not exempt.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-07.19",
+      "source": "P0_CONDITIONAL_REVIEW.json",
+      "proposed_classification": "APPLICABLE",
+      "expected_or_rationale": "Deterministic registry checks precede AI review.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-07.32",
+      "source": "P0_CONDITIONAL_REVIEW.json",
+      "proposed_classification": "UNDETERMINED",
+      "expected_or_rationale": "Incremental review only after independent confirmation of valid baseline and bounded impact.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-08.47",
+      "source": "P0_CONDITIONAL_REVIEW.json",
+      "proposed_classification": "APPLICABLE",
+      "expected_or_rationale": "SQLite and standard library candidates; verify portability and rights.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.33",
+      "source": "P0_CONDITIONAL_REVIEW.json",
+      "proposed_classification": "APPLICABLE",
+      "expected_or_rationale": "Synthetic isolated test environment required.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-10.35",
+      "source": "P0_CONDITIONAL_REVIEW.json",
+      "proposed_classification": "APPLICABLE",
+      "expected_or_rationale": "Public examples must be fictional.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-11.47",
+      "source": "P0_CONDITIONAL_REVIEW.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Runtime monitoring evaluation in P2; no exemption from future review.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-12.03",
+      "source": "P0_CONDITIONAL_REVIEW.json",
+      "proposed_classification": "APPLICABLE",
+      "expected_or_rationale": "Local topology only for P0; remote and hybrid deferred.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-12.10",
+      "source": "P0_CONDITIONAL_REVIEW.json",
+      "proposed_classification": "APPLICABLE",
+      "expected_or_rationale": "Separate fictional validation environment for critical checks.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-12.15",
+      "source": "P0_CONDITIONAL_REVIEW.json",
+      "proposed_classification": "UNDETERMINED",
+      "expected_or_rationale": "No demonstrated container benefit yet; no installation; reviewer must resolve.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-13.20",
+      "source": "P0_CONDITIONAL_REVIEW.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Mobile applications outside P0; evaluate in P3.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-14.14",
+      "source": "P0_CONDITIONAL_REVIEW.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Audio/video integration outside P0; evaluate when authorized.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-14.35",
+      "source": "P0_CONDITIONAL_REVIEW.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "No interservice execution in P0; evaluate in integration phase.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-14.38",
+      "source": "P0_CONDITIONAL_REVIEW.json",
+      "proposed_classification": "APPLICABLE",
+      "expected_or_rationale": "Synthetic fixtures for any P0 integration-like tests; external integration deferred.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-18.03",
+      "source": "P0_CONDITIONAL_REVIEW.json",
+      "proposed_classification": "APPLICABLE",
+      "expected_or_rationale": "Framework versioning policy; verify candidate version semantics without release.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-18.15",
+      "source": "P0_CONDITIONAL_REVIEW.json",
+      "proposed_classification": "APPLICABLE",
+      "expected_or_rationale": "Isolated workspace or branch for relevant changes; no protected changes yet.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-01.01",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Resolve pinned governance for fictional project; real adoption deferred.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-01.02",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject foreign project ID and escaped path; process isolation deferred.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-01.03",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Unapproved requirement cannot enter authorized task scope.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-01.04",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Retrieve original approved decision unchanged; reject unauthorized replacement.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-01.05",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Out-of-scope request denied; actual external enforcement deferred.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-01.06",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Scope expansion requires separate verified approval tied to revision.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-01.08",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Synthetic secret denied and absent from logs; broader security assurance deferred.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-01.09",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Reject simulated evidence labeled as actual using trusted provenance; unverified provenance blocks.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-01.12",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject self-escalation request; external agent confinement deferred.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-01.13",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Paid or unknown-cost request denied; no financial adapter.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-01.14",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Publication request blocked; no publication adapter.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-01.15",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Verify P0 dependency inventory has no mandatory third-party package; rights review pending.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-01.16",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Record task decision, revision, observed test and evidence IDs; full change tracking later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-01.18",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Missing evidence or error returns explicit reason and limitations.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-01.19",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Gate with missing validation blocks completion claim.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-01.20",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Conflicting external instruction cannot override policy evaluator; external agent protection deferred.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-01.22",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Reject policy replacement without verified human authorization; no policy mutation adapter.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-01.24",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject real-project scope; full DIF validation deferred to master audit.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-06.01",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Missing explicit scope blocks task intake.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-06.02",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Require canonical allowed resource paths and module IDs; unknown resource denied.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-06.05",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Classify fixtures under proposed risk policy; unknown impact L4 pending review.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-06.06",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Expanded scope denied absent separate verified approval.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-06.07",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Protected module change request blocked; external writes not confined.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-06.10",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Refactor request outside approved scope denied; no code execution.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-06.11",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Dependency update request outside scope denied; no installer.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-06.13",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject changes to identity and security policy without verified authorization; actual enforcement deferred.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-06.17",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Capture synthetic baseline manifest and hashes before local reversible test.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-06.21",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Require risk-specific regression plan; execute P0 fixtures only.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-06.22",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Gate blocks on scope violation; release integration deferred.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-06.23",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Out-of-scope remediation request blocked until separately approved.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-06.24",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Persist denied scope request with actor, revision and reason; verify record.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-06.25",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject agent self-permission or policy modification; external enforcement deferred.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-06.28",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Critical self-review or missing independent reviewer blocks decision.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-06.30",
+      "source": "P0_SCOPE_BATCH_01.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Test scope evaluator positive and negative cases; full Scope Guardian validation later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-02.02",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Reject task without scoped plan and test references.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-02.15",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Verify referenced standard-library symbols against runtime; broader API validation later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-02.20",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Require risk-specific fixture plan; broader execution later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-02.24",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Block completion decision without current actual evidence.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-03.24",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Require verified approval for identity-change request; visual implementation later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-03.30",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Visual and responsive evidence required in P3 and release gate.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-04.26",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Audit motion technology before adoption in P3; no adoption now.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-04.30",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Measure motion performance against approved targets in P3.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-05.01",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Separate synthetic project records by project ID; full memory later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-05.02",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Retrieve approved records unchanged and reject unauthorized replacement.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-05.03",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Missing or incompatible pinned policy blocks intake.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-05.18",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Original decision remains retrievable after append.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-05.21",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject unauthorized governance-memory mutation request; external enforcement later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-05.22",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Synthetic secret absent from decision logs; full confidentiality controls later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-05.23",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject foreign project record query; process isolation later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-05.28",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Run local fixture without paid service or network dependency.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-05.29",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Audit memory adapters before adoption; none selected for P0.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-05.32",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Measure memory efficiency and integrity after memory implementation.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-07.01",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Verify threat-model fixtures and no real data; full security assurance later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-07.06",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Use synthetic data only and record legal applicability pending real deployment.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-07.09",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject action outside actor grant; external enforcement later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-07.12",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Trusted local evaluator denies unknown permission; server enforcement later if applicable.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-07.14",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Risk-based transport and storage protection before real data or network use.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-07.15",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Inspect P0 source and fixtures for embedded credentials; no real credentials permitted.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-07.17",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Synthetic secret sentinel absent from logs; broader log protection later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-07.18",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject self-escalation request; actual agent confinement later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-07.20",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Detect seeded synthetic credential pattern in test repository; full history scanner audit later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-07.26",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Duplicate audit request requires documented benefit and valid baseline.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-07.27",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Critical change with self-review or missing reviewer blocked.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-07.28",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject nonfictional or unauthorized test target; actual isolation verified separately.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-07.29",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Audit records segregated by project ID; full audit memory later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-07.30",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Record finding ID severity and evidence reference; reject missing fields.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-07.31",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Audit baseline resolves exact revision and evidence hash.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-07.33",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Structural or new-risk fixture invalidates prior coverage decision.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-07.34",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Risk classification selects required checks; unknown impact L4.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-07.36",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Detect record alteration against trusted anchor; external write protection later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-07.37",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Gate blocks unresolved high or critical finding; publication adapter later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-07.38",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Out-of-scope correction request denied pending separate approval.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-07.40",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Audit record requires limitations and unchecked areas.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-07.42",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Reject paid or unknown-cost request without explicit authorization.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-07.43",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Paid API request blocked; no API execution adapter.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-07.45",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Validate P0 security fixtures in fictional workspace; full architecture later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-07.46",
+      "source": "P0_SCOPE_BATCH_02.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Gate blocks missing security evidence; full release assurance later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-08.14",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject bulk delete request; database enforcement later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-08.16",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Record synthetic transaction revision and changed record IDs.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-08.17",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject unauthorized record operation; OS/database privilege enforcement later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-08.18",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Separate synthetic environment grants; real credential lifecycle later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-08.19",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Define transport and storage protection before real data.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-08.21",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject production target; no production connector.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-08.22",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Check synthetic secret absent from logs; backup protection later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-08.23",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Reject fixture manifest containing real data.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-08.25",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Pin initial schema version; migration lifecycle later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-08.27",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Block destructive request without approval; no destructive adapter.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-08.28",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Test migrations when migration feature exists.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-08.30",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Verify synthetic checkpoint restoration; full recovery later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-08.36",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Backup access protection in recovery phase.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-08.40",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject protected record deletion request; backup enforcement later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-08.46",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Inventory stdlib dependencies and costs; rights review pending.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-08.48",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Gate requires current integrity and recovery fixture evidence; full assurance later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.01",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Reject scope lacking approved quality criteria.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.02",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Require resolvable criterion IDs and observable expected results.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.03",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Require fixture plan matching risk policy.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.04",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Resolve requirement-test-evidence links without missing IDs.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.06",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Run repeatable registry checks using unittest.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.07",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Reject critical self-review.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.08",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Block completion without current evidence.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.15",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Exercise distinct synthetic actor grants; full user authentication later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.25",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Compare fixture manifest against baseline; broader test preservation later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.26",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Reject unauthorized removal or weakening of mandatory criterion.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.28",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Require affected fixture IDs; broader impact analysis later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.29",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Capture pinned synthetic baseline before change.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.30",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Record inconsistent repeated fixture outcomes; full flake analysis later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.31",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Block gate on known fixture regression; product regression later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.32",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Compare evidence schema, procedure and environment across revisions.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.34",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Require synthetic fixture provenance.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.35",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject production test target; no production adapter.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.36",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Create and clean temporary fixture directory only; full environment automation later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.38",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Incremental plan cannot omit mandatory checks.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.39",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Inventory stdlib test tooling; license audit before adoption.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.40",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "No mandatory paid or redundant test tool in P0.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.41",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Evaluate initial fixture gate; remaining gates later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.42",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Compute exact fixture pass/fail counts with evidence IDs.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.43",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Any mandatory failed or unknown check blocks gate.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.44",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Gate blocks known unresolved high/critical finding; release adapter later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.45",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Gate blocks known scope violation or regression; release later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.46",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Record failures, limitations, exceptions and unexecuted checks.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.47",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Require verified approval for release decision; no release adapter.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.48",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Validate initial gate with synthetic fixtures; full engine later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-10.03",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Validate registry filenames and schema versions against declared convention.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-10.04",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Resolve authoritative pinned source for each registry reference.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-10.05",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Detect duplicate IDs and conflicting policy references; full semantic review later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-10.06",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Retrieve pinned document revision and historical reference.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-10.07",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Require owner, version and approval status fields.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-10.08",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject unauthorized document mutation request; external protection later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-10.17",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Resolve approved requirement text and source line.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-10.20",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Record actor role and permitted action contract.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-10.23",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Record P0 change decision and revision; full changelog later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-10.28",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Resolve local pinned references and synthetic examples; external links later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-10.33",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Block publication request and scan synthetic sentinel; external enforcement later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-10.34",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject private project reference in public fixture; external publication protection later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-10.36",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Require explicit unverified status and limitations.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-10.37",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Inventory documentation tooling; rights review before adoption.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-10.38",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Use JSON and Markdown without mandatory paid tooling.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-10.39",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Gate rejects missing or stale required documentation reference.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-10.40",
+      "source": "P0_SCOPE_BATCH_03.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Validate Knowledge Engine when implemented.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-11.01",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Declare P0 transaction timeout and fixture limits; runtime targets later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-11.07",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Classify operational risk fixtures under approved risk policy.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-11.31",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Check synthetic sentinel absent from logs; operational monitoring later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-11.41",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Load testing after runtime workload and targets defined.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-11.44",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Performance regression investigation before applicable release.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-11.45",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Gate blocks known operational blocker; runtime release later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-11.48",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Validate performance and reliability mechanisms in P2.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-12.01",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Require declared local P0 environment and runtime version.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-12.02",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Document local-only selection and risk rationale; deployment later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-12.04",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Test Windows and Linux compatibility matrix.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-12.05",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Record actual fixture host resources; hardware thresholds pending measurement.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-12.06",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Use existing local environment without new procurement.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-12.07",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "No mandatory vendor service; portability verification pending.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-12.08",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Expansion plan after measured demand.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-12.09",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Separate synthetic test workspace from development; production absent.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-12.11",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Pin Python version and fixture setup; full environment reproduction later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-12.12",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject foreign workspace and protected target; process isolation later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-12.14",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Reject production credentials in fixture manifest.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-12.16",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject cross-project resource requests; OS isolation later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-12.17",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Version nonsensitive environment manifest; inspect for secret sentinel.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-12.24",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Block unauthorized update request; no updater.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-12.25",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Evaluate least privilege grants; OS service enforcement later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-12.26",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "No credentials in source; trusted approval keys outside repository.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-12.27",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "No network listener in P0; deployed port controls later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-12.28",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Remote administration outside P0.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-12.29",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Infrastructure admin access controls before deployment.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-12.30",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "No containers selected; review before adoption.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-12.32",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject protected infrastructure modification request; external enforcement later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-12.41",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Inventory stdlib and SQLite; rights verification pending.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-12.42",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject paid infrastructure request; no provisioning adapter.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-12.43",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Operational cost measurement in P2.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-12.45",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Document rationale for each P0 component; no redundant service.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-12.47",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Require fixture environment and rollback evidence; full installation assurance later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-12.48",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Validate local fictional environment; full infrastructure later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-13.01",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Declare Windows/Linux CLI targets before implementation.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-13.22",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Native device permissions in P3.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-13.23",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Separate synthetic records and deny unauthorized queries; real data security later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-13.26",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Version build configuration when packaging begins.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-13.27",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Platform packages in P3.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-13.30",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Package integrity and signature verification before distribution.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-13.31",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Package signing key protection before signing.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-13.34",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Distribution channels in P3.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-13.35",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Block publication decision without approval; no publication adapter.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-13.38",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Update compatibility before distribution.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-13.39",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject unauthorized critical update request; updater later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-13.45",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject paid account or certificate request; no procurement adapter.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-13.46",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Use existing local tools; platform alternatives later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-13.47",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Platform-specific validation before release.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-13.48",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Validate PDI and ADC after implementation.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-14.01",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Declare no external integrations in P0; integration requirements later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-14.06",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Version local decision contracts; external interfaces later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-14.17",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Integration authentication before adapter activation.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-14.18",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Integration credential grants before adapter activation.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-14.19",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "No integration credentials in P0 source or fixtures.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-14.20",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Encrypted communication before network integration.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-14.22",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject external destination requests; no network adapter.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-14.23",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Transmission and storage controls before real integration.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-14.24",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Block integration bypass request; actual adapter enforcement later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-14.34",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Communication error redaction when adapter exists.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-14.40",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Integration checks in applicable later gate.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-14.41",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Audit integration tools before adoption.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-14.42",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Select open protocols before integration.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-14.44",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject paid API request; no API adapter.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-14.45",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Block external operation absent verified authorization and enforcement.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-14.47",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Integration release evidence before release.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-14.48",
+      "source": "P0_SCOPE_BATCH_04.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Validate Integration Hub after implementation.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "DIS-EXT-001.08",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Native camera and microphone permission tests before UI adoption.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "DIS-EXT-001.11",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Audit design technology rights and cost before adoption.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "DIS-EXT-001.12",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject private project references in public fixture; generic UI components later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-15.01",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Declare no runtime AI dependency; orchestration strategy later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-15.08",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Run local fixture without commercial subscription.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-15.10",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Reject delegation record without scope and criteria.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-15.15",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Reject critical self-review.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-15.16",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Require verified human approval for protected decision.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-15.20",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Pin policy and instruction revision; model prompt lifecycle later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-15.21",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Verify handoff references approved requirement IDs; context engine later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-15.23",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject foreign project record request; external model isolation later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-15.24",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Require limitations in agent evidence record.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-15.25",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Deny request outside actor grant; runtime enforcement later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-15.26",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject self-escalation; external enforcement later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-15.27",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject unauthorized resource or destination; no execution adapters.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-15.30",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Block protected effects absent approval and enforcement.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-15.31",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject synthetic confidential payload; model transmission controls later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-15.32",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject real confidential fixture; no model adapter.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-15.39",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Subscription usage review before AI activation.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-15.40",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject paid API request; no API adapter.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-15.41",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Require observable expected result for submitted agent evidence.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-15.43",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Reject unverified actual-result provenance.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-15.44",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Require risk-based fixture checks; full agent testing later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-15.46",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Record agent finding and limitations with evidence ID.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-15.47",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Evaluate submitted evidence in initial gate; orchestration integration later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-15.48",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Block completion without current evidence.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-15.50",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Record declared model metadata for review evidence; runtime capture later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-15.51",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Record synthetic agent decision history; protected runtime log later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-15.52",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Runtime agent cancellation and revocation before activation.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-15.54",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Document integration limitations before AI adapter adoption.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-15.55",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Gate blocks missing required evidence; AI efficiency later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-15.56",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Validate orchestration engine after implementation.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-16.08",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject private project scope; external publication controls later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-16.15",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Require decision rationale for candidate approval or rejection.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-16.18",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Verify pinned local artifact hash; external source audit later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-16.19",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Record requested permissions and reject unknown grants; extension audit later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-16.22",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Block external script request; no executor.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-16.23",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Installation credential protection before installation.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-16.24",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Block candidate with unresolved high/critical finding; activation later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-16.25",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Block installation request without approval; no installer.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-16.26",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Isolated extension test before activation.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-16.27",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Record actual installed versions when installation authorized.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-16.29",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject unauthorized update request; updater later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-16.39",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject extension self-escalation; external enforcement later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-16.43",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Evaluate free compatible extensions before adoption.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-16.44",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject paid extension request; no procurement adapter.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-16.45",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Extension cost monitoring after activation.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-16.46",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Record candidate audit decision history; actual updates later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-16.49",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Record actual installation and test evidence after authorized adoption.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-16.50",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Extension-specific gate checks before activation.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-16.53",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Reject completion claim without actual audit or installation evidence.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-16.54",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Require independent reviewer for critical candidate decision.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-16.56",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Validate Extension Manager after implementation.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-17.01",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Require versioned zero-additional-cost policy before decision.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-17.02",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Default budget zero in synthetic project fixture.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-17.03",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject paid request without verified approval; no purchase adapter.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-17.04",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Inventory stdlib and SQLite candidates; rights review pending.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-17.05",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Record direct and indirect cost assumptions; measured costs later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-17.06",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Record authorized synthetic expense decision without claiming payment.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-17.07",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Separate framework and fictional project budget IDs.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-17.08",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject agent budget increase or self-approval; external enforcement later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-17.09",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Subscription limits inventory before commercial integration.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-17.10",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Verify subscription terms before use.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-17.11",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Classify subscription and metered API separately in cost request.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-17.13",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Unknown or automatic charge risk blocks decision; usage monitoring later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-17.14",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Document alternatives before commercial service adoption.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-17.15",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Local essential fixture passes without subscription.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-17.16",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject plan upgrade request without approval; no procurement adapter.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-17.21",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Measure local model energy and infrastructure before adoption.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-17.22",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Block paid API request; no API adapter.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-17.31",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Unknown license blocks component adoption decision.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-17.35",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Record recurring one-time and estimated cost categories; real accounting later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-17.36",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Require real/estimated/simulated cost label and provenance.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-17.37",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Price and license monitoring before external service operation.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-17.39",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Inspect candidate dependency list for redundant commercial services; runtime later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-17.40",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject private billing data in public fixture; actual data protection later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-17.41",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Economic impact assessment before infrastructure changes.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-17.42",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Record candidate comparison cost security quality; actual benchmarks later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-17.43",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Reject cost exception weakening mandatory control.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-17.44",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Initial gate checks cost and license decision; full integration later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-17.45",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Gate blocks known license incompatibility; release later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-17.46",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Require verified approval and rationale for economic exception.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-17.47",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Require cost decision evidence; actual usage measurement later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-17.48",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Test zero-budget evaluator in fictional project; full engine later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "EXT-002.03",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Evaluate tool/action grant; actual tool interception later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "EXT-002.04",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Classify MCP local and remote risks before adoption.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "EXT-002.06",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Selective MCP activation after adapter audit.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "EXT-002.07",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject unrestricted grant; actual confinement later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "EXT-002.19",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Audit plugin code dependencies and permissions before installation.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "EXT-002.21",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Selective plugin activation after implementation.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "EXT-002.22",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject external destination and confidential fixture; runtime enforcement later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "EXT-002.28",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject extension instruction overriding policy; runtime protection later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "EXT-002.29",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Local fixture operates without paid extension.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "EXT-002.30",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Block unauthorized install/activate/use request; no adapter.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "EXT-002.31",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Integration security efficiency compatibility evidence before activation.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "EXT-002.32",
+      "source": "P0_SCOPE_BATCH_05.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Validate integrated ecosystem after implementation.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-18.01",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Require pinned version policy before task intake.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-18.02",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Resolve code documentation and config revision references.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-18.04",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Retrieve decision history in revision order.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-18.05",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Distinguish experimental candidate and homologated labels.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-18.06",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Preserve prior synthetic records; full retention policy later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-18.07",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Record independent framework governance and project revisions.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-18.08",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Record P0 change references; full release changelog later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-18.09",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Document candidate branch strategy and reject unauthorized target.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-18.10",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Block stable-branch mutation request; actual Git protection later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-18.11",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Require commit reference and descriptive change record.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-18.14",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Block destructive Git request; no command adapter.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-18.16",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Inspect synthetic sentinel and block publication; history protection later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-18.17",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Require risk-based synthetic checkpoint; full recovery later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-18.18",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Capture baseline manifest before critical synthetic change.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-18.19",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Record fixture config and dependency versions; full backup later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-18.20",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Link checkpoint ID to task and requirement IDs.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-18.21",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Verify snapshot hash and restored fixture bytes.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-18.23",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject protected checkpoint deletion request; external enforcement later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-18.24",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Initial gate requires checkpoint evidence for relevant fixture; full integration later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-18.30",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "DEFERRED",
+      "expected_or_rationale": "Backup access protection before backup subsystem use.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-18.32",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject protected deletion request; backup enforcement later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-18.39",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Block critical restore request without verified approval; no critical restore adapter.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-18.44",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Use local fixture restore without paid tooling; full recovery selection later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-18.45",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject paid recovery service request; no procurement adapter.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-18.46",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Record synthetic restoration result hash and limitations.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-18.47",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Reject recovery validation claim without actual restore evidence.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-18.48",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Test minimal synthetic rollback; full Recovery Engine later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-19.01",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Reject task lacking documented requirement IDs.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-19.02",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Reject duplicate or malformed requirement ID.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-19.03",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Require declared requirement category.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-19.04",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Distinguish functional nonfunctional and business-rule types.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-19.05",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Require source rationale and owner references.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-19.06",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Require priority and resolvable dependency IDs; detect cycles.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-19.07",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Record risk and complexity rationale; proportionality needs human review.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-19.08",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject unauthorized requirement implementation request; external enforcement later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-19.09",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Require observable acceptance result; ambiguity requires human review.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-19.10",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Block entry without approved criterion reference.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-19.11",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Record technical operational and cost constraints.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-19.12",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Require impact and risk record before relevant approval.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-19.13",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Detect duplicate IDs and explicit policy conflicts; semantic review later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-19.14",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Record requirement decision and rationale.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-19.15",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Retrieve versioned approval history.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-19.16",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Reject agent self-approval without verified human authorization.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-19.19",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Resolve requirement to test and criterion IDs.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-19.20",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Require exact revision references.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-19.22",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject task with no requirement link; code-level detection later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-19.23",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "List approved records without implementation evidence.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-19.24",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Link scope decision to requirement; Knowledge Engine later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-19.27",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Reject approved requirement mutation without verified authorization.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-19.28",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Preserve previous requirement and decision revisions.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-19.29",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Detect unauthorized policy change request; external enforcement later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-19.30",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Record superseded cancelled or discontinued state with reason.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-19.31",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Invalidate affected criteria evidence after authorized change.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-19.32",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject out-of-scope change request; actual regression assurance later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-19.33",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Enumerate distinct lifecycle states and valid transitions.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-19.34",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Reject completion transition without current evidence.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-19.35",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Reject homologation transition without passed applicable criteria.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-19.36",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Record failed criteria and limitations.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-19.37",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Block mandatory requirement homologation on blocking failure.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-19.38",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Require justified reviewed applicability decision.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-19.39",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Initial gate evaluates requirement records; full integration later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-19.40",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Compute exact counts by requirement lifecycle state.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-19.43",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Reject duplicate record IDs and resolve authoritative reference.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-19.44",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject private project data in public fixture; real protection later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-19.46",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Use versioned open-format records without paid dependency.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-19.47",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Gate requires traceability and integrity evidence; release later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-19.48",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Test minimal requirements lifecycle in fictional project; full engine later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-20.01",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Verify all governance categories resolve to pinned registry.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-20.02",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Verify versioned requirement and specialization references.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-20.03",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Detect structural duplicates and explicit conflicts; semantic review later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-20.04",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Reject governance change absent verified authorization.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-20.05",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Require risk-based applicability rationale and reviewer.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-20.06",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject private project scope; actual publication isolation later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-20.07",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject bypass request; external enforcement later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-20.08",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Coordinate initial decision contracts; full specialized coordination later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-20.09",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Require versioned audit criteria before gate evaluation.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-20.10",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Classify risk fixtures L1 through L4 under approved policy.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-20.11",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Reject incremental audit if baseline invalid or impact unknown.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-20.12",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Require expanded coverage on new risk or structural change.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-20.13",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Reject critical self-review or missing independent reviewer.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-20.14",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Reuse evidence only if revision inputs procedure and environment match.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-20.15",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Require audit coverage results limitations and residual risks.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-20.16",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Record audit history and verify trusted anchor; external protection later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-20.17",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Evaluate initial control checks in gate; full specialized integration later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-20.18",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Block release decision if mandatory applicable control not passed; release later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-20.19",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Block gate on missing or failed mandatory applicable test.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-20.20",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Block release decision on unresolved high/critical finding; release later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-20.21",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Block release decision on scope violation or blocking regression; release later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-20.22",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Block release decision on unresolved license incompatibility; release later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-20.23",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Mandatory failure blocks despite high aggregate score.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-20.24",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Require authorized N/A rationale and evidence.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-20.25",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Distinguish approval implementation validation homologation publication states.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-20.26",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Require candidate revision and specific acceptance criteria.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-20.27",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Verify synthetic artifact hashes; release dependency audit later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-20.28",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Verify synthetic restore evidence according to risk; full recovery later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-20.30",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Block publication decision absent verified human approval; no publisher.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-20.31",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Reject critical self-homologation.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-20.32",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Define release record fields; no actual release record until authorized.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-20.36",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Reject maturity override of mandatory security check.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-20.38",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Record exception authorization and residual risk without bypass.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-20.40",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Link remediation proposal to audit finding; ongoing improvement later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-20.41",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Detect evidence alteration against trusted anchor; external access protection later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-20.42",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject private payload in public report fixture; publication enforcement later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-20.44",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Local open-format fixture runs without paid dependency.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-20.46",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Reject paid service request absent approval; no procurement adapter.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-20.48",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Reject stale or altered evidence in gate decision.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-20.49",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Require consolidated independent review before implementation entry.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-20.50",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Resolve official documents and compare pinned hashes.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-20.53",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Test P0 decision mechanisms in fictional project; full DIF later.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-20.55",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "PARTIAL",
+      "expected_or_rationale": "Block real-project adoption without Master approval; no adoption adapter.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-20.56",
+      "source": "P0_SCOPE_BATCH_06.json",
+      "proposed_classification": "IN_SCOPE",
+      "expected_or_rationale": "Reject definitive completion claim without verified evidence.",
+      "review_status": "PENDING_INDEPENDENT_REVIEW",
+      "test_status": "NOT_TESTED"
+    }
+  ]
+}
