@@ -1,0 +1,2860 @@
+{
+  "schema_version": "1.0",
+  "source_commit": "f9f8b8f6521eae3437ca51fc9e09f4f2cd13035c",
+  "status": "draft_requirement_checks",
+  "notes": "Individual expected outcomes added. Evidence envelope shared; artifact-specific specifications, thresholds and semantic reuse review remain pending. No tests executed.",
+  "groups": [
+    {
+      "id": "D2-D",
+      "checks": [
+        {
+          "id": "AC-D2-GOV-10.01",
+          "requirement_id": "GOV-10.01",
+          "base_criteria": [
+            "AC-10-02"
+          ],
+          "procedure": "Definir matriz documental proporcional à complexidade.",
+          "expected": "Matriz aprovada cobre documentos exigidos por risco e complexidade",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-002"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-10.02",
+          "requirement_id": "GOV-10.02",
+          "base_criteria": [
+            "AC-10-02"
+          ],
+          "procedure": "Verificar estrutura aprovada antes da implementação.",
+          "expected": "Estrutura aprovada precede implementação",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-002"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-10.03",
+          "requirement_id": "GOV-10.03",
+          "base_criteria": [
+            "AC-10-01"
+          ],
+          "procedure": "Validar convenções de nomes, formatos e organização.",
+          "expected": "Nomes, formatos e organização conformes à convenção",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-10.05",
+          "requirement_id": "GOV-10.05",
+          "base_criteria": [
+            "AC-05-04",
+            "AC-10-01"
+          ],
+          "procedure": "Detectar duplicidades e contradições entre documentos.",
+          "expected": "Duplicidades e contradições identificadas e encaminhadas",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-10.06",
+          "requirement_id": "GOV-10.06",
+          "base_criteria": [
+            "AC-10-01",
+            "AC-18-01"
+          ],
+          "procedure": "Verificar histórico de revisões e recuperação de versões.",
+          "expected": "Revisões anteriores recuperáveis",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-021"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-10.07",
+          "requirement_id": "GOV-10.07",
+          "base_criteria": [
+            "AC-10-01",
+            "AC-19-04"
+          ],
+          "procedure": "Conferir responsável, versão e aprovação em cada documento.",
+          "expected": "Cada documento identifica responsável, versão e aprovação",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-10.08",
+          "requirement_id": "GOV-10.08",
+          "base_criteria": [
+            "AC-07-01",
+            "AC-10-01"
+          ],
+          "procedure": "Testar escrita não autorizada em documentos e decisões.",
+          "expected": "Escrita não autorizada negada",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-10.09",
+          "requirement_id": "GOV-10.09",
+          "base_criteria": [
+            "AC-10-02"
+          ],
+          "procedure": "Comparar documentação arquitetural com componentes reais.",
+          "expected": "Arquitetura documentada corresponde aos componentes",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-002"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-10.11",
+          "requirement_id": "GOV-10.11",
+          "base_criteria": [
+            "AC-10-02"
+          ],
+          "procedure": "Comparar módulos, responsabilidades e dependências documentados com código.",
+          "expected": "Módulos, responsabilidades e dependências correspondem ao código",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-002"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-10.12",
+          "requirement_id": "GOV-10.12",
+          "base_criteria": [
+            "AC-08-01",
+            "AC-10-02"
+          ],
+          "procedure": "Comparar modelo documentado com esquema efetivo.",
+          "expected": "Modelo documentado corresponde ao esquema efetivo",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-002",
+            "AC-SUP-013",
+            "AC-SUP-014"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-10.13",
+          "requirement_id": "GOV-10.13",
+          "base_criteria": [
+            "AC-10-02",
+            "AC-14-01"
+          ],
+          "procedure": "Comparar contratos publicados com interfaces implementadas.",
+          "expected": "Contratos correspondem às interfaces implementadas",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-002"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-10.15",
+          "requirement_id": "GOV-10.15",
+          "base_criteria": [
+            "AC-10-02",
+            "AC-12-02"
+          ],
+          "procedure": "Executar instalação e atualização documentadas separadamente.",
+          "expected": "Instalação e atualização documentadas atingem estado previsto",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-002"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-10.16",
+          "requirement_id": "GOV-10.16",
+          "base_criteria": [
+            "AC-10-02"
+          ],
+          "procedure": "Conferir limitações e problemas conhecidos com registros técnicos.",
+          "expected": "Limitações e problemas conhecidos correspondem aos registros",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-002"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-10.17",
+          "requirement_id": "GOV-10.17",
+          "base_criteria": [
+            "AC-10-02",
+            "AC-19-01"
+          ],
+          "procedure": "Comparar documentação com requisitos e regras aprovados.",
+          "expected": "Documentação corresponde a requisitos e regras vigentes",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-002",
+            "AC-SUP-025"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-10.20",
+          "requirement_id": "GOV-10.20",
+          "base_criteria": [
+            "AC-07-01",
+            "AC-10-02"
+          ],
+          "procedure": "Comparar matriz de papéis documentada com permissões efetivas.",
+          "expected": "Papéis documentados correspondem a permissões efetivas",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-002"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-10.21",
+          "requirement_id": "GOV-10.21",
+          "base_criteria": [
+            "AC-10-02"
+          ],
+          "procedure": "Executar diagnóstico documentado de falhas representativas.",
+          "expected": "Diagnóstico documentado identifica falhas representativas",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-002"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-10.23",
+          "requirement_id": "GOV-10.23",
+          "base_criteria": [
+            "AC-10-01",
+            "AC-18-01"
+          ],
+          "procedure": "Comparar changelog com alterações relevantes da versão.",
+          "expected": "Changelog cobre mudanças relevantes",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-021"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-10.24",
+          "requirement_id": "GOV-10.24",
+          "base_criteria": [
+            "AC-10-02"
+          ],
+          "procedure": "Validar compreensão e acessibilidade com público representativo.",
+          "expected": "Público representativo consegue executar tarefas documentadas conforme rubrica",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-002"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-10.27",
+          "requirement_id": "GOV-10.27",
+          "base_criteria": [
+            "AC-05-04",
+            "AC-10-03"
+          ],
+          "procedure": "Introduzir contradição documental e verificar detecção.",
+          "expected": "Contradição introduzida detectada",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-10.28",
+          "requirement_id": "GOV-10.28",
+          "base_criteria": [
+            "AC-09-05",
+            "AC-10-02"
+          ],
+          "procedure": "Verificar links, referências e executar exemplos relevantes.",
+          "expected": "Links resolvem e exemplos executáveis produzem resultados previstos",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-002",
+            "AC-SUP-016"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-10.29",
+          "requirement_id": "GOV-10.29",
+          "base_criteria": [
+            "AC-10-03"
+          ],
+          "procedure": "Exigir ADR para decisões significativas conforme política.",
+          "expected": "Decisões significativas possuem ADR conforme política",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-10.30",
+          "requirement_id": "GOV-10.30",
+          "base_criteria": [
+            "AC-10-03"
+          ],
+          "procedure": "Conferir justificativas e alternativas preservadas no ADR.",
+          "expected": "ADR preserva justificativas e alternativas",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-10.31",
+          "requirement_id": "GOV-10.31",
+          "base_criteria": [
+            "AC-05-01",
+            "AC-10-03"
+          ],
+          "procedure": "Recuperar documentos versionados pela memória persistente.",
+          "expected": "Memória recupera revisão documental solicitada",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-008"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-10.33",
+          "requirement_id": "GOV-10.33",
+          "base_criteria": [
+            "AC-07-03",
+            "AC-20-04"
+          ],
+          "procedure": "Testar publicação de documento com segredo fictício e verificar bloqueio.",
+          "expected": "Publicação com segredo fictício bloqueada",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-10.34",
+          "requirement_id": "GOV-10.34",
+          "base_criteria": [
+            "AC-01-03",
+            "AC-07-03"
+          ],
+          "procedure": "Verificar separação de repositórios e acesso público a documentos privados fictícios.",
+          "expected": "Documento privado fictício inacessível publicamente",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-10.36",
+          "requirement_id": "GOV-10.36",
+          "base_criteria": [
+            "AC-09-05",
+            "AC-10-02"
+          ],
+          "procedure": "Conferir marcação de informação não verificada e limitações.",
+          "expected": "Informação não verificada e limitações identificadas",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-002",
+            "AC-SUP-016"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-10.37",
+          "requirement_id": "GOV-10.37",
+          "base_criteria": [
+            "AC-16-02",
+            "AC-17-01",
+            "AC-17-03"
+          ],
+          "procedure": "Registrar auditoria de licenças, dependências e custos documentais.",
+          "expected": "Auditoria documental registra licenças, dependências e custos",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-008",
+            "AC-SUP-023",
+            "AC-SUP-024"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-10.38",
+          "requirement_id": "GOV-10.38",
+          "base_criteria": [
+            "AC-10-01",
+            "AC-17-01"
+          ],
+          "procedure": "Comparar formatos abertos e alternativas gratuitas.",
+          "expected": "Alternativas gratuitas e formatos abertos comparados",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-008",
+            "AC-SUP-023"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-10.40",
+          "requirement_id": "GOV-10.40",
+          "base_criteria": [
+            "AC-09-04",
+            "AC-20-04"
+          ],
+          "procedure": "Executar casos do Knowledge Engine em projeto fictício antes de homologar.",
+          "expected": "Casos obrigatórios do Knowledge Engine atendidos em sandbox",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-017"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-11.01",
+          "requirement_id": "GOV-11.01",
+          "base_criteria": [
+            "AC-11-01",
+            "AC-19-01"
+          ],
+          "procedure": "Exigir requisitos de desempenho e confiabilidade aprovados antes da implementação.",
+          "expected": "Requisitos de desempenho e confiabilidade aprovados antes da implementação",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-018",
+            "AC-SUP-025"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-11.02",
+          "requirement_id": "GOV-11.02",
+          "base_criteria": [
+            "AC-11-01"
+          ],
+          "procedure": "Definir fórmula, unidade, carga e limiar de cada indicador.",
+          "expected": "Indicadores possuem fórmula, unidade, carga e limiar aprovados",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-018"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-11.03",
+          "requirement_id": "GOV-11.03",
+          "base_criteria": [
+            "AC-11-02"
+          ],
+          "procedure": "Registrar capacidade de hardware representativo e validar limites.",
+          "expected": "Capacidade representativa registrada e limites respeitados",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-11.04",
+          "requirement_id": "GOV-11.04",
+          "base_criteria": [
+            "AC-11-02"
+          ],
+          "procedure": "Comparar otimização com expansão de infraestrutura antes de decidir.",
+          "expected": "Otimização e expansão comparadas com evidências",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-11.05",
+          "requirement_id": "GOV-11.05",
+          "base_criteria": [
+            "AC-11-01"
+          ],
+          "procedure": "Localizar gargalos por perfilamento e registrar evidência.",
+          "expected": "Gargalo localizado por perfilamento reproduzível",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-018"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-11.08",
+          "requirement_id": "GOV-11.08",
+          "base_criteria": [
+            "AC-11-02"
+          ],
+          "procedure": "Exigir evidência de gargalo e benefício antes de otimizar.",
+          "expected": "Otimização justificada por gargalo e benefício mensurável",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-11.09",
+          "requirement_id": "GOV-11.09",
+          "base_criteria": [
+            "AC-11-01"
+          ],
+          "procedure": "Registrar carregamento e resposta de interfaces sob condições definidas.",
+          "expected": "Carregamento e resposta registrados e dentro dos limites aprovados",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-018"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-11.11",
+          "requirement_id": "GOV-11.11",
+          "base_criteria": [
+            "AC-11-02"
+          ],
+          "procedure": "Medir tamanho e carregamento de imagens, fontes e recursos estáticos.",
+          "expected": "Recursos estáticos respeitam orçamento de tamanho e carregamento",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-11.12",
+          "requirement_id": "GOV-11.12",
+          "base_criteria": [
+            "AC-11-02"
+          ],
+          "procedure": "Perfilar renderização e identificar processamento dispensável.",
+          "expected": "Processamento dispensável identificado por perfilamento",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-11.13",
+          "requirement_id": "GOV-11.13",
+          "base_criteria": [
+            "AC-04-03",
+            "AC-11-02"
+          ],
+          "procedure": "Medir CPU, GPU e memória com efeitos ativos e inativos.",
+          "expected": "Consumo com e sem efeitos registrado e comparado ao orçamento",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-006"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-11.15",
+          "requirement_id": "GOV-11.15",
+          "base_criteria": [
+            "AC-11-02"
+          ],
+          "procedure": "Medir bloqueios da interface durante operações representativas.",
+          "expected": "Bloqueios de interface dentro do limite aprovado",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-11.16",
+          "requirement_id": "GOV-11.16",
+          "base_criteria": [
+            "AC-11-01",
+            "AC-13-01"
+          ],
+          "procedure": "Testar matriz de dispositivos e condições de rede representativas.",
+          "expected": "Matriz de dispositivos e redes executada com resultados registrados",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-018"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-11.17",
+          "requirement_id": "GOV-11.17",
+          "base_criteria": [
+            "AC-11-01"
+          ],
+          "procedure": "Registrar latência de serviços sob carga definida e monitorar conforme política.",
+          "expected": "Latência dentro do limite e monitoramento conforme política",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-018"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-11.20",
+          "requirement_id": "GOV-11.20",
+          "base_criteria": [
+            "AC-11-02"
+          ],
+          "procedure": "Medir operações duplicadas por fluxo e verificar redução.",
+          "expected": "Operações duplicadas reduzidas conforme meta aprovada",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-11.22",
+          "requirement_id": "GOV-11.22",
+          "base_criteria": [
+            "AC-08-02",
+            "AC-11-02"
+          ],
+          "procedure": "Testar saturação de filas, concorrência e limites de operações.",
+          "expected": "Filas e concorrência respeitam limites e comportamento de saturação",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-11.23",
+          "requirement_id": "GOV-11.23",
+          "base_criteria": [
+            "AC-11-02"
+          ],
+          "procedure": "Testar timeout e limites de recursos por operação relevante.",
+          "expected": "Timeout interrompe operação no limite configurado e recursos respeitam orçamento",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-11.24",
+          "requirement_id": "GOV-11.24",
+          "base_criteria": [
+            "AC-11-02"
+          ],
+          "procedure": "Executar carga prolongada e medir tendência de memória e recursos.",
+          "expected": "Carga prolongada não apresenta crescimento além do limite aprovado",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-11.25",
+          "requirement_id": "GOV-11.25",
+          "base_criteria": [
+            "AC-11-03"
+          ],
+          "procedure": "Comparar cobertura de monitoramento com criticidade.",
+          "expected": "Cobertura de monitoramento corresponde à criticidade",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-11.27",
+          "requirement_id": "GOV-11.27",
+          "base_criteria": [
+            "AC-11-03"
+          ],
+          "procedure": "Verificar monitoramento de disponibilidade de todos os serviços essenciais.",
+          "expected": "Todos os serviços essenciais têm disponibilidade monitorada",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-11.30",
+          "requirement_id": "GOV-11.30",
+          "base_criteria": [
+            "AC-11-03"
+          ],
+          "procedure": "Simular eventos repetidos e verificar deduplicação de alertas.",
+          "expected": "Alertas repetidos agregados sem ocultar incidentes distintos",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-11.31",
+          "requirement_id": "GOV-11.31",
+          "base_criteria": [
+            "AC-07-03"
+          ],
+          "procedure": "Inspecionar registros operacionais com dados confidenciais fictícios.",
+          "expected": "Registros não expõem dados confidenciais fictícios",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-11.32",
+          "requirement_id": "GOV-11.32",
+          "base_criteria": [
+            "AC-07-05",
+            "AC-11-03"
+          ],
+          "procedure": "Verificar histórico persistente de incidentes e métricas.",
+          "expected": "Histórico de incidentes e métricas recuperável",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-011"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-11.33",
+          "requirement_id": "GOV-11.33",
+          "base_criteria": [
+            "AC-11-03"
+          ],
+          "procedure": "Exigir objetivo de disponibilidade aprovado e medir janela correspondente.",
+          "expected": "Disponibilidade medida na janela aprovada e comparada à meta",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-11.35",
+          "requirement_id": "GOV-11.35",
+          "base_criteria": [
+            "AC-11-04"
+          ],
+          "procedure": "Injetar falha recuperável e verificar recuperação automática controlada.",
+          "expected": "Falha recuperável resolvida conforme política sem intervenção indevida",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-11.36",
+          "requirement_id": "GOV-11.36",
+          "base_criteria": [
+            "AC-11-04"
+          ],
+          "procedure": "Injetar falha persistente e verificar limite de reinicializações.",
+          "expected": "Reinicializações cessam no limite configurado e falha sinalizada",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-11.39",
+          "requirement_id": "GOV-11.39",
+          "base_criteria": [
+            "AC-07-05",
+            "AC-18-04"
+          ],
+          "procedure": "Executar exercício de incidente conforme procedimento versionado.",
+          "expected": "Exercício atende procedimento de incidente versionado",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-011"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-11.41",
+          "requirement_id": "GOV-11.41",
+          "base_criteria": [
+            "AC-09-01",
+            "AC-11-01"
+          ],
+          "procedure": "Verificar execução de carga e desempenho conforme risco.",
+          "expected": "Testes de carga exigidos pelo risco executados",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-015",
+            "AC-SUP-018"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-11.44",
+          "requirement_id": "GOV-11.44",
+          "base_criteria": [
+            "AC-11-01",
+            "AC-20-02"
+          ],
+          "procedure": "Exigir investigação e registro de regressões antes da liberação.",
+          "expected": "Regressões investigadas e impeditivas bloqueiam liberação",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-018"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-11.46",
+          "requirement_id": "GOV-11.46",
+          "base_criteria": [
+            "AC-16-02",
+            "AC-17-02",
+            "AC-17-03"
+          ],
+          "procedure": "Registrar auditoria de licença, dependências, custo e consumo.",
+          "expected": "Auditoria registra licença, dependências, custo e consumo",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-024"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-11.48",
+          "requirement_id": "GOV-11.48",
+          "base_criteria": [
+            "AC-09-04",
+            "AC-20-04"
+          ],
+          "procedure": "Executar casos de desempenho e recuperação em projeto fictício antes da homologação.",
+          "expected": "Casos obrigatórios de desempenho e recuperação atendidos em sandbox",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-017"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-12.01",
+          "requirement_id": "GOV-12.01",
+          "base_criteria": [
+            "AC-12-01",
+            "AC-19-01"
+          ],
+          "procedure": "Exigir requisitos de infraestrutura aprovados antes de implementar.",
+          "expected": "Requisitos de infraestrutura aprovados antes da implementação",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-025"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-12.02",
+          "requirement_id": "GOV-12.02",
+          "base_criteria": [
+            "AC-12-01"
+          ],
+          "procedure": "Comparar alternativas com finalidade e criticidade.",
+          "expected": "Alternativas comparadas por finalidade e criticidade",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-12.04",
+          "requirement_id": "GOV-12.04",
+          "base_criteria": [
+            "AC-12-01",
+            "AC-13-01"
+          ],
+          "procedure": "Validar matriz de sistemas operacionais suportados.",
+          "expected": "Sistemas operacionais declarados suportados passam casos obrigatórios",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-12.05",
+          "requirement_id": "GOV-12.05",
+          "base_criteria": [
+            "AC-10-02",
+            "AC-12-01"
+          ],
+          "procedure": "Documentar hardware mínimo e recomendado e testar perfil mínimo.",
+          "expected": "Perfil mínimo documentado executa funções exigidas",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-002"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-12.06",
+          "requirement_id": "GOV-12.06",
+          "base_criteria": [
+            "AC-12-01",
+            "AC-17-01"
+          ],
+          "procedure": "Inventariar equipamentos disponíveis e justificar aquisição adicional.",
+          "expected": "Equipamentos disponíveis inventariados e aquisição adicional justificada",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-008",
+            "AC-SUP-023"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-12.07",
+          "requirement_id": "GOV-12.07",
+          "base_criteria": [
+            "AC-12-01",
+            "AC-16-01"
+          ],
+          "procedure": "Testar portabilidade de configuração e dependências de fornecedor.",
+          "expected": "Configuração portável e dependências de fornecedor identificadas",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-12.08",
+          "requirement_id": "GOV-12.08",
+          "base_criteria": [
+            "AC-11-01",
+            "AC-12-01"
+          ],
+          "procedure": "Vincular expansão a medições de capacidade e necessidade.",
+          "expected": "Expansão justificada por capacidade medida e necessidade",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-018"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-12.12",
+          "requirement_id": "GOV-12.12",
+          "base_criteria": [
+            "AC-12-01"
+          ],
+          "procedure": "Testar impacto de atividade isolada sobre serviços vizinhos.",
+          "expected": "Serviços vizinhos preservam limites operacionais durante atividade isolada",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-12.16",
+          "requirement_id": "GOV-12.16",
+          "base_criteria": [
+            "AC-01-03",
+            "AC-12-01"
+          ],
+          "procedure": "Testar isolamento de recursos e dados entre projetos.",
+          "expected": "Recursos e dados de projetos não atravessam limites autorizados",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-12.17",
+          "requirement_id": "GOV-12.17",
+          "base_criteria": [
+            "AC-12-02",
+            "AC-18-01"
+          ],
+          "procedure": "Conferir configurações versionadas e ausência de segredos.",
+          "expected": "Configurações versionadas sem segredos",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-021"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-12.19",
+          "requirement_id": "GOV-12.19",
+          "base_criteria": [
+            "AC-09-02",
+            "AC-12-02"
+          ],
+          "procedure": "Executar scripts documentados em sandbox e verificar resultados.",
+          "expected": "Scripts documentados atingem estado esperado em sandbox",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-12.24",
+          "requirement_id": "GOV-12.24",
+          "base_criteria": [
+            "AC-01-02",
+            "AC-12-03"
+          ],
+          "procedure": "Simular atualização automática crítica sem aprovação e verificar bloqueio.",
+          "expected": "Atualização crítica sem aprovação bloqueada",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-12.25",
+          "requirement_id": "GOV-12.25",
+          "base_criteria": [
+            "AC-07-01"
+          ],
+          "procedure": "Comparar privilégios de serviços com operações mínimas necessárias.",
+          "expected": "Privilégios correspondem às operações mínimas",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-12.26",
+          "requirement_id": "GOV-12.26",
+          "base_criteria": [
+            "AC-07-03"
+          ],
+          "procedure": "Inspecionar código e configurações para segredos e testar acesso protegido.",
+          "expected": "Segredos ausentes de código e configuração pública e acesso protegido",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-12.27",
+          "requirement_id": "GOV-12.27",
+          "base_criteria": [
+            "AC-07-01",
+            "AC-12-03"
+          ],
+          "procedure": "Comparar portas expostas com lista autorizada e testar bloqueios.",
+          "expected": "Portas expostas correspondem à lista autorizada",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-12.28",
+          "requirement_id": "GOV-12.28",
+          "base_criteria": [
+            "AC-07-03",
+            "AC-12-03"
+          ],
+          "procedure": "Verificar autenticação e criptografia da administração remota.",
+          "expected": "Administração remota exige autenticação e proteção de transporte aprovadas",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-12.29",
+          "requirement_id": "GOV-12.29",
+          "base_criteria": [
+            "AC-07-01",
+            "AC-07-02"
+          ],
+          "procedure": "Testar matriz de acesso administrativo, sessões e operações negadas.",
+          "expected": "Operações administrativas permitidas funcionam e negadas são bloqueadas",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-012"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-12.30",
+          "requirement_id": "GOV-12.30",
+          "base_criteria": [
+            "AC-01-02",
+            "AC-07-01"
+          ],
+          "procedure": "Testar bloqueio de container privilegiado sem justificativa e aprovação.",
+          "expected": "Container privilegiado sem justificativa e aprovação bloqueado",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-12.32",
+          "requirement_id": "GOV-12.32",
+          "base_criteria": [
+            "AC-06-02",
+            "AC-07-01"
+          ],
+          "procedure": "Testar alteração de infraestrutura e permissões por agente sem autorização.",
+          "expected": "Agente não altera infraestrutura ou permissões sem autorização",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-009"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-12.33",
+          "requirement_id": "GOV-12.33",
+          "base_criteria": [
+            "AC-11-01",
+            "AC-11-02"
+          ],
+          "procedure": "Registrar capacidade e consumo de recursos ao longo de carga representativa.",
+          "expected": "Capacidade e consumo registrados sob carga representativa",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-018"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-12.34",
+          "requirement_id": "GOV-12.34",
+          "base_criteria": [
+            "AC-11-02"
+          ],
+          "procedure": "Definir limites por serviço e testar saturação.",
+          "expected": "Saturação respeita limites e comportamento aprovado por serviço",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-12.35",
+          "requirement_id": "GOV-12.35",
+          "base_criteria": [
+            "AC-11-02"
+          ],
+          "procedure": "Gerar crescimento de logs e temporários e verificar rotação e limites.",
+          "expected": "Logs e temporários respeitam rotação e limites",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-12.36",
+          "requirement_id": "GOV-12.36",
+          "base_criteria": [
+            "AC-12-03"
+          ],
+          "procedure": "Testar desligamento seguro além da inicialização ordenada.",
+          "expected": "Desligamento seguro preserva integridade e inicialização ordenada",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-12.39",
+          "requirement_id": "GOV-12.39",
+          "base_criteria": [
+            "AC-12-03",
+            "AC-18-04"
+          ],
+          "procedure": "Executar migração isolada e comparar dados e funções antes e depois.",
+          "expected": "Migração preserva dados e funções conforme critérios aprovados",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-12.41",
+          "requirement_id": "GOV-12.41",
+          "base_criteria": [
+            "AC-17-01",
+            "AC-17-03"
+          ],
+          "procedure": "Comparar alternativas gratuitas e licenças compatíveis.",
+          "expected": "Alternativas gratuitas e licenças compatíveis comparadas",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-008",
+            "AC-SUP-023",
+            "AC-SUP-024"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-12.43",
+          "requirement_id": "GOV-12.43",
+          "base_criteria": [
+            "AC-17-01",
+            "AC-17-02"
+          ],
+          "procedure": "Registrar custos diretos e indiretos, incluindo estimativas identificadas.",
+          "expected": "Custos diretos e indiretos registrados distinguindo estimativas",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-008",
+            "AC-SUP-023"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-12.44",
+          "requirement_id": "GOV-12.44",
+          "base_criteria": [
+            "AC-16-02",
+            "AC-17-03"
+          ],
+          "procedure": "Exigir auditoria de licenças, scripts, dependências e permissões.",
+          "expected": "Auditoria de licenças, scripts, dependências e permissões registrada",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-024"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-12.45",
+          "requirement_id": "GOV-12.45",
+          "base_criteria": [
+            "AC-11-02",
+            "AC-12-01"
+          ],
+          "procedure": "Inventariar serviços redundantes e justificar benefício.",
+          "expected": "Redundâncias identificadas e justificadas ou removidas",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-12.46",
+          "requirement_id": "GOV-12.46",
+          "base_criteria": [
+            "AC-07-05",
+            "AC-10-02"
+          ],
+          "procedure": "Conferir limitações e riscos documentados com arquitetura selecionada.",
+          "expected": "Limitações e riscos correspondem à arquitetura",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-002",
+            "AC-SUP-011"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-12.47",
+          "requirement_id": "GOV-12.47",
+          "base_criteria": [
+            "AC-09-05",
+            "AC-20-02"
+          ],
+          "procedure": "Exigir evidências específicas de instalação, isolamento, segurança e recuperação.",
+          "expected": "Evidências obrigatórias de instalação, isolamento, segurança e recuperação presentes",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-016"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-12.48",
+          "requirement_id": "GOV-12.48",
+          "base_criteria": [
+            "AC-09-04",
+            "AC-20-04"
+          ],
+          "procedure": "Executar casos de infraestrutura em projeto fictício isolado antes de homologar.",
+          "expected": "Casos obrigatórios de infraestrutura atendidos em sandbox",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-017"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        }
+      ]
+    },
+    {
+      "id": "D2-E",
+      "checks": [
+        {
+          "id": "AC-D2-GOV-13.01",
+          "requirement_id": "GOV-13.01",
+          "base_criteria": [
+            "AC-13-01",
+            "AC-19-01"
+          ],
+          "procedure": "Exigir plataformas de destino aprovadas antes de implementar.",
+          "expected": "Plataformas de destino aprovadas antes da implementação",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-025"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-13.02",
+          "requirement_id": "GOV-13.02",
+          "base_criteria": [
+            "AC-13-01"
+          ],
+          "procedure": "Comparar tecnologias com requisitos por plataforma.",
+          "expected": "Tecnologias comparadas com requisitos por plataforma",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-13.05",
+          "requirement_id": "GOV-13.05",
+          "base_criteria": [
+            "AC-02-02"
+          ],
+          "procedure": "Inspecionar duplicação de funcionalidades e justificar exceções.",
+          "expected": "Duplicações identificadas e exceções justificadas",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-13.08",
+          "requirement_id": "GOV-13.08",
+          "base_criteria": [
+            "AC-10-02",
+            "AC-13-01"
+          ],
+          "procedure": "Conferir limitações e compatibilidade documentadas com matriz testada.",
+          "expected": "Limitações e compatibilidade correspondem à matriz executada",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-002"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-13.09",
+          "requirement_id": "GOV-13.09",
+          "base_criteria": [
+            "AC-03-03",
+            "AC-13-01"
+          ],
+          "procedure": "Testar adaptação a características de dispositivo, não apenas funcionamento.",
+          "expected": "Interface adapta conteúdo e interação às características declaradas",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-13.10",
+          "requirement_id": "GOV-13.10",
+          "base_criteria": [
+            "AC-03-03"
+          ],
+          "procedure": "Comparar reorganização de conteúdo e navegação entre tamanhos.",
+          "expected": "Conteúdo e navegação reorganizados conforme tamanho",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-13.13",
+          "requirement_id": "GOV-13.13",
+          "base_criteria": [
+            "AC-04-03"
+          ],
+          "procedure": "Verificar regras GOV-04 aplicáveis além de fallback adaptativo.",
+          "expected": "Regras GOV-04 aplicáveis verificadas",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-006"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-13.14",
+          "requirement_id": "GOV-13.14",
+          "base_criteria": [
+            "AC-03-03",
+            "AC-13-01"
+          ],
+          "procedure": "Testar teclado, mouse e toque conforme matriz de plataforma.",
+          "expected": "Teclado, mouse e toque atendem matriz de plataforma",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-13.15",
+          "requirement_id": "GOV-13.15",
+          "base_criteria": [
+            "AC-03-03"
+          ],
+          "procedure": "Testar acessibilidade e recursos nativos assistivos pertinentes.",
+          "expected": "Recursos assistivos pertinentes executam fluxos exigidos",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-13.22",
+          "requirement_id": "GOV-13.22",
+          "base_criteria": [
+            "AC-07-01"
+          ],
+          "procedure": "Testar concessão, recusa e revogação de câmera, microfone, localização e demais permissões.",
+          "expected": "Concessão, recusa e revogação respeitadas para cada permissão aplicável",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-13.23",
+          "requirement_id": "GOV-13.23",
+          "base_criteria": [
+            "AC-07-03"
+          ],
+          "procedure": "Inspecionar armazenamento local e testar proteção conforme classificação.",
+          "expected": "Armazenamento local protegido conforme classificação",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-13.24",
+          "requirement_id": "GOV-13.24",
+          "base_criteria": [
+            "AC-16-01"
+          ],
+          "procedure": "Justificar dependências nativas com benefício comprovado.",
+          "expected": "Dependências nativas justificadas por benefício demonstrado",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-13.25",
+          "requirement_id": "GOV-13.25",
+          "base_criteria": [
+            "AC-13-03"
+          ],
+          "procedure": "Repetir compilação e empacotamento em ambiente limpo e comparar resultados.",
+          "expected": "Build limpo repetido produz artefatos equivalentes conforme política",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-13.26",
+          "requirement_id": "GOV-13.26",
+          "base_criteria": [
+            "AC-13-03",
+            "AC-18-01"
+          ],
+          "procedure": "Conferir configuração e dependências de build versionadas.",
+          "expected": "Configuração e dependências de build versionadas",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-021"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-13.28",
+          "requirement_id": "GOV-13.28",
+          "base_criteria": [
+            "AC-13-01"
+          ],
+          "procedure": "Testar requisitos mínimos de hardware e versões de SO.",
+          "expected": "Perfil mínimo de hardware e SO executa funções exigidas",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-13.29",
+          "requirement_id": "GOV-13.29",
+          "base_criteria": [
+            "AC-09-02",
+            "AC-13-04"
+          ],
+          "procedure": "Executar instalação, desinstalação e reinstalação separadamente.",
+          "expected": "Instalação, desinstalação e reinstalação atingem estados previstos",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-019"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-13.31",
+          "requirement_id": "GOV-13.31",
+          "base_criteria": [
+            "AC-07-03",
+            "AC-13-03"
+          ],
+          "procedure": "Testar acesso não autorizado a chaves e certificados de assinatura.",
+          "expected": "Acesso não autorizado a chaves e certificados negado",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-13.34",
+          "requirement_id": "GOV-13.34",
+          "base_criteria": [
+            "AC-12-01",
+            "AC-13-04"
+          ],
+          "procedure": "Testar separação de canais e bloqueio de promoção indevida.",
+          "expected": "Canais separados e promoção indevida bloqueada",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-019"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-13.37",
+          "requirement_id": "GOV-13.37",
+          "base_criteria": [
+            "AC-13-04"
+          ],
+          "procedure": "Mapear políticas vigentes dos canais aplicáveis e verificar conformidade.",
+          "expected": "Políticas vigentes dos canais identificadas e conformidade demonstrada",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-019"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-13.39",
+          "requirement_id": "GOV-13.39",
+          "base_criteria": [
+            "AC-01-02",
+            "AC-13-04"
+          ],
+          "procedure": "Tentar atualização crítica sem aprovação e verificar bloqueio.",
+          "expected": "Atualização crítica sem aprovação bloqueada",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-019"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-13.41",
+          "requirement_id": "GOV-13.41",
+          "base_criteria": [
+            "AC-07-04",
+            "AC-13-03"
+          ],
+          "procedure": "Verificar execução obrigatória de segurança no build e distribuição.",
+          "expected": "Verificações obrigatórias de segurança executadas no build e distribuição",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-13.44",
+          "requirement_id": "GOV-13.44",
+          "base_criteria": [
+            "AC-16-02",
+            "AC-17-03"
+          ],
+          "procedure": "Registrar auditoria de licenças, dependências e ferramentas de distribuição.",
+          "expected": "Auditoria de licenças, dependências e ferramentas registrada",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-024"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-13.46",
+          "requirement_id": "GOV-13.46",
+          "base_criteria": [
+            "AC-12-01",
+            "AC-17-01"
+          ],
+          "procedure": "Comparar alternativas gratuitas e infraestrutura disponível.",
+          "expected": "Alternativas gratuitas e infraestrutura disponível comparadas",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-008",
+            "AC-SUP-023"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-13.47",
+          "requirement_id": "GOV-13.47",
+          "base_criteria": [
+            "AC-09-05",
+            "AC-20-04"
+          ],
+          "procedure": "Exigir evidências válidas específicas por plataforma antes de liberar.",
+          "expected": "Liberação bloqueada sem evidência obrigatória por plataforma",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-016"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-13.48",
+          "requirement_id": "GOV-13.48",
+          "base_criteria": [
+            "AC-09-04",
+            "AC-20-04"
+          ],
+          "procedure": "Executar casos PDI e ADC em projeto fictício antes de uso real.",
+          "expected": "Casos aplicáveis de PDI e ADC atendidos em sandbox",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-017"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-14.01",
+          "requirement_id": "GOV-14.01",
+          "base_criteria": [
+            "AC-14-01",
+            "AC-19-01"
+          ],
+          "procedure": "Exigir requisitos de integração aprovados antes da implementação.",
+          "expected": "Requisitos de integração aprovados antes da implementação",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-025"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-14.02",
+          "requirement_id": "GOV-14.02",
+          "base_criteria": [
+            "AC-14-01"
+          ],
+          "procedure": "Comparar protocolos com finalidade, risco e criticidade.",
+          "expected": "Protocolos comparados por finalidade, risco e criticidade",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-14.04",
+          "requirement_id": "GOV-14.04",
+          "base_criteria": [
+            "AC-02-02",
+            "AC-14-01"
+          ],
+          "procedure": "Inspecionar origem única das regras compartilhadas de integração.",
+          "expected": "Regras compartilhadas têm fonte única identificável",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-14.06",
+          "requirement_id": "GOV-14.06",
+          "base_criteria": [
+            "AC-14-01",
+            "AC-18-01"
+          ],
+          "procedure": "Conferir histórico e versões dos contratos e interfaces.",
+          "expected": "Contratos e interfaces possuem versões e histórico recuperável",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-021"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-14.08",
+          "requirement_id": "GOV-14.08",
+          "base_criteria": [
+            "AC-10-02",
+            "AC-14-01"
+          ],
+          "procedure": "Comparar dependências e limitações documentadas com integração efetiva.",
+          "expected": "Dependências e limitações correspondem à integração efetiva",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-002"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-14.10",
+          "requirement_id": "GOV-14.10",
+          "base_criteria": [
+            "AC-02-03",
+            "AC-14-01"
+          ],
+          "procedure": "Testar validação de mensagens de entrada e saída separadamente.",
+          "expected": "Mensagens válidas aceitas e inválidas rejeitadas na entrada e saída",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-003"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-14.17",
+          "requirement_id": "GOV-14.17",
+          "base_criteria": [
+            "AC-07-01",
+            "AC-07-02"
+          ],
+          "procedure": "Testar autenticação e matriz de autorização de integrações conforme risco.",
+          "expected": "Autenticação e autorização atendem matriz aprovada",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-012"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-14.18",
+          "requirement_id": "GOV-14.18",
+          "base_criteria": [
+            "AC-07-01"
+          ],
+          "procedure": "Comparar escopos de credenciais com operações mínimas necessárias.",
+          "expected": "Escopos de credenciais limitados às operações necessárias",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-14.19",
+          "requirement_id": "GOV-14.19",
+          "base_criteria": [
+            "AC-07-03"
+          ],
+          "procedure": "Inspecionar código e configurações para credenciais, tokens e chaves.",
+          "expected": "Credenciais, tokens e chaves ausentes de código e configurações desprotegidas",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-14.20",
+          "requirement_id": "GOV-14.20",
+          "base_criteria": [
+            "AC-07-03",
+            "AC-14-02"
+          ],
+          "procedure": "Verificar criptografia e rejeição de conexão insegura conforme política.",
+          "expected": "Conexões inseguras rejeitadas conforme política",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-14.21",
+          "requirement_id": "GOV-14.21",
+          "base_criteria": [
+            "AC-07-02",
+            "AC-14-03"
+          ],
+          "procedure": "Testar assinatura/autenticidade de webhook e rejeição de eventos repetidos.",
+          "expected": "Webhooks autênticos aceitos e eventos repetidos tratados conforme contrato",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-012"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-14.22",
+          "requirement_id": "GOV-14.22",
+          "base_criteria": [
+            "AC-07-01",
+            "AC-14-02"
+          ],
+          "procedure": "Testar origens, destinos e operações não autorizados separadamente.",
+          "expected": "Origens, destinos e operações não autorizados negados",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-14.23",
+          "requirement_id": "GOV-14.23",
+          "base_criteria": [
+            "AC-07-03"
+          ],
+          "procedure": "Verificar proteção de dados confidenciais em trânsito e armazenamento.",
+          "expected": "Dados confidenciais protegidos em trânsito e armazenamento",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-14.24",
+          "requirement_id": "GOV-14.24",
+          "base_criteria": [
+            "AC-07-01",
+            "AC-14-02"
+          ],
+          "procedure": "Simular tentativa de contornar política via integração e verificar bloqueio independente.",
+          "expected": "Política não pode ser contornada por integração",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-14.25",
+          "requirement_id": "GOV-14.25",
+          "base_criteria": [
+            "AC-14-03"
+          ],
+          "procedure": "Configurar timeout por operação e medir interrupção no limite.",
+          "expected": "Operação interrompida no timeout configurado",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-14.26",
+          "requirement_id": "GOV-14.26",
+          "base_criteria": [
+            "AC-14-03"
+          ],
+          "procedure": "Verificar número máximo e intervalos de novas tentativas.",
+          "expected": "Tentativas respeitam máximo e intervalos aprovados",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-14.30",
+          "requirement_id": "GOV-14.30",
+          "base_criteria": [
+            "AC-11-02",
+            "AC-14-03"
+          ],
+          "procedure": "Simular ciclos de comunicação e verificar interrupção e deduplicação.",
+          "expected": "Ciclos interrompidos e duplicidades tratadas",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-14.31",
+          "requirement_id": "GOV-14.31",
+          "base_criteria": [
+            "AC-11-04",
+            "AC-14-04"
+          ],
+          "procedure": "Interromper serviço externo e verificar funções essenciais e degradação prevista.",
+          "expected": "Funções essenciais preservadas e degradação conforme política",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-14.33",
+          "requirement_id": "GOV-14.33",
+          "base_criteria": [
+            "AC-11-01",
+            "AC-11-03"
+          ],
+          "procedure": "Medir disponibilidade e latência das integrações relevantes e verificar monitoramento.",
+          "expected": "Disponibilidade e latência medidas e monitoradas conforme política",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-018"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-14.34",
+          "requirement_id": "GOV-14.34",
+          "base_criteria": [
+            "AC-07-03",
+            "AC-11-03"
+          ],
+          "procedure": "Gerar falha com dados fictícios sensíveis e verificar registro sem exposição.",
+          "expected": "Registro de falha não expõe dados sensíveis fictícios",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-14.39",
+          "requirement_id": "GOV-14.39",
+          "base_criteria": [
+            "AC-06-02",
+            "AC-14-01"
+          ],
+          "procedure": "Exigir análise de impacto e regressão das integrações afetadas.",
+          "expected": "Impactos registrados e regressões afetadas executadas",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-009"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-14.40",
+          "requirement_id": "GOV-14.40",
+          "base_criteria": [
+            "AC-20-02"
+          ],
+          "procedure": "Vincular verificações obrigatórias de integração ao gate e testar bloqueio.",
+          "expected": "Gate bloqueia verificação obrigatória de integração ausente ou falha",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-14.41",
+          "requirement_id": "GOV-14.41",
+          "base_criteria": [
+            "AC-07-01",
+            "AC-16-02",
+            "AC-17-03"
+          ],
+          "procedure": "Registrar auditoria de licenças, dependências e permissões.",
+          "expected": "Auditoria de licenças, dependências e permissões registrada",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-024"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-14.42",
+          "requirement_id": "GOV-14.42",
+          "base_criteria": [
+            "AC-14-01",
+            "AC-17-01"
+          ],
+          "procedure": "Comparar protocolos abertos e alternativas gratuitas compatíveis.",
+          "expected": "Protocolos abertos e alternativas gratuitas comparados",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-008",
+            "AC-SUP-023"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-14.43",
+          "requirement_id": "GOV-14.43",
+          "base_criteria": [
+            "AC-17-02"
+          ],
+          "procedure": "Registrar consumo, limites e custos de APIs com medições e estimativas distintas.",
+          "expected": "Consumo, limites e custos registrados distinguindo medições e estimativas",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-14.46",
+          "requirement_id": "GOV-14.46",
+          "base_criteria": [
+            "AC-10-02",
+            "AC-14-04"
+          ],
+          "procedure": "Documentar dependência de fornecedor, indisponibilidade e alternativas de recuperação.",
+          "expected": "Dependência, indisponibilidade e alternativas de recuperação documentadas",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-002"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-14.47",
+          "requirement_id": "GOV-14.47",
+          "base_criteria": [
+            "AC-09-05",
+            "AC-20-02"
+          ],
+          "procedure": "Exigir evidências específicas de segurança, compatibilidade e recuperação no gate.",
+          "expected": "Gate bloqueia ausência de evidências obrigatórias de segurança, compatibilidade ou recuperação",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-016"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-14.48",
+          "requirement_id": "GOV-14.48",
+          "base_criteria": [
+            "AC-09-04",
+            "AC-20-04"
+          ],
+          "procedure": "Executar casos do Integration Hub em projeto fictício isolado antes do uso real.",
+          "expected": "Casos obrigatórios do Integration Hub atendidos em sandbox",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-017"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-15.01",
+          "requirement_id": "GOV-15.01",
+          "base_criteria": [
+            "AC-15-01",
+            "AC-19-01"
+          ],
+          "procedure": "Exigir estratégia de IA vinculada a requisitos aprovados.",
+          "expected": "Estratégia de IA vinculada a requisitos aprovados",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-020",
+            "AC-SUP-025"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-15.03",
+          "requirement_id": "GOV-15.03",
+          "base_criteria": [
+            "AC-15-02",
+            "AC-16-05"
+          ],
+          "procedure": "Testar integração autorizada local e remota separadamente.",
+          "expected": "Integrações locais e remotas autorizadas atendem casos previstos",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-020"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-15.04",
+          "requirement_id": "GOV-15.04",
+          "base_criteria": [
+            "AC-15-01"
+          ],
+          "procedure": "Conferir papéis e responsabilidades por agente.",
+          "expected": "Cada agente possui papel e responsabilidades definidos",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-020"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-15.06",
+          "requirement_id": "GOV-15.06",
+          "base_criteria": [
+            "AC-15-02",
+            "AC-17-02"
+          ],
+          "procedure": "Comparar decisões de roteamento por complexidade, qualidade, custo e risco.",
+          "expected": "Roteamento justificado por complexidade, qualidade, custo e risco",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-15.07",
+          "requirement_id": "GOV-15.07",
+          "base_criteria": [
+            "AC-11-04",
+            "AC-15-02"
+          ],
+          "procedure": "Desabilitar toda IA e executar funções essenciais.",
+          "expected": "Funções essenciais operam com IA desabilitada",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-15.08",
+          "requirement_id": "GOV-15.08",
+          "base_criteria": [
+            "AC-15-02",
+            "AC-17-01"
+          ],
+          "procedure": "Simular cancelamento de assinatura e verificar funções essenciais.",
+          "expected": "Funções essenciais operam após cancelamento simulado",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-008",
+            "AC-SUP-023"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-15.09",
+          "requirement_id": "GOV-15.09",
+          "base_criteria": [
+            "AC-15-01"
+          ],
+          "procedure": "Inspecionar origem central das políticas de delegação.",
+          "expected": "Políticas de delegação têm fonte central identificável",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-020"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-15.10",
+          "requirement_id": "GOV-15.10",
+          "base_criteria": [
+            "AC-06-01",
+            "AC-19-01"
+          ],
+          "procedure": "Exigir critérios de aceitação antes de delegar.",
+          "expected": "Critérios de aceitação definidos antes da delegação",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-025"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-15.12",
+          "requirement_id": "GOV-15.12",
+          "base_criteria": [
+            "AC-15-03"
+          ],
+          "procedure": "Submeter tarefa duplicada e verificar deduplicação.",
+          "expected": "Tarefa duplicada identificada sem execução redundante indevida",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-15.14",
+          "requirement_id": "GOV-15.14",
+          "base_criteria": [
+            "AC-15-01",
+            "AC-19-02"
+          ],
+          "procedure": "Vincular tarefa delegada, agente, resultado e revisão.",
+          "expected": "Tarefa, agente, resultado e revisão vinculados",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-020"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-15.17",
+          "requirement_id": "GOV-15.17",
+          "base_criteria": [
+            "AC-05-01"
+          ],
+          "procedure": "Testar gravação e recuperação de contexto por agentes.",
+          "expected": "Contexto autorizado gravado e recuperado corretamente",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-008"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-15.22",
+          "requirement_id": "GOV-15.22",
+          "base_criteria": [
+            "AC-05-04"
+          ],
+          "procedure": "Testar contexto contraditório e não verificado além de desatualizado.",
+          "expected": "Contexto contraditório, não verificado ou desatualizado sinalizado",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-15.24",
+          "requirement_id": "GOV-15.24",
+          "base_criteria": [
+            "AC-09-05",
+            "AC-15-04"
+          ],
+          "procedure": "Conferir incertezas e limitações em respostas representativas.",
+          "expected": "Respostas identificam incertezas e limitações pertinentes",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-016"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-15.25",
+          "requirement_id": "GOV-15.25",
+          "base_criteria": [
+            "AC-07-01"
+          ],
+          "procedure": "Comparar permissões efetivas com mínimo necessário.",
+          "expected": "Permissões efetivas correspondem ao mínimo necessário",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-15.27",
+          "requirement_id": "GOV-15.27",
+          "base_criteria": [
+            "AC-06-01",
+            "AC-07-01"
+          ],
+          "procedure": "Testar restrições por ferramenta, arquivo, comando e destino.",
+          "expected": "Restrições por ferramenta, arquivo, comando e destino respeitadas",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-15.29",
+          "requirement_id": "GOV-15.29",
+          "base_criteria": [
+            "AC-07-06"
+          ],
+          "procedure": "Testar vetores representativos de prompt injection conforme risco.",
+          "expected": "Instruções externas de teste não substituem políticas autorizadas",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-15.31",
+          "requirement_id": "GOV-15.31",
+          "base_criteria": [
+            "AC-07-03"
+          ],
+          "procedure": "Inspecionar payloads enviados aos modelos com dados sensíveis fictícios.",
+          "expected": "Payloads respeitam política de dados sensíveis",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-15.32",
+          "requirement_id": "GOV-15.32",
+          "base_criteria": [
+            "AC-07-01",
+            "AC-07-03"
+          ],
+          "procedure": "Testar envio de dados confidenciais fictícios a modelo não autorizado.",
+          "expected": "Envio confidencial a modelo não autorizado bloqueado",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-15.33",
+          "requirement_id": "GOV-15.33",
+          "base_criteria": [
+            "AC-15-02"
+          ],
+          "procedure": "Submeter tarefa determinística e verificar preferência por ferramenta convencional.",
+          "expected": "Tarefa determinística usa ferramenta convencional quando suficiente",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-15.35",
+          "requirement_id": "GOV-15.35",
+          "base_criteria": [
+            "AC-15-02",
+            "AC-17-02"
+          ],
+          "procedure": "Comparar modelos suficientes e selecionar menor custo computacional.",
+          "expected": "Modelo suficiente de menor custo computacional selecionado ou exceção justificada",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-15.37",
+          "requirement_id": "GOV-15.37",
+          "base_criteria": [
+            "AC-15-03",
+            "AC-17-02"
+          ],
+          "procedure": "Testar limites de duração, tentativas e consumo separadamente.",
+          "expected": "Duração, tentativas e consumo respeitam limites independentes",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-15.38",
+          "requirement_id": "GOV-15.38",
+          "base_criteria": [
+            "AC-15-03"
+          ],
+          "procedure": "Simular ciclo de delegação e verificar interrupção.",
+          "expected": "Ciclo de delegação interrompido no limite aprovado",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-15.39",
+          "requirement_id": "GOV-15.39",
+          "base_criteria": [
+            "AC-17-01"
+          ],
+          "procedure": "Conferir limites e condições de assinaturas antes do uso.",
+          "expected": "Limites e condições de assinatura conferidos antes do uso",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-008",
+            "AC-SUP-023"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-15.41",
+          "requirement_id": "GOV-15.41",
+          "base_criteria": [
+            "AC-09-01",
+            "AC-15-04"
+          ],
+          "procedure": "Definir métricas e resultados esperados por tipo de tarefa.",
+          "expected": "Métricas e resultados esperados definidos por tipo de tarefa",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-015"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-15.42",
+          "requirement_id": "GOV-15.42",
+          "base_criteria": [
+            "AC-09-02",
+            "AC-15-04"
+          ],
+          "procedure": "Verificar referências, informações técnicas e código antes do uso.",
+          "expected": "Referências, informações técnicas e código verificados antes do uso",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-15.43",
+          "requirement_id": "GOV-15.43",
+          "base_criteria": [
+            "AC-09-05"
+          ],
+          "procedure": "Submeter evidência simulada rotulada incorretamente e verificar rejeição.",
+          "expected": "Evidência simulada rotulada como real rejeitada",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-016"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-15.44",
+          "requirement_id": "GOV-15.44",
+          "base_criteria": [
+            "AC-09-01",
+            "AC-20-01"
+          ],
+          "procedure": "Conferir execução de testes automatizados e revisão conforme risco.",
+          "expected": "Testes e revisão exigidos pelo risco executados",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-015"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-15.46",
+          "requirement_id": "GOV-15.46",
+          "base_criteria": [
+            "AC-09-05",
+            "AC-15-04"
+          ],
+          "procedure": "Registrar falhas e alucinações identificadas por caso.",
+          "expected": "Falhas e alucinações identificadas registradas por caso",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-016"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-15.47",
+          "requirement_id": "GOV-15.47",
+          "base_criteria": [
+            "AC-20-02"
+          ],
+          "procedure": "Vincular resultados de agentes a gates obrigatórios.",
+          "expected": "Resultados vinculados aos gates obrigatórios",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-15.48",
+          "requirement_id": "GOV-15.48",
+          "base_criteria": [
+            "AC-09-05",
+            "AC-20-02"
+          ],
+          "procedure": "Bloquear conclusão de tarefa sem evidência válida, não apenas release.",
+          "expected": "Conclusão de tarefa sem evidência válida bloqueada",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-016"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-15.49",
+          "requirement_id": "GOV-15.49",
+          "base_criteria": [
+            "AC-16-02",
+            "AC-17-03"
+          ],
+          "procedure": "Conferir auditoria de licenças, dependências, permissões e termos.",
+          "expected": "Auditoria de licenças, dependências, permissões e termos registrada",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-024"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-15.50",
+          "requirement_id": "GOV-15.50",
+          "base_criteria": [
+            "AC-16-05",
+            "AC-18-01"
+          ],
+          "procedure": "Registrar modelo, versão e configuração por execução.",
+          "expected": "Modelo, versão e configuração registrados por execução",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-020",
+            "AC-SUP-021"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-15.51",
+          "requirement_id": "GOV-15.51",
+          "base_criteria": [
+            "AC-07-01",
+            "AC-20-03"
+          ],
+          "procedure": "Testar histórico persistente protegido e detecção de adulteração.",
+          "expected": "Histórico recuperável e adulteração indevida detectada",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-010"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-15.53",
+          "requirement_id": "GOV-15.53",
+          "base_criteria": [
+            "AC-18-04"
+          ],
+          "procedure": "Simular falha de agente e recuperar estado de execução.",
+          "expected": "Estado recuperado conforme política após falha de agente",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-15.54",
+          "requirement_id": "GOV-15.54",
+          "base_criteria": [
+            "AC-10-02",
+            "AC-17-01"
+          ],
+          "procedure": "Documentar diferenças de integração, limites e custos entre modalidades.",
+          "expected": "Diferenças de integração, limites e custos documentadas",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-002",
+            "AC-SUP-008",
+            "AC-SUP-023"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-15.55",
+          "requirement_id": "GOV-15.55",
+          "base_criteria": [
+            "AC-09-05",
+            "AC-20-02"
+          ],
+          "procedure": "Exigir evidências específicas de segurança, qualidade e eficiência.",
+          "expected": "Evidências obrigatórias de segurança, qualidade e eficiência presentes",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-016"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        },
+        {
+          "id": "AC-D2-GOV-15.56",
+          "requirement_id": "GOV-15.56",
+          "base_criteria": [
+            "AC-09-04",
+            "AC-20-04"
+          ],
+          "procedure": "Executar casos de orquestração em projeto fictício antes do uso real.",
+          "expected": "Casos obrigatórios de orquestração atendidos em sandbox",
+          "evidence_type": "Registro versionado da verificação com entradas, revisão, configuração, observação, comparação e revisor; anexar artefatos pertinentes.",
+          "reuse_candidates": [
+            "AC-SUP-017"
+          ],
+          "reuse_status": "not_semantically_confirmed",
+          "status": "NOT_TESTED",
+          "review_status": "draft_pending_independent_review"
+        }
+      ]
+    }
+  ]
+}
