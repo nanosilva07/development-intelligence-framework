@@ -1,0 +1,466 @@
+{
+  "schema_version": "1.0",
+  "source_commit": "0115f5137868ad96cadd7ea24957a3dd8f1ce9fc",
+  "status": "candidate_semantic_review",
+  "notes": "Conceptual review only; no tests executed. Independent review pending. Proposed additions are not implemented controls.",
+  "rows": [
+    {
+      "requirement_id": "GOV-08.01",
+      "criteria": [
+        "AC-08-01"
+      ],
+      "assessment": "MISSING",
+      "review_note": "Registrar comparação de bancos contra requisitos, restrições e carga prevista antes da seleção.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.02",
+      "criteria": [
+        "AC-08-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Exigir arquitetura de dados versionada anterior à implementação.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.03",
+      "criteria": [
+        "AC-08-01",
+        "AC-10-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Comparar diagramas e documentação com esquema efetivo.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.04",
+      "criteria": [
+        "AC-08-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Verificar convenções aprovadas para tabelas, campos, índices e relações.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.05",
+      "criteria": [
+        "AC-08-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar limites, precisão e representação dos tipos conforme domínio.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.06",
+      "criteria": [
+        "AC-08-01"
+      ],
+      "assessment": "MISSING",
+      "review_note": "Revisar normalização e justificar desnormalizações com evidência de necessidade.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.07",
+      "criteria": [
+        "AC-08-02"
+      ],
+      "assessment": "CONDITIONAL",
+      "review_note": "Definir aplicabilidade das chaves e testar unicidade e integridade referencial.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.08",
+      "criteria": [
+        "AC-08-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Inspecionar caminhos de acesso e persistência para verificar centralização.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.09",
+      "criteria": [
+        "AC-02-03",
+        "AC-08-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar entradas inválidas e confirmar rejeição antes de persistir, inclusive por interfaces alternativas.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.10",
+      "criteria": [
+        "AC-08-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar duplicidades sequenciais e concorrentes contra restrições declaradas.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.11",
+      "criteria": [
+        "AC-08-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Injetar falha intermediária em operação atômica e verificar ausência de gravação parcial.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.12",
+      "criteria": [
+        "AC-08-02"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Executar transações conflitantes e verificar invariantes e tratamento de conflitos.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.13",
+      "criteria": [
+        "AC-08-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar referências inexistentes, atualizações e exclusões de registros relacionados.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.14",
+      "criteria": [
+        "AC-07-01",
+        "AC-08-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar autorização específica e limites de exclusões e alterações em massa.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.15",
+      "criteria": [
+        "AC-08-01"
+      ],
+      "assessment": "MISSING",
+      "review_note": "Testar datas, fusos, transições de horário e precisão monetária contra convenções aprovadas.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.16",
+      "criteria": [
+        "AC-08-02",
+        "AC-20-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Verificar trilha de alterações relevantes com ator, alvo, revisão e resultado.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.17",
+      "criteria": [
+        "AC-07-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Comparar privilégios de cada papel com operações mínimas e testar acesso excedente.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.18",
+      "criteria": [
+        "AC-07-01",
+        "AC-12-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar rejeição de credenciais cruzadas entre ambientes e finalidades.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.19",
+      "criteria": [
+        "AC-07-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Verificar proteção de conexões e dados sensíveis conforme classificação de risco.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.20",
+      "criteria": [
+        "AC-07-04",
+        "AC-08-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Inspecionar parametrização e testar entradas de injeção em ambiente isolado.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.21",
+      "criteria": [
+        "AC-07-01",
+        "AC-12-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Tentar acesso direto de agente não autorizado ao banco representativo de produção isolado e verificar bloqueio.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.22",
+      "criteria": [
+        "AC-07-03",
+        "AC-18-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Inspecionar logs e backups com dados fictícios sensíveis e testar proteção contra acesso indevido.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.23",
+      "criteria": [
+        "AC-09-04"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Verificar uso de fixtures sintéticas em ambiente isolado; se anonimizadas, comprovar anonimização adequada.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.24",
+      "criteria": [
+        "AC-08-04"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Exigir política versionada de retenção, exclusão e privacidade vinculada às obrigações aplicáveis.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.25",
+      "criteria": [
+        "AC-08-03",
+        "AC-18-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Comparar alterações de esquema com migrações versionadas e detectar mudanças não registradas.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.26",
+      "criteria": [
+        "AC-06-02",
+        "AC-08-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Exigir análise prévia de impactos em dados, código e dependências antes da migração.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.27",
+      "criteria": [
+        "AC-01-02",
+        "AC-08-03"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Testar bloqueio de migração destrutiva sem autorização explícita.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.28",
+      "criteria": [
+        "AC-08-03",
+        "AC-09-04"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Executar migração relevante sobre baseline representativa em ambiente isolado.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.29",
+      "criteria": [
+        "AC-08-03"
+      ],
+      "assessment": "CONDITIONAL",
+      "review_note": "Definir janela e versões compatíveis quando necessário e testar coexistência.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.30",
+      "criteria": [
+        "AC-18-02"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Criar checkpoint íntegro antes de alteração de risco.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.31",
+      "criteria": [
+        "AC-08-02",
+        "AC-08-03"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Verificar invariantes e integridade após migração representativa.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.32",
+      "criteria": [
+        "AC-18-04"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Executar restauração isolada e verificar integridade e funcionalidade.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.33",
+      "criteria": [
+        "AC-18-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Verificar agendamento automático e execução de backups conforme criticidade.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.34",
+      "criteria": [
+        "AC-18-03"
+      ],
+      "assessment": "CONDITIONAL",
+      "review_note": "Justificar aplicabilidade de 3-2-1 e verificar três cópias, dois meios e uma cópia externa quando exigido.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.35",
+      "criteria": [
+        "AC-18-04"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Exigir RPO e RTO definidos e aprovados antes do teste de recuperação.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.36",
+      "criteria": [
+        "AC-07-01",
+        "AC-18-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar leitura, alteração e exclusão não autorizadas de backups.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.37",
+      "criteria": [
+        "AC-09-02",
+        "AC-18-04"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Verificar periodicidade aprovada e histórico de restaurações efetivamente executadas.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.38",
+      "criteria": [
+        "AC-11-03",
+        "AC-18-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Simular falha e corrupção de backup e verificar detecção e alerta.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.39",
+      "criteria": [
+        "AC-10-02",
+        "AC-18-04"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Verificar plano documentado de desastre e execução de exercício representativo.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.40",
+      "criteria": [
+        "AC-07-01",
+        "AC-18-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Tentar exclusão de backup ou registro protegido sem autorização e verificar bloqueio e registro.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.41",
+      "criteria": [
+        "AC-11-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Medir latência de consultas representativas e verificar monitoramento contínuo quando exigido.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.42",
+      "criteria": [
+        "AC-08-01",
+        "AC-11-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Comparar plano de execução e medições antes e depois de índice, incluindo custo de escrita.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.43",
+      "criteria": [
+        "AC-11-02"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Executar carga representativa sob limites de conexões e recursos.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.44",
+      "criteria": [
+        "AC-11-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Medir quantidade de consultas por fluxo e detectar carregamento excessivo e padrões redundantes.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.45",
+      "criteria": [
+        "AC-08-02",
+        "AC-09-02",
+        "AC-11-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Verificar execução de testes de integridade, concorrência e desempenho conforme risco aprovado.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.46",
+      "criteria": [
+        "AC-16-02",
+        "AC-17-01",
+        "AC-17-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Exigir auditoria documentada de licenças, custos e dependências antes da adoção.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.47",
+      "criteria": [
+        "AC-16-01",
+        "AC-17-01"
+      ],
+      "assessment": "CONDITIONAL",
+      "review_note": "Comparar alternativas gratuitas e portabilidade; justificar restrições de viabilidade.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-08.48",
+      "criteria": [
+        "AC-09-05",
+        "AC-18-04",
+        "AC-20-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Exigir evidências válidas de integridade, segurança e recuperação como condições explícitas de homologação.",
+      "status": "assistant_candidate_review"
+    }
+  ]
+}
