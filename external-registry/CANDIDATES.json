@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "status": "candidate_inventory",
+  "notes": "Repository existence and public non-archived status verified through GitHub. Purpose and mappings are preliminary. License, pinned revision, code, permissions, dependencies, compatibility, costs and benefit remain unverified. No installation or activation authorized.",
+  "entries": [
+    {
+      "id": "EXT-CAND-001",
+      "repository": "github/spec-kit",
+      "url": "https://github.com/github/spec-kit",
+      "pillar": "PRI",
+      "control_candidate": "CTL-19-01",
+      "purpose": "Specification workflow",
+      "repository_status": "public_not_archived",
+      "revision": null,
+      "license": null,
+      "audit_status": "PENDING",
+      "activation": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "EXT-CAND-002",
+      "repository": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "pillar": "SEI",
+      "control_candidate": "CTL-02-04",
+      "purpose": "Agent development workflow",
+      "repository_status": "public_not_archived",
+      "revision": null,
+      "license": null,
+      "audit_status": "PENDING",
+      "activation": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "EXT-CAND-003",
+      "repository": "open-policy-agent/conftest",
+      "url": "https://github.com/open-policy-agent/conftest",
+      "pillar": "QI",
+      "control_candidate": "CTL-20-02",
+      "purpose": "Configuration policy tests",
+      "repository_status": "public_not_archived",
+      "revision": null,
+      "license": null,
+      "audit_status": "PENDING",
+      "activation": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "EXT-CAND-004",
+      "repository": "pytest-dev/pytest",
+      "url": "https://github.com/pytest-dev/pytest",
+      "pillar": "QI",
+      "control_candidate": "CTL-09-02",
+      "purpose": "Python tests",
+      "repository_status": "public_not_archived",
+      "revision": null,
+      "license": null,
+      "audit_status": "PENDING",
+      "activation": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "EXT-CAND-005",
+      "repository": "microsoft/playwright",
+      "url": "https://github.com/microsoft/playwright",
+      "pillar": "DIS",
+      "control_candidate": "CTL-09-03",
+      "purpose": "Browser and visual tests",
+      "repository_status": "public_not_archived",
+      "revision": null,
+      "license": null,
+      "audit_status": "PENDING",
+      "activation": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "EXT-CAND-006",
+      "repository": "open-policy-agent/opa",
+      "url": "https://github.com/open-policy-agent/opa",
+      "pillar": "SIF",
+      "control_candidate": "CTL-07-01",
+      "purpose": "Policy evaluation",
+      "repository_status": "public_not_archived",
+      "revision": null,
+      "license": null,
+      "audit_status": "PENDING",
+      "activation": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "EXT-CAND-007",
+      "repository": "open-telemetry/opentelemetry-specification",
+      "url": "https://github.com/open-telemetry/opentelemetry-specification",
+      "pillar": "PI",
+      "control_candidate": "CTL-11-01",
+      "purpose": "Telemetry specification, not runtime",
+      "repository_status": "public_not_archived",
+      "revision": null,
+      "license": null,
+      "audit_status": "PENDING",
+      "activation": "NOT_AUTHORIZED"
+    },
+    {
+      "id": "EXT-CAND-008",
+      "repository": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "pillar": "AOI",
+      "control_candidate": "CTL-15-02",
+      "purpose": "Local model runtime",
+      "repository_status": "public_not_archived",
+      "revision": null,
+      "license": null,
+      "audit_status": "PENDING",
+      "activation": "NOT_AUTHORIZED"
+    }
+  ]
+}
