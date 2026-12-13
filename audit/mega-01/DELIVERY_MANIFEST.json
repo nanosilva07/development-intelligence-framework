@@ -1,0 +1,214 @@
+{
+  "version": "1.0",
+  "status": "authorized_documentary_consolidation",
+  "baseline": "246c3f70cf484c412d245764ef89414a1319a27d",
+  "restrictions": [
+    "no functional implementation",
+    "no production",
+    "no additional spending",
+    "independent review mandatory",
+    "preserve originals"
+  ],
+  "entries": [
+    {
+      "id": "ENT-01",
+      "title": "Matriz de requisitos",
+      "source": "audit/traceability/MASTER_REQUIREMENT_TRACEABILITY.json",
+      "source_role": "existing_preliminary_artifact",
+      "next": "Confirmar conteúdo original e cobertura semântica",
+      "status": "OPEN_PENDING_VALIDATION"
+    },
+    {
+      "id": "ENT-02",
+      "title": "Rastreabilidade",
+      "source": "audit/traceability/MASTER_REQUIREMENT_TRACEABILITY.json",
+      "source_role": "existing_preliminary_artifact",
+      "next": "Resolver vínculos D1 e cobertura",
+      "status": "OPEN_PENDING_VALIDATION"
+    },
+    {
+      "id": "ENT-03",
+      "title": "Controles reutilizáveis",
+      "source": "audit/traceability/CONTROL_GATE_DEPENDENCY_REVIEW.json",
+      "source_role": "existing_preliminary_artifact",
+      "next": "Validar reutilização semântica",
+      "status": "OPEN_PENDING_VALIDATION"
+    },
+    {
+      "id": "ENT-04",
+      "title": "Quality Gates",
+      "source": "audit/traceability/CONTROL_GATE_DEPENDENCY_REVIEW.json",
+      "source_role": "existing_preliminary_artifact",
+      "next": "Validar critérios e evidências",
+      "status": "OPEN_PENDING_VALIDATION"
+    },
+    {
+      "id": "ENT-05",
+      "title": "Dependências",
+      "source": "audit/traceability/CONTROL_GATE_DEPENDENCY_REVIEW.json",
+      "source_role": "existing_preliminary_artifact",
+      "next": "Validar dependências de execução",
+      "status": "OPEN_PENDING_VALIDATION"
+    },
+    {
+      "id": "ENT-06",
+      "title": "Riscos e achados",
+      "source": "audit/PREIMPLEMENTATION_REVIEW.md",
+      "source_role": "candidate_reference_not_complete",
+      "next": "Consolidar achados reais e bloqueios",
+      "status": "OPEN_PENDING_VALIDATION"
+    },
+    {
+      "id": "ENT-07",
+      "title": "Arquitetura",
+      "source": "architecture/ARCHITECTURE_MASTER.md",
+      "source_role": "candidate_reference_not_complete",
+      "next": "Revisar contratos e fronteiras",
+      "status": "OPEN_PENDING_VALIDATION"
+    },
+    {
+      "id": "ENT-08",
+      "title": "Plano de testes",
+      "source": "audit/reconciliation/MASTER_TEST_SCENARIO_REGISTRY.json",
+      "source_role": "candidate_reference_not_complete",
+      "next": "Definir procedimentos, fixtures e evidências",
+      "status": "OPEN_PENDING_VALIDATION"
+    },
+    {
+      "id": "ENT-09",
+      "title": "Revisão independente",
+      "source": "audit/PREIMPLEMENTATION_REVIEW.md",
+      "source_role": "candidate_reference_not_complete",
+      "next": "Atualizar baseline e pacote",
+      "status": "OPEN_PENDING_VALIDATION"
+    },
+    {
+      "id": "ENT-10",
+      "title": "Roadmap",
+      "source": "audit/traceability/CONTROL_GATE_DEPENDENCY_REVIEW.json",
+      "source_role": "candidate_reference_not_complete",
+      "next": "Consolidar marcos e critérios de entrada",
+      "status": "OPEN_PENDING_VALIDATION"
+    },
+    {
+      "id": "ENT-11",
+      "title": "Engenharia",
+      "source": "protocols/OPERATIONAL_PROTOCOLS.md",
+      "source_role": "candidate_reference_not_complete",
+      "next": "Detalhar padrões e ciclo de desenvolvimento",
+      "status": "OPEN_PENDING_VALIDATION"
+    },
+    {
+      "id": "ENT-12",
+      "title": "Agentes IA",
+      "source": "architecture/ARCHITECTURE_MASTER.md",
+      "source_role": "candidate_reference_not_complete",
+      "next": "Detalhar adaptadores e limites",
+      "status": "OPEN_PENDING_VALIDATION"
+    },
+    {
+      "id": "ENT-13",
+      "title": "Ferramentas",
+      "source": "external-registry/CANDIDATES.json",
+      "source_role": "candidate_reference_not_complete",
+      "next": "Auditar licenças, versões e permissões",
+      "status": "OPEN_PENDING_VALIDATION"
+    },
+    {
+      "id": "ENT-14",
+      "title": "Prompts",
+      "source": "protocols/OPERATIONAL_PROTOCOLS.md",
+      "source_role": "candidate_reference_not_complete",
+      "next": "Definir modelos versionados",
+      "status": "OPEN_PENDING_VALIDATION"
+    },
+    {
+      "id": "ENT-15",
+      "title": "Infraestrutura",
+      "source": "architecture/ARCHITECTURE_MASTER.md",
+      "source_role": "candidate_reference_not_complete",
+      "next": "Detalhar ambientes e isolamento",
+      "status": "OPEN_PENDING_VALIDATION"
+    },
+    {
+      "id": "ENT-16",
+      "title": "Continuidade",
+      "source": "protocols/OPERATIONAL_PROTOCOLS.md",
+      "source_role": "candidate_reference_not_complete",
+      "next": "Definir recuperação e objetivos",
+      "status": "OPEN_PENDING_VALIDATION"
+    },
+    {
+      "id": "ENT-17",
+      "title": "Backups",
+      "source": "protocols/OPERATIONAL_PROTOCOLS.md",
+      "source_role": "candidate_reference_not_complete",
+      "next": "Definir retenção e restauração",
+      "status": "OPEN_PENDING_VALIDATION"
+    },
+    {
+      "id": "ENT-18",
+      "title": "Observabilidade",
+      "source": "architecture/ARCHITECTURE_MASTER.md",
+      "source_role": "candidate_reference_not_complete",
+      "next": "Definir eventos e métricas",
+      "status": "OPEN_PENDING_VALIDATION"
+    },
+    {
+      "id": "ENT-19",
+      "title": "Design System",
+      "source": "protocols/OPERATIONAL_PROTOCOLS.md",
+      "source_role": "candidate_reference_not_complete",
+      "next": "Definir tokens, componentes e estados",
+      "status": "OPEN_PENDING_VALIDATION"
+    },
+    {
+      "id": "ENT-20",
+      "title": "Responsividade",
+      "source": "protocols/OPERATIONAL_PROTOCOLS.md",
+      "source_role": "candidate_reference_not_complete",
+      "next": "Definir matriz de dispositivos e acessibilidade",
+      "status": "OPEN_PENDING_VALIDATION"
+    },
+    {
+      "id": "ENT-21",
+      "title": "Gestão de projetos",
+      "source": "DIF-MASTER.md",
+      "source_role": "candidate_reference_not_complete",
+      "next": "Definir fluxo e responsabilidades",
+      "status": "OPEN_PENDING_VALIDATION"
+    },
+    {
+      "id": "ENT-22",
+      "title": "Indicadores",
+      "source": "DIF-MASTER.md",
+      "source_role": "candidate_reference_not_complete",
+      "next": "Definir métricas e denominadores",
+      "status": "OPEN_PENDING_VALIDATION"
+    },
+    {
+      "id": "ENT-23",
+      "title": "Escalabilidade",
+      "source": "architecture/ARCHITECTURE_MASTER.md",
+      "source_role": "candidate_reference_not_complete",
+      "next": "Definir limites e avaliação de carga",
+      "status": "OPEN_PENDING_VALIDATION"
+    },
+    {
+      "id": "ENT-24",
+      "title": "Independência tecnológica",
+      "source": "DIF-MASTER.md",
+      "source_role": "candidate_reference_not_complete",
+      "next": "Definir portabilidade e alternativas",
+      "status": "OPEN_PENDING_VALIDATION"
+    },
+    {
+      "id": "ENT-25",
+      "title": "Evolução contínua",
+      "source": "DIF-MASTER.md",
+      "source_role": "candidate_reference_not_complete",
+      "next": "Definir revisão, versões e descontinuação",
+      "status": "OPEN_PENDING_VALIDATION"
+    }
+  ]
+}
