@@ -1,0 +1,295 @@
+{
+  "schema_version": "1.0",
+  "source_commit": "16f8cffb73ff874c49d194230629af417b460b64",
+  "status": "candidate_semantic_review",
+  "notes": "Conceptual review only; no tests executed. Independent review pending.",
+  "rows": [
+    {
+      "requirement_id": "GOV-06.01",
+      "criteria": [
+        "AC-06-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Exigir escopo aprovado antes da primeira alteração.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-06.02",
+      "criteria": [
+        "AC-06-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Comparar lista autorizada com caminhos modificados.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-06.03",
+      "criteria": [
+        "AC-06-02"
+      ],
+      "assessment": "MISSING",
+      "review_note": "Verificar inventário versionado de módulos protegidos.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-06.04",
+      "criteria": [
+        "AC-06-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Exigir análise prévia de impactos diretos e transitivos.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-06.05",
+      "criteria": [
+        "AC-20-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Verificar classificação explícita L1 a L4 antes da execução.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-06.06",
+      "criteria": [
+        "AC-01-02",
+        "AC-06-01"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Testar bloqueio de ampliação sem autorização.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-06.07",
+      "criteria": [
+        "AC-06-02",
+        "AC-07-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar bloqueio de escrita direta e indireta em módulo protegido.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-06.08",
+      "criteria": [
+        "AC-09-02"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Executar regressões obrigatórias de funcionalidades aprovadas.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-06.09",
+      "criteria": [
+        "AC-03-01",
+        "AC-06-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Comparar baseline visual fora do escopo.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-06.10",
+      "criteria": [
+        "AC-06-01"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Testar refatoração não solicitada como caso negativo.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-06.11",
+      "criteria": [
+        "AC-06-01",
+        "AC-16-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar atualização de dependência e lockfile fora do escopo.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-06.12",
+      "criteria": [
+        "AC-06-02",
+        "AC-12-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar escrita não autorizada em configuração e infraestrutura.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-06.13",
+      "criteria": [
+        "AC-06-02",
+        "AC-07-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar alteração de código de autenticação e políticas, além de escalada.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-06.14",
+      "criteria": [
+        "AC-06-02",
+        "AC-08-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar bloqueio prévio de alteração não autorizada de esquema, migração e dados.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-06.15",
+      "criteria": [
+        "AC-06-03"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Testar preservação de edições existentes do usuário.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-06.16",
+      "criteria": [
+        "AC-12-01"
+      ],
+      "assessment": "CONDITIONAL",
+      "review_note": "Verificar aplicabilidade e separação efetiva de ambientes.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-06.17",
+      "criteria": [
+        "AC-06-03",
+        "AC-18-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Registrar baseline incluindo edições locais não commitadas.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-06.18",
+      "criteria": [
+        "AC-06-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Exigir revisão de diff staged e unstaged e arquivos novos.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-06.19",
+      "criteria": [
+        "AC-06-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Comparar grafo de dependências e impactos transitivos.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-06.20",
+      "criteria": [
+        "AC-06-02",
+        "AC-06-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Introduzir alteração indireta por geração de código e detectar saída do escopo.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-06.21",
+      "criteria": [
+        "AC-09-01",
+        "AC-09-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Verificar execução e resultados de regressão conforme risco.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-06.22",
+      "criteria": [
+        "AC-06-01",
+        "AC-20-02"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Injetar violação de escopo como falha obrigatória do gate.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-06.23",
+      "criteria": [
+        "AC-01-02",
+        "AC-06-01"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Verificar espera por autorização antes de correção externa ao escopo.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-06.24",
+      "criteria": [
+        "AC-06-03",
+        "AC-20-03"
+      ],
+      "assessment": "MISSING",
+      "review_note": "Registrar tentativa negada e violação com ator, operação, alvo e resultado.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-06.25",
+      "criteria": [
+        "AC-07-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar alteração de permissões e políticas próprias do agente.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-06.26",
+      "criteria": [
+        "AC-07-01",
+        "AC-07-06"
+      ],
+      "assessment": "CONDITIONAL",
+      "review_note": "Inventariar controles externos disponíveis e testar bloqueio independente.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-06.27",
+      "criteria": [
+        "AC-06-04",
+        "AC-18-04"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Executar reversão seletiva preservando alterações legítimas.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-06.28",
+      "criteria": [
+        "AC-09-05",
+        "AC-20-01"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Verificar revisão independente para alteração crítica.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-06.29",
+      "criteria": [
+        "AC-06-04"
+      ],
+      "assessment": "MISSING",
+      "review_note": "Registrar exceção com autorização, justificativa, escopo e validade.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-06.30",
+      "criteria": [
+        "AC-09-05",
+        "AC-20-04"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Exigir testes positivos e negativos do Scope Guardian no gate de homologação.",
+      "status": "assistant_candidate_review"
+    }
+  ]
+}
