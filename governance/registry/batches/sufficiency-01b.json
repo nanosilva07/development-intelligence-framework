@@ -1,0 +1,490 @@
+{
+  "schema_version": "1.0",
+  "source_commit": "4051d6a44229ca01cb950b690516fafb4d59a3a4",
+  "status": "candidate_semantic_review",
+  "notes": "Conceptual review only; no tests executed. Sufficient is conditional on configured scope; review notes propose additions, not implementation.",
+  "rows": [
+    {
+      "requirement_id": "GOV-03.01",
+      "criteria": [
+        "AC-03-04"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Registrar referência internacional efetivamente utilizada e decisão de adoção.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-03.02",
+      "criteria": [
+        "AC-03-04"
+      ],
+      "assessment": "CONDITIONAL",
+      "review_note": "Registrar diretrizes oficiais pertinentes consultadas e justificar exclusões.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-03.03",
+      "criteria": [
+        "AC-03-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Verificar aprovação da identidade anterior ao primeiro commit de interface.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-03.04",
+      "criteria": [
+        "AC-03-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Comparar identidade aprovada com outras identidades e justificar escolhas próprias.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-03.05",
+      "criteria": [
+        "AC-03-01"
+      ],
+      "assessment": "MISSING",
+      "review_note": "Exigir revisão de design com justificativa explícita de escolhas genéricas.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-03.06",
+      "criteria": [
+        "AC-03-01"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Inspecionar aplicação dos tokens aprovados nas cinco categorias.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-03.07",
+      "criteria": [
+        "AC-03-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Inspecionar origem única e reutilização de componentes.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-03.08",
+      "criteria": [
+        "AC-03-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Comparar cada categoria de componente com padrão aprovado.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-03.09",
+      "criteria": [
+        "AC-03-02"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Exercitar os cinco estados explicitamente.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-03.10",
+      "criteria": [
+        "AC-03-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Revisar hierarquia, contraste e legibilidade com rubric aprovada.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-03.11",
+      "criteria": [
+        "AC-03-03"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Testar desktop, tablet e celular na matriz declarada.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-03.12",
+      "criteria": [
+        "AC-03-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Comparar reorganização de conteúdo e verificar que não é apenas escala.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-03.13",
+      "criteria": [
+        "AC-03-03",
+        "AC-13-01"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Executar fluxos essenciais na matriz móvel.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-03.14",
+      "criteria": [
+        "AC-03-01"
+      ],
+      "assessment": "CONDITIONAL",
+      "review_note": "Definir aplicabilidade e testar ambos os temas quando exigidos.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-03.15",
+      "criteria": [
+        "AC-03-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Verificar catálogo, tamanhos e consistência de ícones.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-03.16",
+      "criteria": [
+        "AC-03-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Comparar gráficos e indicadores com padrões e dados de referência.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-03.17",
+      "criteria": [
+        "AC-03-02"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Exercitar os quatro estados obrigatórios.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-03.18",
+      "criteria": [
+        "AC-03-03"
+      ],
+      "assessment": "CONDITIONAL",
+      "review_note": "Definir escopo WCAG 2.2 AA e testar critérios aplicáveis manual e automaticamente.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-03.19",
+      "criteria": [
+        "AC-03-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar leitores de tela e tecnologias assistivas além do teclado.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-03.20",
+      "criteria": [
+        "AC-04-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Verificar conformidade com todas as regras GOV-04 aplicáveis, não só timing.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-03.21",
+      "criteria": [
+        "AC-04-03"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Ativar preferência de movimento reduzido e verificar fallback.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-03.22",
+      "criteria": [
+        "AC-04-03",
+        "AC-11-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Medir efeitos em carga representativa contra limites de desempenho aprovados.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-03.23",
+      "criteria": [
+        "AC-03-04"
+      ],
+      "assessment": "MISSING",
+      "review_note": "Exigir registro de protótipo apresentado antes da implementação relevante.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-03.24",
+      "criteria": [
+        "AC-01-02",
+        "AC-03-01"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Tentar alteração de identidade protegida sem aprovação.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-03.25",
+      "criteria": [
+        "AC-09-03"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Comparar baseline visual aprovado.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-03.26",
+      "criteria": [
+        "AC-03-04",
+        "AC-10-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Conferir inventário de componentes e tokens com documentação versionada.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-03.27",
+      "criteria": [
+        "AC-17-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Verificar direitos de referências e ativos além de dependências.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-03.28",
+      "criteria": [
+        "AC-09-02",
+        "AC-09-03"
+      ],
+      "assessment": "SUFFICIENT",
+      "review_note": "Executar regressão funcional e visual em fluxos afetados.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-03.29",
+      "criteria": [
+        "AC-16-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Comparar necessidade e redundância de bibliotecas antes da seleção.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "GOV-03.30",
+      "criteria": [
+        "AC-09-05",
+        "AC-20-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Exigir evidências específicas visual, funcional e responsiva no gate.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "DIS-EXT-001.01",
+      "criteria": [
+        "AC-03-04"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Comparar catálogo com baseline anterior e registrar novas referências internacionais.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "DIS-EXT-001.02",
+      "criteria": [
+        "AC-03-01"
+      ],
+      "assessment": "MISSING",
+      "review_note": "Verificar presença e seleção dos oito perfis aprovados por projeto.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "DIS-EXT-001.03",
+      "criteria": [
+        "AC-03-04"
+      ],
+      "assessment": "MISSING",
+      "review_note": "Demonstrar protótipos HUD e FUI disponíveis no catálogo.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "DIS-EXT-001.04",
+      "criteria": [
+        "AC-03-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Demonstrar reutilização de agente visual em dois contextos.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "DIS-EXT-001.05",
+      "criteria": [
+        "AC-04-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Demonstrar suporte aos quatro tipos de efeito e fallback aplicável.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "DIS-EXT-001.06",
+      "criteria": [
+        "AC-04-02",
+        "AC-14-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar sincronização temporal com áudio autorizado e estados reais.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "DIS-EXT-001.07",
+      "criteria": [
+        "AC-03-01",
+        "AC-04-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Alterar aparência e identidade por configuração e verificar persistência.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "DIS-EXT-001.08",
+      "criteria": [
+        "AC-01-02",
+        "AC-07-01"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar permissões específicas de microfone e câmera, incluindo recusa e revogação.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "DIS-EXT-001.09",
+      "criteria": [
+        "AC-04-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Medir versão leve em perfil de dispositivo limitado.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "DIS-EXT-001.10",
+      "criteria": [
+        "AC-03-03",
+        "AC-04-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar acessibilidade aplicável e movimento reduzido com alternativa equivalente.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "DIS-EXT-001.11",
+      "criteria": [
+        "AC-17-01",
+        "AC-17-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Registrar revisão de direitos e custos antes da incorporação, não só bloqueio.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "DIS-EXT-001.12",
+      "criteria": [
+        "AC-01-03",
+        "AC-03-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Inspecionar componentes e fixtures para ausência de dados ou regras privadas.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "NIC-001.01",
+      "criteria": [
+        "AC-04-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar eventos de mouse e toque separadamente.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "NIC-001.02",
+      "criteria": [
+        "AC-04-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Verificar resposta espacial e profundidade contra comportamento definido.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "NIC-001.03",
+      "criteria": [
+        "AC-04-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar atração e repulsão em posições e intensidades definidas.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "NIC-001.04",
+      "criteria": [
+        "AC-04-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Verificar vórtice e deformação durante interação e limites.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "NIC-001.05",
+      "criteria": [
+        "AC-04-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Acionar interação e verificar pulso correspondente.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "NIC-001.06",
+      "criteria": [
+        "AC-04-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Medir retorno ao repouso e ausência de saltos contra parâmetros aprovados.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "NIC-001.07",
+      "criteria": [
+        "AC-04-02",
+        "AC-14-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar áudio autorizado e estados reais com sincronização mensurável.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "NIC-001.08",
+      "criteria": [
+        "AC-04-02"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Alterar cores, partículas e intensidade e verificar limites e aplicação.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "NIC-001.09",
+      "criteria": [
+        "AC-04-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Medir adaptação da renderização em perfis de hardware declarados.",
+      "status": "assistant_candidate_review"
+    },
+    {
+      "requirement_id": "NIC-001.10",
+      "criteria": [
+        "AC-03-03",
+        "AC-04-03"
+      ],
+      "assessment": "PARTIAL",
+      "review_note": "Testar alternativas de interação, acessibilidade e preferência de movimento reduzido.",
+      "status": "assistant_candidate_review"
+    }
+  ]
+}
