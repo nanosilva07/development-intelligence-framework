@@ -1,0 +1,1783 @@
+{
+  "status": "draft",
+  "rows": [
+    {
+      "requirement_id": "GOV-18.01",
+      "p0_controls": [
+        "CTL-18-01"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Definir uma política de versionamento antes da implementação.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Require pinned version policy before task intake.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-18.02",
+      "p0_controls": [
+        "CTL-18-01"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Utilizar controle de versões para código, documentação e configurações aplicáveis.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Resolve code documentation and config revision references.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-18.04",
+      "p0_controls": [
+        "CTL-18-01",
+        "CTL-20-03"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Manter histórico rastreável das alterações realizadas.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Retrieve decision history in revision order.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-18.05",
+      "p0_controls": [
+        "CTL-18-01"
+      ],
+      "later_controls": [],
+      "prior_assessment": "MISSING",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Identificar versões experimentais, candidatas e homologadas.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Distinguish experimental candidate and homologated labels.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-18.06",
+      "p0_controls": [
+        "CTL-18-01"
+      ],
+      "later_controls": [
+        "CTL-18-03"
+      ],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Preservar versões anteriores conforme a política de retenção.",
+      "proposed_scope": "PARTIAL",
+      "expected": "Preserve prior synthetic records; full retention policy later.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-18.07",
+      "p0_controls": [
+        "CTL-18-01",
+        "CTL-01-03"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Manter versionamento independente entre framework, governança e projetos.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Record independent framework governance and project revisions.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-18.08",
+      "p0_controls": [
+        "CTL-18-01",
+        "CTL-10-01"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Registrar alterações relevantes em changelogs versionados.",
+      "proposed_scope": "PARTIAL",
+      "expected": "Record P0 change references; full release changelog later.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-18.09",
+      "p0_controls": [
+        "CTL-18-01"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Definir estratégia de branches proporcional à complexidade do projeto.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Document candidate branch strategy and reject unauthorized target.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-18.10",
+      "p0_controls": [
+        "CTL-18-01",
+        "CTL-07-01"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Proteger branches e versões estáveis contra alterações não autorizadas.",
+      "proposed_scope": "PARTIAL",
+      "expected": "Block stable-branch mutation request; actual Git protection later.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-18.11",
+      "p0_controls": [
+        "CTL-18-01"
+      ],
+      "later_controls": [],
+      "prior_assessment": "MISSING",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Utilizar commits com identificação e descrição coerentes.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Require commit reference and descriptive change record.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-18.14",
+      "p0_controls": [
+        "CTL-01-02"
+      ],
+      "later_controls": [
+        "CTL-06-03"
+      ],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Impedir operações destrutivas de Git sem autorização específica.",
+      "proposed_scope": "PARTIAL",
+      "expected": "Block destructive Git request; no command adapter.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-18.16",
+      "p0_controls": [
+        "CTL-07-03"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Impedir publicação de credenciais e informações confidenciais no histórico de versões.",
+      "proposed_scope": "PARTIAL",
+      "expected": "Inspect synthetic sentinel and block publication; history protection later.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-18.17",
+      "p0_controls": [
+        "CTL-18-02"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Estabelecer pontos de recuperação proporcionais ao risco das alterações.",
+      "proposed_scope": "PARTIAL",
+      "expected": "Require risk-based synthetic checkpoint; full recovery later.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-18.18",
+      "p0_controls": [
+        "CTL-18-02"
+      ],
+      "later_controls": [],
+      "prior_assessment": "SUFFICIENT",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Registrar o estado inicial antes de alterações estruturais ou críticas.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Capture baseline manifest before critical synthetic change.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-18.19",
+      "p0_controls": [
+        "CTL-18-02"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Preservar configurações, dependências e informações necessárias à recuperação.",
+      "proposed_scope": "PARTIAL",
+      "expected": "Record fixture config and dependency versions; full backup later.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-18.20",
+      "p0_controls": [
+        "CTL-18-02"
+      ],
+      "later_controls": [
+        "CTL-19-02"
+      ],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Associar checkpoints aos requisitos e alterações autorizadas.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Link checkpoint ID to task and requirement IDs.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-18.21",
+      "p0_controls": [
+        "CTL-18-02",
+        "CTL-20-03"
+      ],
+      "later_controls": [],
+      "prior_assessment": "SUFFICIENT",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Verificar integridade dos pontos de recuperação relevantes.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Verify snapshot hash and restored fixture bytes.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-18.23",
+      "p0_controls": [
+        "CTL-18-02",
+        "CTL-07-01"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Impedir agentes de excluir checkpoints protegidos sem autorização.",
+      "proposed_scope": "PARTIAL",
+      "expected": "Reject protected checkpoint deletion request; external enforcement later.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-18.24",
+      "p0_controls": [
+        "CTL-18-02",
+        "CTL-20-02",
+        "CTL-06-01"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Integrar o sistema de checkpoints ao Scope Guardian e ao Quality Gate Engine.",
+      "proposed_scope": "PARTIAL",
+      "expected": "Initial gate requires checkpoint evidence for relevant fixture; full integration later.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-18.30",
+      "p0_controls": [
+        "CTL-07-01"
+      ],
+      "later_controls": [
+        "CTL-18-03"
+      ],
+      "prior_assessment": "SUFFICIENT",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Proteger backups contra acessos indevidos e alterações não autorizadas.",
+      "proposed_scope": "DEFERRED",
+      "expected": "Backup access protection before backup subsystem use.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-18.32",
+      "p0_controls": [
+        "CTL-07-01"
+      ],
+      "later_controls": [
+        "CTL-18-03"
+      ],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Impedir exclusão silenciosa de backups e informações protegidas.",
+      "proposed_scope": "PARTIAL",
+      "expected": "Reject protected deletion request; backup enforcement later.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-18.39",
+      "p0_controls": [
+        "CTL-01-02"
+      ],
+      "later_controls": [
+        "CTL-18-04"
+      ],
+      "prior_assessment": "SUFFICIENT",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Exigir autorização antes de restaurar ambientes críticos.",
+      "proposed_scope": "PARTIAL",
+      "expected": "Block critical restore request without verified approval; no critical restore adapter.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-18.44",
+      "p0_controls": [
+        "CTL-17-01"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Priorizar ferramentas gratuitas e infraestrutura disponível quando adequadas.",
+      "proposed_scope": "PARTIAL",
+      "expected": "Use local fixture restore without paid tooling; full recovery selection later.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-18.45",
+      "p0_controls": [
+        "CTL-17-01"
+      ],
+      "later_controls": [],
+      "prior_assessment": "SUFFICIENT",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Proibir contratação de armazenamento ou serviços de recuperação pagos sem autorização.",
+      "proposed_scope": "PARTIAL",
+      "expected": "Reject paid recovery service request; no procurement adapter.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-18.46",
+      "p0_controls": [
+        "CTL-09-05"
+      ],
+      "later_controls": [
+        "CTL-18-04"
+      ],
+      "prior_assessment": "SUFFICIENT",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Registrar evidências, limitações e resultados dos testes de recuperação.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Record synthetic restoration result hash and limitations.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-18.47",
+      "p0_controls": [
+        "CTL-09-05"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Impedir declaração de backup ou recuperação validada sem evidências verificáveis.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Reject recovery validation claim without actual restore evidence.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-18.48",
+      "p0_controls": [
+        "CTL-09-04"
+      ],
+      "later_controls": [
+        "CTL-20-04"
+      ],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Homologar o DIF Recovery Engine em projeto fictício e isolado antes da utilização real.",
+      "proposed_scope": "PARTIAL",
+      "expected": "Test minimal synthetic rollback; full Recovery Engine later.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-19.01",
+      "p0_controls": [
+        "CTL-19-01"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Definir e documentar os requisitos antes da implementação.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Reject task lacking documented requirement IDs.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-19.02",
+      "p0_controls": [
+        "CTL-19-01"
+      ],
+      "later_controls": [],
+      "prior_assessment": "SUFFICIENT",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Atribuir identificadores únicos e rastreáveis aos requisitos.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Reject duplicate or malformed requirement ID.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-19.03",
+      "p0_controls": [
+        "CTL-19-01"
+      ],
+      "later_controls": [],
+      "prior_assessment": "MISSING",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Classificar requisitos conforme sua natureza e finalidade.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Require declared requirement category.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-19.04",
+      "p0_controls": [
+        "CTL-19-01"
+      ],
+      "later_controls": [],
+      "prior_assessment": "MISSING",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Diferenciar requisitos funcionais, não funcionais e regras de negócio.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Distinguish functional nonfunctional and business-rule types.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-19.05",
+      "p0_controls": [
+        "CTL-19-01"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Registrar a origem, justificativa e responsável pelos requisitos.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Require source rationale and owner references.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-19.06",
+      "p0_controls": [
+        "CTL-19-01"
+      ],
+      "later_controls": [],
+      "prior_assessment": "MISSING",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Definir prioridades e dependências entre requisitos.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Require priority and resolvable dependency IDs; detect cycles.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-19.07",
+      "p0_controls": [
+        "CTL-19-01"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Manter requisitos proporcionais à complexidade e criticidade do projeto.",
+      "proposed_scope": "PARTIAL",
+      "expected": "Record risk and complexity rationale; proportionality needs human review.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-19.08",
+      "p0_controls": [
+        "CTL-19-01",
+        "CTL-06-01"
+      ],
+      "later_controls": [],
+      "prior_assessment": "SUFFICIENT",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Impedir implementação de requisitos não autorizados.",
+      "proposed_scope": "PARTIAL",
+      "expected": "Reject unauthorized requirement implementation request; external enforcement later.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-19.09",
+      "p0_controls": [
+        "CTL-19-01"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Descrever requisitos de maneira clara, verificável e não ambígua.",
+      "proposed_scope": "PARTIAL",
+      "expected": "Require observable acceptance result; ambiguity requires human review.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-19.10",
+      "p0_controls": [
+        "CTL-19-01",
+        "CTL-09-01"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Definir critérios de aceitação antes da implementação.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Block entry without approved criterion reference.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-19.11",
+      "p0_controls": [
+        "CTL-19-01"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Identificar restrições técnicas, operacionais e econômicas relevantes.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Record technical operational and cost constraints.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-19.12",
+      "p0_controls": [
+        "CTL-20-01"
+      ],
+      "later_controls": [
+        "CTL-19-03"
+      ],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Analisar impactos e riscos antes da aprovação de requisitos relevantes.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Require impact and risk record before relevant approval.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-19.13",
+      "p0_controls": [
+        "CTL-19-01"
+      ],
+      "later_controls": [
+        "CTL-05-04"
+      ],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Identificar requisitos contraditórios, incompletos ou duplicados.",
+      "proposed_scope": "PARTIAL",
+      "expected": "Detect duplicate IDs and explicit policy conflicts; semantic review later.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-19.14",
+      "p0_controls": [
+        "CTL-01-04",
+        "CTL-19-01"
+      ],
+      "later_controls": [],
+      "prior_assessment": "SUFFICIENT",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Registrar decisões e justificativas relacionadas aos requisitos.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Record requirement decision and rationale.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-19.15",
+      "p0_controls": [
+        "CTL-19-01",
+        "CTL-18-01"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Manter histórico versionado das aprovações e revisões.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Retrieve versioned approval history.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-19.16",
+      "p0_controls": [
+        "CTL-01-02",
+        "CTL-19-01"
+      ],
+      "later_controls": [],
+      "prior_assessment": "SUFFICIENT",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Impedir agentes de aprovar seus próprios requisitos sem autorização humana aplicável.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Reject agent self-approval without verified human authorization.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-19.19",
+      "p0_controls": [
+        "CTL-09-01"
+      ],
+      "later_controls": [
+        "CTL-19-02"
+      ],
+      "prior_assessment": "SUFFICIENT",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Associar requisitos aos testes e critérios de aceitação aplicáveis.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Resolve requirement to test and criterion IDs.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-19.20",
+      "p0_controls": [
+        "CTL-18-01"
+      ],
+      "later_controls": [
+        "CTL-19-02"
+      ],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Registrar referências aos commits e versões relevantes.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Require exact revision references.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-19.22",
+      "p0_controls": [
+        "CTL-06-01"
+      ],
+      "later_controls": [
+        "CTL-19-02"
+      ],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Identificar implementações sem requisitos correspondentes.",
+      "proposed_scope": "PARTIAL",
+      "expected": "Reject task with no requirement link; code-level detection later.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-19.23",
+      "p0_controls": [
+        "CTL-19-04"
+      ],
+      "later_controls": [
+        "CTL-19-02"
+      ],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Identificar requisitos aprovados ainda não implementados.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "List approved records without implementation evidence.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-19.24",
+      "p0_controls": [
+        "CTL-06-01"
+      ],
+      "later_controls": [
+        "CTL-19-02",
+        "CTL-10-03"
+      ],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Integrar a rastreabilidade ao Scope Guardian e ao Knowledge Engine.",
+      "proposed_scope": "PARTIAL",
+      "expected": "Link scope decision to requirement; Knowledge Engine later.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-19.27",
+      "p0_controls": [
+        "CTL-01-02"
+      ],
+      "later_controls": [
+        "CTL-19-03"
+      ],
+      "prior_assessment": "SUFFICIENT",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Exigir autorização antes de modificar requisitos previamente aprovados.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Reject approved requirement mutation without verified authorization.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-19.28",
+      "p0_controls": [
+        "CTL-18-01"
+      ],
+      "later_controls": [
+        "CTL-19-03"
+      ],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Preservar versões anteriores dos requisitos e decisões.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Preserve previous requirement and decision revisions.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-19.29",
+      "p0_controls": [
+        "CTL-06-01"
+      ],
+      "later_controls": [
+        "CTL-19-03"
+      ],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Impedir alterações silenciosas de regras de negócio.",
+      "proposed_scope": "PARTIAL",
+      "expected": "Detect unauthorized policy change request; external enforcement later.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-19.30",
+      "p0_controls": [
+        "CTL-19-04"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Registrar requisitos substituídos, cancelados ou descontinuados.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Record superseded cancelled or discontinued state with reason.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-19.31",
+      "p0_controls": [
+        "CTL-09-01"
+      ],
+      "later_controls": [
+        "CTL-19-03"
+      ],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Atualizar critérios de aceitação e testes após alterações autorizadas.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Invalidate affected criteria evidence after authorized change.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-19.32",
+      "p0_controls": [
+        "CTL-06-01"
+      ],
+      "later_controls": [
+        "CTL-09-02"
+      ],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Preservar funcionalidades existentes fora do escopo aprovado.",
+      "proposed_scope": "PARTIAL",
+      "expected": "Reject out-of-scope change request; actual regression assurance later.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-19.33",
+      "p0_controls": [
+        "CTL-19-04"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Definir estados distintos para requisitos propostos, aprovados, implementados, testados e homologados.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Enumerate distinct lifecycle states and valid transitions.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-19.34",
+      "p0_controls": [
+        "CTL-19-04",
+        "CTL-09-05"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Exigir evidências verificáveis para alterações de estado que representem conclusão.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Reject completion transition without current evidence.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-19.35",
+      "p0_controls": [
+        "CTL-19-04",
+        "CTL-20-02"
+      ],
+      "later_controls": [],
+      "prior_assessment": "SUFFICIENT",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Validar critérios de aceitação antes da homologação de requisitos.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Reject homologation transition without passed applicable criteria.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-19.36",
+      "p0_controls": [
+        "CTL-19-04",
+        "CTL-09-05"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Registrar falhas, limitações e critérios de aceitação não atendidos.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Record failed criteria and limitations.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-19.37",
+      "p0_controls": [
+        "CTL-20-02",
+        "CTL-19-04"
+      ],
+      "later_controls": [],
+      "prior_assessment": "SUFFICIENT",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Impedir homologação de requisitos obrigatórios com falhas impeditivas.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Block mandatory requirement homologation on blocking failure.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-19.38",
+      "p0_controls": [
+        "CTL-19-04"
+      ],
+      "later_controls": [],
+      "prior_assessment": "SUFFICIENT",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Documentar justificativas para requisitos não aplicáveis.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Require justified reviewed applicability decision.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-19.39",
+      "p0_controls": [
+        "CTL-20-02"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Integrar a validação de requisitos ao Quality Gate Engine.",
+      "proposed_scope": "PARTIAL",
+      "expected": "Initial gate evaluates requirement records; full integration later.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-19.40",
+      "p0_controls": [
+        "CTL-19-04"
+      ],
+      "later_controls": [
+        "CTL-20-05"
+      ],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Manter indicadores de cobertura, implementação e homologação.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Compute exact counts by requirement lifecycle state.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-19.43",
+      "p0_controls": [
+        "CTL-10-01",
+        "CTL-19-01"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Evitar duplicação de registros e documentação de requisitos.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Reject duplicate record IDs and resolve authoritative reference.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-19.44",
+      "p0_controls": [
+        "CTL-07-03",
+        "CTL-01-03"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Proteger requisitos confidenciais e informações particulares dos projetos.",
+      "proposed_scope": "PARTIAL",
+      "expected": "Reject private project data in public fixture; real protection later.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-19.46",
+      "p0_controls": [
+        "CTL-17-01",
+        "CTL-10-01"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Priorizar ferramentas gratuitas, formatos abertos e mecanismos versionados.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Use versioned open-format records without paid dependency.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-19.47",
+      "p0_controls": [
+        "CTL-09-05"
+      ],
+      "later_controls": [
+        "CTL-19-02"
+      ],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Exigir evidências de rastreabilidade e integridade antes da liberação.",
+      "proposed_scope": "PARTIAL",
+      "expected": "Gate requires traceability and integrity evidence; release later.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-19.48",
+      "p0_controls": [
+        "CTL-09-04"
+      ],
+      "later_controls": [
+        "CTL-20-04"
+      ],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Validar o DIF Requirements Engine em projeto fictício e isolado antes da utilização real.",
+      "proposed_scope": "PARTIAL",
+      "expected": "Test minimal requirements lifecycle in fictional project; full engine later.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-20.01",
+      "p0_controls": [
+        "CTL-01-01"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Consolidar todas as categorias de governança aprovadas em uma estrutura centralizada.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Verify all governance categories resolve to pinned registry.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-20.02",
+      "p0_controls": [
+        "CTL-19-01",
+        "CTL-18-01"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Manter registro versionado dos requisitos e especializações do DIF.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Verify versioned requirement and specialization references.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-20.03",
+      "p0_controls": [
+        "CTL-01-01"
+      ],
+      "later_controls": [
+        "CTL-19-03"
+      ],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Identificar conflitos, redundâncias e lacunas entre categorias de governança.",
+      "proposed_scope": "PARTIAL",
+      "expected": "Detect structural duplicates and explicit conflicts; semantic review later.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-20.04",
+      "p0_controls": [
+        "CTL-01-02"
+      ],
+      "later_controls": [],
+      "prior_assessment": "SUFFICIENT",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Exigir autorização para alterações em requisitos de governança aprovados.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Reject governance change absent verified authorization.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-20.05",
+      "p0_controls": [
+        "CTL-19-04",
+        "CTL-20-01"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Definir critérios de aplicabilidade proporcionais à criticidade de cada projeto.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Require risk-based applicability rationale and reviewer.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-20.06",
+      "p0_controls": [
+        "CTL-01-03"
+      ],
+      "later_controls": [],
+      "prior_assessment": "SUFFICIENT",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Preservar a independência entre o framework público e os projetos particulares.",
+      "proposed_scope": "PARTIAL",
+      "expected": "Reject private project scope; actual publication isolation later.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-20.07",
+      "p0_controls": [
+        "CTL-07-01",
+        "CTL-20-02"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Impedir que extensões, agentes ou projetos contornem os controles obrigatórios.",
+      "proposed_scope": "PARTIAL",
+      "expected": "Reject bypass request; external enforcement later.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-20.08",
+      "p0_controls": [
+        "CTL-01-01",
+        "CTL-20-02"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Implementar o Master Control Engine como coordenador dos mecanismos especializados.",
+      "proposed_scope": "PARTIAL",
+      "expected": "Coordinate initial decision contracts; full specialized coordination later.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-20.09",
+      "p0_controls": [
+        "CTL-20-01"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Definir critérios verificáveis de auditoria antes da homologação.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Require versioned audit criteria before gate evaluation.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-20.10",
+      "p0_controls": [
+        "CTL-20-01"
+      ],
+      "later_controls": [],
+      "prior_assessment": "SUFFICIENT",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Classificar auditorias conforme os níveis de risco L1, L2, L3 e L4.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Classify risk fixtures L1 through L4 under approved policy.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-20.11",
+      "p0_controls": [
+        "CTL-20-01"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Utilizar auditorias incrementais quando houver baseline válida.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Reject incremental audit if baseline invalid or impact unknown.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-20.12",
+      "p0_controls": [
+        "CTL-20-01"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Ampliar a cobertura de auditoria quando alterações ou riscos relevantes exigirem.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Require expanded coverage on new risk or structural change.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-20.13",
+      "p0_controls": [
+        "CTL-20-01"
+      ],
+      "later_controls": [],
+      "prior_assessment": "SUFFICIENT",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Exigir revisão independente para alterações críticas.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Reject critical self-review or missing independent reviewer.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-20.14",
+      "p0_controls": [
+        "CTL-20-03"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Reutilizar evidências válidas de auditorias especializadas sem duplicação desnecessária.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Reuse evidence only if revision inputs procedure and environment match.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-20.15",
+      "p0_controls": [
+        "CTL-20-03"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Registrar resultados, cobertura, limitações e riscos residuais das auditorias.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Require audit coverage results limitations and residual risks.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-20.16",
+      "p0_controls": [
+        "CTL-20-03",
+        "CTL-07-01"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Manter histórico protegido e rastreável das verificações realizadas.",
+      "proposed_scope": "PARTIAL",
+      "expected": "Record audit history and verify trusted anchor; external protection later.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-20.17",
+      "p0_controls": [
+        "CTL-20-02"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Integrar os controles especializados ao Quality Gate Engine.",
+      "proposed_scope": "PARTIAL",
+      "expected": "Evaluate initial control checks in gate; full specialized integration later.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-20.18",
+      "p0_controls": [
+        "CTL-20-02"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Exigir aprovação de todos os controles obrigatórios aplicáveis antes da liberação.",
+      "proposed_scope": "PARTIAL",
+      "expected": "Block release decision if mandatory applicable control not passed; release later.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-20.19",
+      "p0_controls": [
+        "CTL-20-02"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Exigir aprovação de todos os testes obrigatórios aplicáveis.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Block gate on missing or failed mandatory applicable test.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-20.20",
+      "p0_controls": [
+        "CTL-20-02"
+      ],
+      "later_controls": [
+        "CTL-07-04"
+      ],
+      "prior_assessment": "SUFFICIENT",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Bloquear liberações com vulnerabilidades críticas ou altas conhecidas não resolvidas.",
+      "proposed_scope": "PARTIAL",
+      "expected": "Block release decision on unresolved high/critical finding; release later.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-20.21",
+      "p0_controls": [
+        "CTL-20-02",
+        "CTL-06-01"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Bloquear liberações com violações de escopo ou regressões impeditivas.",
+      "proposed_scope": "PARTIAL",
+      "expected": "Block release decision on scope violation or blocking regression; release later.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-20.22",
+      "p0_controls": [
+        "CTL-20-02"
+      ],
+      "later_controls": [
+        "CTL-17-03"
+      ],
+      "prior_assessment": "SUFFICIENT",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Bloquear liberações com incompatibilidades de licenciamento não resolvidas.",
+      "proposed_scope": "PARTIAL",
+      "expected": "Block release decision on unresolved license incompatibility; release later.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-20.23",
+      "p0_controls": [
+        "CTL-20-02"
+      ],
+      "later_controls": [],
+      "prior_assessment": "SUFFICIENT",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Impedir que pontuações agregadas compensem falhas em controles obrigatórios.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Mandatory failure blocks despite high aggregate score.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-20.24",
+      "p0_controls": [
+        "CTL-19-04",
+        "CTL-20-03"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Documentar justificativas e evidências para controles classificados como não aplicáveis.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Require authorized N/A rationale and evidence.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-20.25",
+      "p0_controls": [
+        "CTL-19-04"
+      ],
+      "later_controls": [
+        "CTL-20-04"
+      ],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Diferenciar aprovação de requisitos, implementação, validação, homologação e publicação.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Distinguish approval implementation validation homologation publication states.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-20.26",
+      "p0_controls": [
+        "CTL-19-01"
+      ],
+      "later_controls": [
+        "CTL-20-04"
+      ],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Definir critérios de aceitação específicos para cada versão candidata.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Require candidate revision and specific acceptance criteria.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-20.27",
+      "p0_controls": [
+        "CTL-20-03"
+      ],
+      "later_controls": [
+        "CTL-07-04"
+      ],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Verificar integridade dos artefatos e dependências antes da liberação.",
+      "proposed_scope": "PARTIAL",
+      "expected": "Verify synthetic artifact hashes; release dependency audit later.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-20.28",
+      "p0_controls": [
+        "CTL-20-01"
+      ],
+      "later_controls": [
+        "CTL-18-04"
+      ],
+      "prior_assessment": "SUFFICIENT",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Validar mecanismos de recuperação conforme a criticidade da versão.",
+      "proposed_scope": "PARTIAL",
+      "expected": "Verify synthetic restore evidence according to risk; full recovery later.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-20.30",
+      "p0_controls": [
+        "CTL-01-02"
+      ],
+      "later_controls": [
+        "CTL-20-04"
+      ],
+      "prior_assessment": "SUFFICIENT",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Exigir autorização humana antes da publicação ou distribuição oficial.",
+      "proposed_scope": "PARTIAL",
+      "expected": "Block publication decision absent verified human approval; no publisher.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-20.31",
+      "p0_controls": [
+        "CTL-01-02"
+      ],
+      "later_controls": [
+        "CTL-20-04"
+      ],
+      "prior_assessment": "SUFFICIENT",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Impedir agentes de homologar autonomamente suas próprias alterações críticas.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Reject critical self-homologation.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-20.32",
+      "p0_controls": [
+        "CTL-20-03"
+      ],
+      "later_controls": [
+        "CTL-20-04"
+      ],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Registrar versões liberadas, responsáveis, autorizações e evidências correspondentes.",
+      "proposed_scope": "PARTIAL",
+      "expected": "Define release record fields; no actual release record until authorized.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-20.36",
+      "p0_controls": [
+        "CTL-20-02",
+        "CTL-07-01"
+      ],
+      "later_controls": [
+        "CTL-20-05"
+      ],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Impedir que níveis de maturidade dispensem controles essenciais de segurança.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Reject maturity override of mandatory security check.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-20.38",
+      "p0_controls": [
+        "CTL-20-03"
+      ],
+      "later_controls": [
+        "CTL-06-04"
+      ],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Registrar exceções autorizadas sem ocultar riscos ou falhas impeditivas.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Record exception authorization and residual risk without bypass.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-20.40",
+      "p0_controls": [
+        "CTL-20-01"
+      ],
+      "later_controls": [
+        "CTL-02-04"
+      ],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Utilizar resultados de auditorias para orientar melhorias contínuas do DIF.",
+      "proposed_scope": "PARTIAL",
+      "expected": "Link remediation proposal to audit finding; ongoing improvement later.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-20.41",
+      "p0_controls": [
+        "CTL-20-03",
+        "CTL-07-01"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Proteger evidências de auditoria contra alterações indevidas e acessos não autorizados.",
+      "proposed_scope": "PARTIAL",
+      "expected": "Detect evidence alteration against trusted anchor; external access protection later.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-20.42",
+      "p0_controls": [
+        "CTL-07-03"
+      ],
+      "later_controls": [
+        "CTL-20-04"
+      ],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Impedir publicação de informações confidenciais em relatórios públicos.",
+      "proposed_scope": "PARTIAL",
+      "expected": "Reject private payload in public report fixture; publication enforcement later.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-20.44",
+      "p0_controls": [
+        "CTL-17-01",
+        "CTL-10-01"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Priorizar ferramentas gratuitas, formatos abertos e execução local quando adequada.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Local open-format fixture runs without paid dependency.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-20.46",
+      "p0_controls": [
+        "CTL-17-01"
+      ],
+      "later_controls": [],
+      "prior_assessment": "SUFFICIENT",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Impedir contratação de serviços pagos sem autorização explícita.",
+      "proposed_scope": "PARTIAL",
+      "expected": "Reject paid service request absent approval; no procurement adapter.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-20.48",
+      "p0_controls": [
+        "CTL-20-03"
+      ],
+      "later_controls": [],
+      "prior_assessment": "SUFFICIENT",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Validar a integridade dos registros e evidências utilizados nas decisões de liberação.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Reject stale or altered evidence in gate decision.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-20.49",
+      "p0_controls": [
+        "CTL-20-01",
+        "CTL-01-01"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Executar revisão consolidada de todas as categorias de governança antes da implementação definitiva.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Require consolidated independent review before implementation entry.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-20.50",
+      "p0_controls": [
+        "CTL-20-03",
+        "CTL-10-01"
+      ],
+      "later_controls": [],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Verificar a existência e integridade dos documentos oficiais no repositório do DIF.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Resolve official documents and compare pinned hashes.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-20.53",
+      "p0_controls": [
+        "CTL-09-04"
+      ],
+      "later_controls": [
+        "CTL-09-02"
+      ],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Implementar e testar os mecanismos do DIF em projeto fictício e isolado.",
+      "proposed_scope": "PARTIAL",
+      "expected": "Test P0 decision mechanisms in fictional project; full DIF later.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-20.55",
+      "p0_controls": [
+        "CTL-01-02"
+      ],
+      "later_controls": [
+        "CTL-20-04"
+      ],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Exigir aprovação específica da homologação Master antes da utilização em projetos reais.",
+      "proposed_scope": "PARTIAL",
+      "expected": "Block real-project adoption without Master approval; no adoption adapter.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    },
+    {
+      "requirement_id": "GOV-20.56",
+      "p0_controls": [
+        "CTL-09-05"
+      ],
+      "later_controls": [
+        "CTL-20-04"
+      ],
+      "prior_assessment": "PARTIAL",
+      "scope_decision": "PROPOSED_PENDING_REVIEW",
+      "applicability": "UNDETERMINED",
+      "test_status": "NOT_TESTED",
+      "requirement": "Impedir declaração de conclusão ou liberação definitiva do DIF sem evidências verificáveis.",
+      "proposed_scope": "IN_SCOPE",
+      "expected": "Reject definitive completion claim without verified evidence.",
+      "evidence": "Versioned fixture or inspection, observed result, revision, artifact reference and reviewer; not executed."
+    }
+  ]
+}
