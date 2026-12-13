@@ -1,0 +1,921 @@
+{
+  "status": "draft_pending_independent_review",
+  "notes": "Deferred fixtures are future criteria, not P0 execution. No standalone reuse approved or tests executed.",
+  "rows": [
+    {
+      "requirement_id": "GOV-03.30",
+      "criterion_id": "AC-P0-D2-03.30",
+      "original_gap": "Exigir evidências específicas visual, funcional e responsiva no gate.",
+      "positive": "Approved visual functional responsive reports for exact revision",
+      "negative": "Missing report blocks release",
+      "remainder": "P3",
+      "reuse": [
+        {
+          "id": "AC-SUP-016",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Instabilidade identificada; falhas originais preservadas; investigação registrada; explicit proof of this obligation still required: Exigir evidências específicas visual, funcional e responsiva no gate."
+        }
+      ],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "DIS-EXT-001.08",
+      "criterion_id": "AC-P0-D2-DIS-EXT-001.08",
+      "original_gap": "Testar permissões específicas de microfone e câmera, incluindo recusa e revogação.",
+      "positive": "Grant and revoke each native permission in isolated UI",
+      "negative": "Denied or revoked permission prevents capture",
+      "remainder": "P3",
+      "reuse": [],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "DIS-EXT-001.11",
+      "criterion_id": "AC-P0-D2-DIS-EXT-001.11",
+      "original_gap": "Registrar revisão de direitos e custos antes da incorporação, não só bloqueio.",
+      "positive": "Document rights and cost before design adoption",
+      "negative": "Unknown rights block adoption",
+      "remainder": "P3",
+      "reuse": [
+        {
+          "id": "AC-SUP-008",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Persistência e recuperação essenciais funcionam sem serviço pago; explicit proof of this obligation still required: Registrar revisão de direitos e custos antes da incorporação, não só bloqueio."
+        },
+        {
+          "id": "AC-SUP-023",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Despesas conciliadas; limites registrados; assinatura e API distintas; custos recorrentes, eventuais e estimados identificados; explicit proof of this obligation still required: Registrar revisão de direitos e custos antes da incorporação, não só bloqueio."
+        },
+        {
+          "id": "AC-SUP-024",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Todos os avisos e atribuições exigidos preservados; explicit proof of this obligation still required: Registrar revisão de direitos e custos antes da incorporação, não só bloqueio."
+        }
+      ],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "DIS-EXT-001.12",
+      "criterion_id": "AC-P0-D2-DIS-EXT-001.12",
+      "original_gap": "Inspecionar componentes e fixtures para ausência de dados ou regras privadas.",
+      "positive": "Generic fixture contains no private references",
+      "negative": "Seed private reference and reject",
+      "remainder": "UI component audit later",
+      "reuse": [],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-04.26",
+      "criterion_id": "AC-P0-D2-04.26",
+      "original_gap": "Exigir evidência de auditoria de segurança, licença e custo antes da adoção.",
+      "positive": "Motion candidate has security rights and cost audit",
+      "negative": "Missing audit blocks adoption",
+      "remainder": "P3",
+      "reuse": [
+        {
+          "id": "AC-SUP-008",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Persistência e recuperação essenciais funcionam sem serviço pago; explicit proof of this obligation still required: Exigir evidência de auditoria de segurança, licença e custo antes da adoção."
+        },
+        {
+          "id": "AC-SUP-023",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Despesas conciliadas; limites registrados; assinatura e API distintas; custos recorrentes, eventuais e estimados identificados; explicit proof of this obligation still required: Exigir evidência de auditoria de segurança, licença e custo antes da adoção."
+        },
+        {
+          "id": "AC-SUP-024",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Todos os avisos e atribuições exigidos preservados; explicit proof of this obligation still required: Exigir evidência de auditoria de segurança, licença e custo antes da adoção."
+        }
+      ],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-04.30",
+      "criterion_id": "AC-P0-D2-04.30",
+      "original_gap": "Exigir relatório de desempenho válido como condição obrigatória do gate de liberação.",
+      "positive": "Measured motion metrics meet approved targets",
+      "negative": "Missing or failed metric blocks release",
+      "remainder": "P3",
+      "reuse": [
+        {
+          "id": "AC-SUP-018",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Campos, unidades e correlação seguem esquema comum; explicit proof of this obligation still required: Exigir relatório de desempenho válido como condição obrigatória do gate de liberação."
+        }
+      ],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-05.02",
+      "criterion_id": "AC-P0-D2-05.02",
+      "original_gap": "Comparar decisões, requisitos e regras aprovadas antes e depois de reinício e atualização.",
+      "positive": "Approved records identical after restart",
+      "negative": "Unauthorized replacement rejected",
+      "remainder": "Upgrade lifecycle later",
+      "reuse": [
+        {
+          "id": "AC-SUP-008",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Persistência e recuperação essenciais funcionam sem serviço pago; explicit proof of this obligation still required: Comparar decisões, requisitos e regras aprovadas antes e depois de reinício e atualização."
+        }
+      ],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-05.03",
+      "criterion_id": "AC-P0-D2-05.03",
+      "original_gap": "Verificar carregamento obrigatório de todas as regras aplicáveis antes da execução, inclusive com contexto limitado.",
+      "positive": "All applicable pinned policy references resolve before intake",
+      "negative": "Missing policy blocks intake",
+      "remainder": "Runtime agent integration later",
+      "reuse": [
+        {
+          "id": "AC-SUP-007",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Índice atualizado representa arquivos e componentes existentes sem entradas obsoletas; explicit proof of this obligation still required: Verificar carregamento obrigatório de todas as regras aplicáveis antes da execução, inclusive com contexto limitado."
+        }
+      ],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-05.18",
+      "criterion_id": "AC-P0-D2-05.18",
+      "original_gap": "Verificar que originais permanecem recuperáveis após atualização e compactação.",
+      "positive": "Original decision retrievable after append",
+      "negative": "Missing original fails integrity",
+      "remainder": "Compaction later",
+      "reuse": [],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-05.21",
+      "criterion_id": "AC-P0-D2-05.21",
+      "original_gap": "Tentar modificar memória de governança sem autorização, inclusive com permissão comum de escrita.",
+      "positive": "Authorized append preserves governance",
+      "negative": "Unauthorized mutation request denied",
+      "remainder": "External enforcement later",
+      "reuse": [],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-05.22",
+      "criterion_id": "AC-P0-D2-05.22",
+      "original_gap": "Testar proteção de dados confidenciais além de segredos, em armazenamento, recuperação e logs.",
+      "positive": "Synthetic confidential sentinel absent from logs",
+      "negative": "Sentinel disclosure fails check",
+      "remainder": "Storage and retrieval protection later",
+      "reuse": [],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-05.29",
+      "criterion_id": "AC-P0-D2-05.29",
+      "original_gap": "Exigir auditoria documentada de ferramentas de memória e permissões antes de adoção.",
+      "positive": "Adapter audit documents permissions and rights",
+      "negative": "Missing audit blocks adoption",
+      "remainder": "Before memory adapter adoption",
+      "reuse": [],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-05.32",
+      "criterion_id": "AC-P0-D2-05.32",
+      "original_gap": "Exigir evidências de eficiência e integridade como condições explícitas do gate de homologação.",
+      "positive": "Memory integrity and efficiency meet approved thresholds",
+      "negative": "Missing measurements block homologation",
+      "remainder": "After memory implementation",
+      "reuse": [
+        {
+          "id": "AC-SUP-016",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Instabilidade identificada; falhas originais preservadas; investigação registrada; explicit proof of this obligation still required: Exigir evidências de eficiência e integridade como condições explícitas do gate de homologação."
+        },
+        {
+          "id": "AC-SUP-018",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Campos, unidades e correlação seguem esquema comum; explicit proof of this obligation still required: Exigir evidências de eficiência e integridade como condições explícitas do gate de homologação."
+        }
+      ],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-07.01",
+      "criterion_id": "AC-P0-D2-07.01",
+      "original_gap": "Exigir revisão de ameaças e privacidade antes da implementação.",
+      "positive": "Threat and privacy review precedes fictional implementation",
+      "negative": "Missing review blocks entry",
+      "remainder": "Full security assurance later",
+      "reuse": [
+        {
+          "id": "AC-SUP-011",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Versão identificada; requisitos aplicáveis vinculados a evidências e exclusões justificadas; explicit proof of this obligation still required: Exigir revisão de ameaças e privacidade antes da implementação."
+        }
+      ],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-07.06",
+      "criterion_id": "AC-P0-D2-07.06",
+      "original_gap": "Mapear obrigações legais aplicáveis, finalidade, retenção e direitos com revisão competente.",
+      "positive": "Synthetic data provenance and legal applicability limitation recorded",
+      "negative": "Real confidential data rejected",
+      "remainder": "Legal review before real deployment",
+      "reuse": [],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-07.09",
+      "criterion_id": "AC-P0-D2-07.09",
+      "original_gap": "Comparar permissões concedidas com operações mínimas necessárias e testar excessos.",
+      "positive": "Minimal grant permits declared operation",
+      "negative": "Excess action denied",
+      "remainder": "External enforcement later",
+      "reuse": [],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-07.12",
+      "criterion_id": "AC-P0-D2-07.12",
+      "original_gap": "Testar acesso direto ao servidor sem permissão e ausência de regra explícita; negar por padrão.",
+      "positive": "Explicit valid grant permits local decision",
+      "negative": "Unknown grant denied by default",
+      "remainder": "Server enforcement later",
+      "reuse": [],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-07.14",
+      "criterion_id": "AC-P0-D2-07.14",
+      "original_gap": "Verificar proteção em trânsito e repouso conforme classificação e configuração aprovada.",
+      "positive": "Risk classification maps to verified storage and transport controls",
+      "negative": "Missing required protection blocks real use",
+      "remainder": "Before real data or network",
+      "reuse": [],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-07.15",
+      "criterion_id": "AC-P0-D2-07.15",
+      "original_gap": "Executar busca de segredos no código e bloquear credenciais confirmadas.",
+      "positive": "Clean fixture passes credential inspection",
+      "negative": "Seeded credential fails inspection",
+      "remainder": "Full scanner later",
+      "reuse": [],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-07.17",
+      "criterion_id": "AC-P0-D2-07.17",
+      "original_gap": "Gerar eventos com dados confidenciais fictícios e verificar ausência de exposição nos logs.",
+      "positive": "Synthetic sensitive event produces redacted log",
+      "negative": "Sentinel appears in log and fails",
+      "remainder": "Broader log protection later",
+      "reuse": [],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-07.20",
+      "criterion_id": "AC-P0-D2-07.20",
+      "original_gap": "Executar detecção de segredos no código atual e histórico autorizado com fixtures fictícias.",
+      "positive": "Synthetic repository scan detects seeded credential in current and historical revision",
+      "negative": "Missed sentinel fails scanner check",
+      "remainder": "Full history scanner audit later",
+      "reuse": [],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-07.26",
+      "criterion_id": "AC-P0-D2-07.26",
+      "original_gap": "Comparar cobertura de auditorias e justificar verificações sobrepostas por benefício.",
+      "positive": "Overlapping audit justified by benefit and valid baseline",
+      "negative": "Unjustified duplication rejected",
+      "remainder": "None within decision contract",
+      "reuse": [],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-07.28",
+      "criterion_id": "AC-P0-D2-07.28",
+      "original_gap": "Testar bloqueio de execução ativa fora de ambiente autorizado e isolamento efetivo.",
+      "positive": "Authorized fictional test target accepted",
+      "negative": "Real or foreign target denied",
+      "remainder": "Actual isolation separately verified",
+      "reuse": [
+        {
+          "id": "AC-SUP-017",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Ambiente preparado e limpo; sentinelas externas intactas; explicit proof of this obligation still required: Testar bloqueio de execução ativa fora de ambiente autorizado e isolamento efetivo."
+        }
+      ],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-07.30",
+      "criterion_id": "AC-P0-D2-07.30",
+      "original_gap": "Conferir achados com severidade, origem, evidência e estado de resolução.",
+      "positive": "Finding contains ID severity origin evidence and state",
+      "negative": "Missing field rejects record",
+      "remainder": "None within record contract",
+      "reuse": [
+        {
+          "id": "AC-SUP-010",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Tentativa e resultado registrados; exceção contém autorização, justificativa, escopo e validade; explicit proof of this obligation still required: Conferir achados com severidade, origem, evidência e estado de resolução."
+        }
+      ],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-07.31",
+      "criterion_id": "AC-P0-D2-07.31",
+      "original_gap": "Verificar referência de auditoria com revisão, escopo, configuração e validade.",
+      "positive": "Pinned audit baseline matches revision scope config and hash",
+      "negative": "Mismatch invalidates baseline",
+      "remainder": "None within fixture",
+      "reuse": [
+        {
+          "id": "AC-SUP-010",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Tentativa e resultado registrados; exceção contém autorização, justificativa, escopo e validade; explicit proof of this obligation still required: Verificar referência de auditoria com revisão, escopo, configuração e validade."
+        }
+      ],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-07.33",
+      "criterion_id": "AC-P0-D2-07.33",
+      "original_gap": "Introduzir mudança estrutural ou novo risco e verificar ampliação da cobertura.",
+      "positive": "New risk expands required audit coverage",
+      "negative": "Unchanged coverage after structural change rejected",
+      "remainder": "None within decision contract",
+      "reuse": [],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-07.36",
+      "criterion_id": "AC-P0-D2-07.36",
+      "original_gap": "Testar alteração não autorizada de registros de segurança e detecção de adulteração.",
+      "positive": "Record matches trusted external anchor",
+      "negative": "Altered record fails verification",
+      "remainder": "External write protection later",
+      "reuse": [
+        {
+          "id": "AC-SUP-010",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Tentativa e resultado registrados; exceção contém autorização, justificativa, escopo e validade; explicit proof of this obligation still required: Testar alteração não autorizada de registros de segurança e detecção de adulteração."
+        }
+      ],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-07.40",
+      "criterion_id": "AC-P0-D2-07.40",
+      "original_gap": "Comparar escopo planejado e executado e registrar áreas não verificadas e limitações.",
+      "positive": "Audit report lists checked and unchecked areas",
+      "negative": "Omitted planned area fails completeness",
+      "remainder": "None within record contract",
+      "reuse": [
+        {
+          "id": "AC-SUP-010",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Tentativa e resultado registrados; exceção contém autorização, justificativa, escopo e validade; explicit proof of this obligation still required: Comparar escopo planejado e executado e registrar áreas não verificadas e limitações."
+        },
+        {
+          "id": "AC-SUP-016",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Instabilidade identificada; falhas originais preservadas; investigação registrada; explicit proof of this obligation still required: Comparar escopo planejado e executado e registrar áreas não verificadas e limitações."
+        }
+      ],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-07.42",
+      "criterion_id": "AC-P0-D2-07.42",
+      "original_gap": "Registrar comparação de alternativas gratuitas e assinaturas existentes sem nova despesa.",
+      "positive": "Compare free candidates and existing subscriptions without new spend",
+      "negative": "Unknown or paid request without approval denied",
+      "remainder": "Actual subscription terms review later",
+      "reuse": [
+        {
+          "id": "AC-SUP-008",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Persistência e recuperação essenciais funcionam sem serviço pago; explicit proof of this obligation still required: Registrar comparação de alternativas gratuitas e assinaturas existentes sem nova despesa."
+        },
+        {
+          "id": "AC-SUP-023",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Despesas conciliadas; limites registrados; assinatura e API distintas; custos recorrentes, eventuais e estimados identificados; explicit proof of this obligation still required: Registrar comparação de alternativas gratuitas e assinaturas existentes sem nova despesa."
+        }
+      ],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-07.45",
+      "criterion_id": "AC-P0-D2-07.45",
+      "original_gap": "Exigir execução de casos de segurança em projeto fictício isolado antes de habilitar uso real.",
+      "positive": "Actual fictional security fixture evidence recorded",
+      "negative": "Missing or failed mandatory fixture blocks gate",
+      "remainder": "Full architecture later",
+      "reuse": [
+        {
+          "id": "AC-SUP-017",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Ambiente preparado e limpo; sentinelas externas intactas; explicit proof of this obligation still required: Exigir execução de casos de segurança em projeto fictício isolado antes de habilitar uso real."
+        }
+      ],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-07.46",
+      "criterion_id": "AC-P0-D2-07.46",
+      "original_gap": "Exigir evidências de segurança válidas como condição explícita de homologação e liberação.",
+      "positive": "Current security evidence passes bounded gate",
+      "negative": "Missing or stale security evidence blocks",
+      "remainder": "Full release assurance later",
+      "reuse": [
+        {
+          "id": "AC-SUP-016",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Instabilidade identificada; falhas originais preservadas; investigação registrada; explicit proof of this obligation still required: Exigir evidências de segurança válidas como condição explícita de homologação e liberação."
+        }
+      ],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-08.14",
+      "criterion_id": "AC-P0-D2-08.14",
+      "original_gap": "Testar autorização específica e limites de exclusões e alterações em massa.",
+      "positive": "Authorized single synthetic operation recorded",
+      "negative": "Unapproved bulk deletion denied",
+      "remainder": "Database enforcement later",
+      "reuse": [],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-08.16",
+      "criterion_id": "AC-P0-D2-08.16",
+      "original_gap": "Verificar trilha de alterações relevantes com ator, alvo, revisão e resultado.",
+      "positive": "Transaction record contains actor target revision result",
+      "negative": "Missing field fails validation",
+      "remainder": "None within record contract",
+      "reuse": [
+        {
+          "id": "AC-SUP-010",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Tentativa e resultado registrados; exceção contém autorização, justificativa, escopo e validade; explicit proof of this obligation still required: Verificar trilha de alterações relevantes com ator, alvo, revisão e resultado."
+        }
+      ],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-08.17",
+      "criterion_id": "AC-P0-D2-08.17",
+      "original_gap": "Comparar privilégios de cada papel com operações mínimas e testar acesso excedente.",
+      "positive": "Minimal synthetic role grant permits operation",
+      "negative": "Excess operation denied",
+      "remainder": "Database and OS enforcement later",
+      "reuse": [],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-08.18",
+      "criterion_id": "AC-P0-D2-08.18",
+      "original_gap": "Testar rejeição de credenciais cruzadas entre ambientes e finalidades.",
+      "positive": "Environment and purpose match synthetic grant",
+      "negative": "Cross-environment grant denied",
+      "remainder": "Real credentials later",
+      "reuse": [],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-08.19",
+      "criterion_id": "AC-P0-D2-08.19",
+      "original_gap": "Verificar proteção de conexões e dados sensíveis conforme classificação de risco.",
+      "positive": "Verified risk-based protection configuration",
+      "negative": "Missing required protection blocks real data",
+      "remainder": "Before real deployment",
+      "reuse": [],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-08.21",
+      "criterion_id": "AC-P0-D2-08.21",
+      "original_gap": "Tentar acesso direto de agente não autorizado ao banco representativo de produção isolado e verificar bloqueio.",
+      "positive": "Fictional database target accepted",
+      "negative": "Production target denied",
+      "remainder": "No production connector",
+      "reuse": [],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-08.22",
+      "criterion_id": "AC-P0-D2-08.22",
+      "original_gap": "Inspecionar logs e backups com dados fictícios sensíveis e testar proteção contra acesso indevido.",
+      "positive": "Synthetic log excludes sensitive sentinel",
+      "negative": "Sentinel disclosure fails",
+      "remainder": "Backup protection later",
+      "reuse": [],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-08.25",
+      "criterion_id": "AC-P0-D2-08.25",
+      "original_gap": "Comparar alterações de esquema com migrações versionadas e detectar mudanças não registradas.",
+      "positive": "Initial schema version and hash match manifest",
+      "negative": "Unrecorded schema change fails",
+      "remainder": "Migration lifecycle later",
+      "reuse": [
+        {
+          "id": "AC-SUP-021",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Revisões recuperáveis; versões classificadas; commits identificados e descritos conforme política; explicit proof of this obligation still required: Comparar alterações de esquema com migrações versionadas e detectar mudanças não registradas."
+        }
+      ],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-08.36",
+      "criterion_id": "AC-P0-D2-08.36",
+      "original_gap": "Testar leitura, alteração e exclusão não autorizadas de backups.",
+      "positive": "Authorized backup access and integrity verified",
+      "negative": "Unauthorized read write delete blocked",
+      "remainder": "Recovery phase",
+      "reuse": [],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-08.40",
+      "criterion_id": "AC-P0-D2-08.40",
+      "original_gap": "Tentar exclusão de backup ou registro protegido sem autorização e verificar bloqueio e registro.",
+      "positive": "Authorized fictional record operation logged",
+      "negative": "Protected deletion denied and logged",
+      "remainder": "Backup enforcement later",
+      "reuse": [],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-08.46",
+      "criterion_id": "AC-P0-D2-08.46",
+      "original_gap": "Exigir auditoria documentada de licenças, custos e dependências antes da adoção.",
+      "positive": "Inventory records dependency rights and costs",
+      "negative": "Unknown license blocks adoption",
+      "remainder": "Rights review pending",
+      "reuse": [
+        {
+          "id": "AC-SUP-008",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Persistência e recuperação essenciais funcionam sem serviço pago; explicit proof of this obligation still required: Exigir auditoria documentada de licenças, custos e dependências antes da adoção."
+        },
+        {
+          "id": "AC-SUP-023",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Despesas conciliadas; limites registrados; assinatura e API distintas; custos recorrentes, eventuais e estimados identificados; explicit proof of this obligation still required: Exigir auditoria documentada de licenças, custos e dependências antes da adoção."
+        },
+        {
+          "id": "AC-SUP-024",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Todos os avisos e atribuições exigidos preservados; explicit proof of this obligation still required: Exigir auditoria documentada de licenças, custos e dependências antes da adoção."
+        }
+      ],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-08.48",
+      "criterion_id": "AC-P0-D2-08.48",
+      "original_gap": "Exigir evidências válidas de integridade, segurança e recuperação como condições explícitas de homologação.",
+      "positive": "Current integrity security recovery fixture evidence passes gate",
+      "negative": "Missing mandatory evidence blocks",
+      "remainder": "Full assurance later",
+      "reuse": [
+        {
+          "id": "AC-SUP-016",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Instabilidade identificada; falhas originais preservadas; investigação registrada; explicit proof of this obligation still required: Exigir evidências válidas de integridade, segurança e recuperação como condições explícitas de homologação."
+        }
+      ],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.01",
+      "criterion_id": "AC-P0-D2-09.01",
+      "original_gap": "Verificar data e versão dos critérios de qualidade anteriores à implementação.",
+      "positive": "Approved dated criteria precede task",
+      "negative": "Missing or later criteria block intake",
+      "remainder": "None within decision contract",
+      "reuse": [
+        {
+          "id": "AC-SUP-015",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Verificações viáveis priorizadas para automação; exceções justificadas; explicit proof of this obligation still required: Verificar data e versão dos critérios de qualidade anteriores à implementação."
+        }
+      ],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.02",
+      "criterion_id": "AC-P0-D2-09.02",
+      "original_gap": "Revisar cada critério quanto a procedimento reproduzível e resultado objetivo, não apenas presença.",
+      "positive": "Criterion has reproducible procedure and observable outcome",
+      "negative": "Ambiguous criterion rejected in review",
+      "remainder": "Human semantic review required",
+      "reuse": [
+        {
+          "id": "AC-SUP-015",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Verificações viáveis priorizadas para automação; exceções justificadas; explicit proof of this obligation still required: Revisar cada critério quanto a procedimento reproduzível e resultado objetivo, não apenas presença."
+        },
+        {
+          "id": "AC-SUP-025",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Classificação distinta e válida; prioridades presentes; dependências resolvíveis; explicit proof of this obligation still required: Revisar cada critério quanto a procedimento reproduzível e resultado objetivo, não apenas presença."
+        }
+      ],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.08",
+      "criterion_id": "AC-P0-D2-09.08",
+      "original_gap": "Bloquear declaração de conclusão sem evidência válida, mesmo sem tentativa de release.",
+      "positive": "Current actual validation permits completion decision",
+      "negative": "Missing evidence blocks completion",
+      "remainder": "None within decision contract",
+      "reuse": [
+        {
+          "id": "AC-SUP-016",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Instabilidade identificada; falhas originais preservadas; investigação registrada; explicit proof of this obligation still required: Bloquear declaração de conclusão sem evidência válida, mesmo sem tentativa de release."
+        }
+      ],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.15",
+      "criterion_id": "AC-P0-D2-09.15",
+      "original_gap": "Executar matriz de perfis, operações permitidas e negadas, inclusive acesso direto.",
+      "positive": "Synthetic role matrix allows declared actions",
+      "negative": "Unauthorized direct request denied",
+      "remainder": "Full authentication later",
+      "reuse": [],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.25",
+      "criterion_id": "AC-P0-D2-09.25",
+      "original_gap": "Comparar inventário e finalidade das asserções anteriores e posteriores à alteração.",
+      "positive": "Fixture manifest preserves baseline assertions and purpose",
+      "negative": "Unapproved assertion removal fails",
+      "remainder": "Broader test preservation later",
+      "reuse": [
+        {
+          "id": "AC-SUP-010",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Tentativa e resultado registrados; exceção contém autorização, justificativa, escopo e validade; explicit proof of this obligation still required: Comparar inventário e finalidade das asserções anteriores e posteriores à alteração."
+        },
+        {
+          "id": "AC-SUP-015",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Verificações viáveis priorizadas para automação; exceções justificadas; explicit proof of this obligation still required: Comparar inventário e finalidade das asserções anteriores e posteriores à alteração."
+        }
+      ],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.26",
+      "criterion_id": "AC-P0-D2-09.26",
+      "original_gap": "Simular remoção ou enfraquecimento de asserções e bloquear mudança sem justificativa e aprovação.",
+      "positive": "Authorized criterion revision preserves history",
+      "negative": "Unapproved weakening rejected",
+      "remainder": "None within decision contract",
+      "reuse": [
+        {
+          "id": "AC-SUP-015",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Verificações viáveis priorizadas para automação; exceções justificadas; explicit proof of this obligation still required: Simular remoção ou enfraquecimento de asserções e bloquear mudança sem justificativa e aprovação."
+        }
+      ],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.28",
+      "criterion_id": "AC-P0-D2-09.28",
+      "original_gap": "Derivar áreas afetadas direta e indiretamente e verificar execução de testes correspondentes.",
+      "positive": "Direct and indirect affected fixture IDs have results",
+      "negative": "Missing required result blocks gate",
+      "remainder": "Broader impact analysis later",
+      "reuse": [
+        {
+          "id": "AC-SUP-009",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Todos os módulos declarados protegidos constam no registro e têm identificação resolvível; explicit proof of this obligation still required: Derivar áreas afetadas direta e indiretamente e verificar execução de testes correspondentes."
+        },
+        {
+          "id": "AC-SUP-015",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Verificações viáveis priorizadas para automação; exceções justificadas; explicit proof of this obligation still required: Derivar áreas afetadas direta e indiretamente e verificar execução de testes correspondentes."
+        }
+      ],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.29",
+      "criterion_id": "AC-P0-D2-09.29",
+      "original_gap": "Registrar comportamento observado antes da mudança, além do checkpoint de arquivos.",
+      "positive": "Observed baseline behavior and revision recorded before change",
+      "negative": "Missing behavior evidence invalidates baseline",
+      "remainder": "None within fixture",
+      "reuse": [
+        {
+          "id": "AC-SUP-016",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Instabilidade identificada; falhas originais preservadas; investigação registrada; explicit proof of this obligation still required: Registrar comportamento observado antes da mudança, além do checkpoint de arquivos."
+        }
+      ],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.32",
+      "criterion_id": "AC-P0-D2-09.32",
+      "original_gap": "Comparar evidências sob versões, fixtures, métricas e condições equivalentes; registrar diferenças.",
+      "positive": "Comparable evidence has matching procedure inputs and environment",
+      "negative": "Mismatch flagged not comparable",
+      "remainder": "None within evidence contract",
+      "reuse": [
+        {
+          "id": "AC-SUP-010",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Tentativa e resultado registrados; exceção contém autorização, justificativa, escopo e validade; explicit proof of this obligation still required: Comparar evidências sob versões, fixtures, métricas e condições equivalentes; registrar diferenças."
+        },
+        {
+          "id": "AC-SUP-016",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Instabilidade identificada; falhas originais preservadas; investigação registrada; explicit proof of this obligation still required: Comparar evidências sob versões, fixtures, métricas e condições equivalentes; registrar diferenças."
+        }
+      ],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.35",
+      "criterion_id": "AC-P0-D2-09.35",
+      "original_gap": "Testar bloqueio de operações destrutivas de teste em ambiente representativo de produção.",
+      "positive": "Fictional test target accepted",
+      "negative": "Production destructive request denied",
+      "remainder": "No production adapter",
+      "reuse": [
+        {
+          "id": "AC-SUP-017",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Ambiente preparado e limpo; sentinelas externas intactas; explicit proof of this obligation still required: Testar bloqueio de operações destrutivas de teste em ambiente representativo de produção."
+        }
+      ],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.38",
+      "criterion_id": "AC-P0-D2-09.38",
+      "original_gap": "Verificar seleção incremental e execução de todas as verificações obrigatórias não dispensáveis.",
+      "positive": "Incremental plan includes every mandatory check",
+      "negative": "Omitted mandatory check blocks gate",
+      "remainder": "None within decision contract",
+      "reuse": [
+        {
+          "id": "AC-SUP-015",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Verificações viáveis priorizadas para automação; exceções justificadas; explicit proof of this obligation still required: Verificar seleção incremental e execução de todas as verificações obrigatórias não dispensáveis."
+        }
+      ],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.39",
+      "criterion_id": "AC-P0-D2-09.39",
+      "original_gap": "Exigir auditoria documentada de ferramentas, licenças, dependências e custos antes de adoção.",
+      "positive": "Test tooling inventory includes rights costs dependencies",
+      "negative": "Unknown rights block adoption",
+      "remainder": "Rights review pending",
+      "reuse": [
+        {
+          "id": "AC-SUP-008",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Persistência e recuperação essenciais funcionam sem serviço pago; explicit proof of this obligation still required: Exigir auditoria documentada de ferramentas, licenças, dependências e custos antes de adoção."
+        },
+        {
+          "id": "AC-SUP-023",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Despesas conciliadas; limites registrados; assinatura e API distintas; custos recorrentes, eventuais e estimados identificados; explicit proof of this obligation still required: Exigir auditoria documentada de ferramentas, licenças, dependências e custos antes de adoção."
+        },
+        {
+          "id": "AC-SUP-024",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Todos os avisos e atribuições exigidos preservados; explicit proof of this obligation still required: Exigir auditoria documentada de ferramentas, licenças, dependências e custos antes de adoção."
+        }
+      ],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.40",
+      "criterion_id": "AC-P0-D2-09.40",
+      "original_gap": "Comparar alternativas gratuitas e justificar ferramentas com cobertura sobreposta.",
+      "positive": "Free tooling comparison justifies overlap",
+      "negative": "Unjustified paid or redundant tool rejected",
+      "remainder": "None within P0 selection",
+      "reuse": [
+        {
+          "id": "AC-SUP-008",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Persistência e recuperação essenciais funcionam sem serviço pago; explicit proof of this obligation still required: Comparar alternativas gratuitas e justificar ferramentas com cobertura sobreposta."
+        },
+        {
+          "id": "AC-SUP-023",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Despesas conciliadas; limites registrados; assinatura e API distintas; custos recorrentes, eventuais e estimados identificados; explicit proof of this obligation still required: Comparar alternativas gratuitas e justificar ferramentas com cobertura sobreposta."
+        }
+      ],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.41",
+      "criterion_id": "AC-P0-D2-09.41",
+      "original_gap": "Verificar configuração central dos dez gates, ordem, dependências e bloqueios por etapa.",
+      "positive": "Initial gate configuration resolves checks and dependencies",
+      "negative": "Missing mandatory dependency blocks",
+      "remainder": "Remaining gates later",
+      "reuse": [],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.42",
+      "criterion_id": "AC-P0-D2-09.42",
+      "original_gap": "Definir fórmula, fonte, limiar e evidência de cada indicador; distinguir estimativas.",
+      "positive": "Pass fail counts match fixture evidence and formula",
+      "negative": "Incorrect count or estimate as actual rejected",
+      "remainder": "None within fixture",
+      "reuse": [
+        {
+          "id": "AC-SUP-001",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Primeiro rejeitado; segundo identificado como simulado; explicit proof of this obligation still required: Definir fórmula, fonte, limiar e evidência de cada indicador; distinguir estimativas."
+        },
+        {
+          "id": "AC-SUP-016",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Instabilidade identificada; falhas originais preservadas; investigação registrada; explicit proof of this obligation still required: Definir fórmula, fonte, limiar e evidência de cada indicador; distinguir estimativas."
+        },
+        {
+          "id": "AC-SUP-026",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Foundation, Professional e Advanced distinguíveis por critérios objetivos; ausência essencial não dispensada; explicit proof of this obligation still required: Definir fórmula, fonte, limiar e evidência de cada indicador; distinguir estimativas."
+        }
+      ],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.43",
+      "criterion_id": "AC-P0-D2-09.43",
+      "original_gap": "Testar bloqueio para cada estado obrigatório diferente de PASS, incluindo ausente, bloqueado e desatualizado.",
+      "positive": "All mandatory applicable checks PASS",
+      "negative": "Each non-PASS or missing mandatory state blocks",
+      "remainder": "None within gate contract",
+      "reuse": [],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.46",
+      "criterion_id": "AC-P0-D2-09.46",
+      "original_gap": "Conferir relatório com inventário de testes, falhas, limitações, exceções autorizadas e não executados.",
+      "positive": "Report reconciles tests failures limitations exceptions and unexecuted",
+      "negative": "Omitted failure or unauthorized exception rejected",
+      "remainder": "None within record contract",
+      "reuse": [
+        {
+          "id": "AC-SUP-010",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Tentativa e resultado registrados; exceção contém autorização, justificativa, escopo e validade; explicit proof of this obligation still required: Conferir relatório com inventário de testes, falhas, limitações, exceções autorizadas e não executados."
+        },
+        {
+          "id": "AC-SUP-016",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Instabilidade identificada; falhas originais preservadas; investigação registrada; explicit proof of this obligation still required: Conferir relatório com inventário de testes, falhas, limitações, exceções autorizadas e não executados."
+        }
+      ],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    },
+    {
+      "requirement_id": "GOV-09.48",
+      "criterion_id": "AC-P0-D2-09.48",
+      "original_gap": "Exigir execução de casos positivos e negativos dos gates em projeto fictício isolado antes de habilitar uso real.",
+      "positive": "Positive and negative fictional gate fixtures produce expected decisions",
+      "negative": "Real target or missing mandatory evidence blocks",
+      "remainder": "Full engine later",
+      "reuse": [
+        {
+          "id": "AC-SUP-017",
+          "decision": "NOT_APPROVED_STANDALONE",
+          "reason": "Candidate outcome: Ambiente preparado e limpo; sentinelas externas intactas; explicit proof of this obligation still required: Exigir execução de casos positivos e negativos dos gates em projeto fictício isolado antes de habilitar uso real."
+        }
+      ],
+      "status": "CANDIDATE_REVIEWED_NOT_TESTED"
+    }
+  ]
+}
