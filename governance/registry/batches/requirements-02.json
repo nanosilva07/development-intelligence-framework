@@ -1,0 +1,2668 @@
+{
+  "schema_version": "1.0",
+  "source_commit": "8e3813aa484f88f3a97b8e7bf0984c0e9dc1766a",
+  "status": "inventory_batch",
+  "documents": [
+    {
+      "id": "GOV-08",
+      "sha": "a628e03bab8791239afe3eb5d84d2d0310d11cc2",
+      "count": 48
+    },
+    {
+      "id": "GOV-09",
+      "sha": "8dfc560c8531bbb435afda746ab56a2d95525c6c",
+      "count": 48
+    },
+    {
+      "id": "GOV-10",
+      "sha": "bd415d13b66fb7d222dd4b0420e37e34df851db6",
+      "count": 40
+    },
+    {
+      "id": "GOV-11",
+      "sha": "281c925b0c2a71d2b80f6445b4171f51a1315c0e",
+      "count": 48
+    },
+    {
+      "id": "GOV-12",
+      "sha": "6d192ca86947ea0e9d713515ae7f4f5e39dc3efc",
+      "count": 48
+    },
+    {
+      "id": "GOV-13",
+      "sha": "af915055588a17bbb19182510f215b3863d30857",
+      "count": 48
+    },
+    {
+      "id": "GOV-14",
+      "sha": "1f51cbc9482787559cc3e189923b745356682047",
+      "count": 48
+    }
+  ],
+  "requirements": [
+    {
+      "id": "GOV-08.01",
+      "text": "Selecionar o banco de dados conforme os requisitos de cada projeto.",
+      "source": "governance/GOV-08.md",
+      "line": 5,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.02",
+      "text": "Definir a arquitetura de dados antes da implementação.",
+      "source": "governance/GOV-08.md",
+      "line": 6,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.03",
+      "text": "Manter diagramas e documentação do modelo de dados.",
+      "source": "governance/GOV-08.md",
+      "line": 7,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.04",
+      "text": "Padronizar nomes de tabelas, campos, índices e relacionamentos.",
+      "source": "governance/GOV-08.md",
+      "line": 8,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.05",
+      "text": "Definir tipos de dados adequados.",
+      "source": "governance/GOV-08.md",
+      "line": 9,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.06",
+      "text": "Aplicar normalização ou desnormalização tecnicamente justificada.",
+      "source": "governance/GOV-08.md",
+      "line": 10,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.07",
+      "text": "Utilizar chaves primárias e estrangeiras quando aplicáveis.",
+      "source": "governance/GOV-08.md",
+      "line": 11,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.08",
+      "text": "Centralizar regras de persistência e acesso aos dados.",
+      "source": "governance/GOV-08.md",
+      "line": 12,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.09",
+      "text": "Validar informações antes do armazenamento.",
+      "source": "governance/GOV-08.md",
+      "line": 13,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.10",
+      "text": "Impedir duplicidades indevidas por meio de regras de integridade.",
+      "source": "governance/GOV-08.md",
+      "line": 14,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.11",
+      "text": "Utilizar transações nas operações que exigem atomicidade.",
+      "source": "governance/GOV-08.md",
+      "line": 15,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.12",
+      "text": "Controlar concorrência e conflitos de atualização.",
+      "source": "governance/GOV-08.md",
+      "line": 16,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.13",
+      "text": "Garantir consistência dos relacionamentos entre registros.",
+      "source": "governance/GOV-08.md",
+      "line": 17,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.14",
+      "text": "Proteger operações de exclusão e alterações em massa.",
+      "source": "governance/GOV-08.md",
+      "line": 18,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.15",
+      "text": "Padronizar tratamento de datas, horários, fusos e valores monetários.",
+      "source": "governance/GOV-08.md",
+      "line": 19,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.16",
+      "text": "Manter rastreabilidade das alterações relevantes nos dados.",
+      "source": "governance/GOV-08.md",
+      "line": 20,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.17",
+      "text": "Aplicar o princípio do menor privilégio no acesso ao banco.",
+      "source": "governance/GOV-08.md",
+      "line": 21,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.18",
+      "text": "Separar credenciais e permissões por ambiente e finalidade.",
+      "source": "governance/GOV-08.md",
+      "line": 22,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.19",
+      "text": "Proteger conexões e dados sensíveis conforme o risco.",
+      "source": "governance/GOV-08.md",
+      "line": 23,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.20",
+      "text": "Utilizar consultas parametrizadas para prevenir injeção SQL.",
+      "source": "governance/GOV-08.md",
+      "line": 24,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.21",
+      "text": "Impedir acesso direto não autorizado de agentes de IA ao banco de produção.",
+      "source": "governance/GOV-08.md",
+      "line": 25,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.22",
+      "text": "Proteger informações confidenciais em logs e backups.",
+      "source": "governance/GOV-08.md",
+      "line": 26,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.23",
+      "text": "Utilizar dados fictícios ou adequadamente anonimizados em testes.",
+      "source": "governance/GOV-08.md",
+      "line": 27,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.24",
+      "text": "Definir políticas de retenção, exclusão e privacidade conforme obrigações aplicáveis.",
+      "source": "governance/GOV-08.md",
+      "line": 28,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.25",
+      "text": "Versionar todas as alterações estruturais do banco de dados.",
+      "source": "governance/GOV-08.md",
+      "line": 29,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.26",
+      "text": "Analisar impactos antes de executar migrações.",
+      "source": "governance/GOV-08.md",
+      "line": 30,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.27",
+      "text": "Proibir alterações destrutivas sem autorização explícita.",
+      "source": "governance/GOV-08.md",
+      "line": 31,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.28",
+      "text": "Testar migrações relevantes em ambientes isolados.",
+      "source": "governance/GOV-08.md",
+      "line": 32,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.29",
+      "text": "Preservar compatibilidade durante atualizações quando necessária.",
+      "source": "governance/GOV-08.md",
+      "line": 33,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.30",
+      "text": "Criar pontos de recuperação antes de alterações de risco.",
+      "source": "governance/GOV-08.md",
+      "line": 34,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.31",
+      "text": "Validar a integridade dos dados após migrações.",
+      "source": "governance/GOV-08.md",
+      "line": 35,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.32",
+      "text": "Manter procedimentos de reversão ou recuperação testados.",
+      "source": "governance/GOV-08.md",
+      "line": 36,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.33",
+      "text": "Implementar backups automatizados conforme a criticidade dos dados.",
+      "source": "governance/GOV-08.md",
+      "line": 37,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.34",
+      "text": "Adotar a estratégia 3-2-1 quando aplicável.",
+      "source": "governance/GOV-08.md",
+      "line": 38,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.35",
+      "text": "Definir objetivos de recuperação RPO e RTO.",
+      "source": "governance/GOV-08.md",
+      "line": 39,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.36",
+      "text": "Proteger backups contra acessos e alterações indevidas.",
+      "source": "governance/GOV-08.md",
+      "line": 40,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.37",
+      "text": "Executar testes periódicos de restauração.",
+      "source": "governance/GOV-08.md",
+      "line": 41,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.38",
+      "text": "Monitorar falhas e integridade dos backups.",
+      "source": "governance/GOV-08.md",
+      "line": 42,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.39",
+      "text": "Manter procedimentos documentados de recuperação de desastres.",
+      "source": "governance/GOV-08.md",
+      "line": 43,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.40",
+      "text": "Impedir exclusão silenciosa de backups e registros protegidos.",
+      "source": "governance/GOV-08.md",
+      "line": 44,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.41",
+      "text": "Monitorar desempenho e latência das consultas.",
+      "source": "governance/GOV-08.md",
+      "line": 45,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.42",
+      "text": "Criar índices com base em necessidades comprovadas.",
+      "source": "governance/GOV-08.md",
+      "line": 46,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.43",
+      "text": "Controlar conexões e consumo de recursos.",
+      "source": "governance/GOV-08.md",
+      "line": 47,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.44",
+      "text": "Evitar consultas redundantes e problemas de carregamento excessivo.",
+      "source": "governance/GOV-08.md",
+      "line": 48,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.45",
+      "text": "Executar testes de integridade, concorrência e desempenho proporcionais ao risco.",
+      "source": "governance/GOV-08.md",
+      "line": 49,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.46",
+      "text": "Auditar licenças, custos e dependências das tecnologias utilizadas.",
+      "source": "governance/GOV-08.md",
+      "line": 50,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.47",
+      "text": "Priorizar soluções gratuitas e independentes de fornecedores quando viável.",
+      "source": "governance/GOV-08.md",
+      "line": 51,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-08.48",
+      "text": "Exigir evidências de integridade, segurança e recuperação antes da homologação.",
+      "source": "governance/GOV-08.md",
+      "line": 52,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.01",
+      "text": "Definir critérios de qualidade antes da implementação.",
+      "source": "governance/GOV-09.md",
+      "line": 5,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.02",
+      "text": "Estabelecer critérios de aceitação verificáveis para os requisitos.",
+      "source": "governance/GOV-09.md",
+      "line": 6,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.03",
+      "text": "Planejar testes proporcionais à criticidade e ao risco.",
+      "source": "governance/GOV-09.md",
+      "line": 7,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.04",
+      "text": "Manter rastreabilidade entre requisitos, testes e resultados.",
+      "source": "governance/GOV-09.md",
+      "line": 8,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.05",
+      "text": "Selecionar ferramentas conforme a arquitetura do projeto.",
+      "source": "governance/GOV-09.md",
+      "line": 9,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.06",
+      "text": "Priorizar automação de verificações repetitivas.",
+      "source": "governance/GOV-09.md",
+      "line": 10,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.07",
+      "text": "Manter independência entre implementação e validação de alterações críticas.",
+      "source": "governance/GOV-09.md",
+      "line": 11,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.08",
+      "text": "Impedir declaração de conclusão sem evidências de validação.",
+      "source": "governance/GOV-09.md",
+      "line": 12,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.09",
+      "text": "Implementar testes unitários para funções e componentes relevantes.",
+      "source": "governance/GOV-09.md",
+      "line": 13,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.10",
+      "text": "Implementar testes de integração entre módulos e serviços.",
+      "source": "governance/GOV-09.md",
+      "line": 14,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.11",
+      "text": "Executar testes de ponta a ponta nos fluxos essenciais.",
+      "source": "governance/GOV-09.md",
+      "line": 15,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.12",
+      "text": "Testar entradas válidas, inválidas e condições de limite.",
+      "source": "governance/GOV-09.md",
+      "line": 16,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.13",
+      "text": "Validar tratamento de erros e situações excepcionais.",
+      "source": "governance/GOV-09.md",
+      "line": 17,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.14",
+      "text": "Testar contratos de APIs e integrações quando aplicável.",
+      "source": "governance/GOV-09.md",
+      "line": 18,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.15",
+      "text": "Testar permissões e comportamentos de usuários com diferentes perfis.",
+      "source": "governance/GOV-09.md",
+      "line": 19,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.16",
+      "text": "Executar testes de concorrência e integridade quando necessários.",
+      "source": "governance/GOV-09.md",
+      "line": 20,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.17",
+      "text": "Executar testes de regressão visual em interfaces relevantes.",
+      "source": "governance/GOV-09.md",
+      "line": 21,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.18",
+      "text": "Validar layouts em desktop, tablet e celular conforme aplicabilidade.",
+      "source": "governance/GOV-09.md",
+      "line": 22,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.19",
+      "text": "Testar componentes, animações e microinterações.",
+      "source": "governance/GOV-09.md",
+      "line": 23,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.20",
+      "text": "Verificar consistência da identidade visual aprovada.",
+      "source": "governance/GOV-09.md",
+      "line": 24,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.21",
+      "text": "Executar testes automatizados e manuais de acessibilidade quando pertinentes.",
+      "source": "governance/GOV-09.md",
+      "line": 25,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.22",
+      "text": "Validar navegação por teclado, mouse e toque conforme a plataforma.",
+      "source": "governance/GOV-09.md",
+      "line": 26,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.23",
+      "text": "Testar estados de carregamento, erro, sucesso e ausência de dados.",
+      "source": "governance/GOV-09.md",
+      "line": 27,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.24",
+      "text": "Impedir que melhorias visuais comprometam funcionalidades existentes.",
+      "source": "governance/GOV-09.md",
+      "line": 28,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.25",
+      "text": "Preservar testes existentes e suas finalidades.",
+      "source": "governance/GOV-09.md",
+      "line": 29,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.26",
+      "text": "Proibir exclusão ou enfraquecimento de testes para ocultar falhas.",
+      "source": "governance/GOV-09.md",
+      "line": 30,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.27",
+      "text": "Criar testes de regressão para defeitos corrigidos quando viável.",
+      "source": "governance/GOV-09.md",
+      "line": 31,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.28",
+      "text": "Executar verificações nas áreas diretamente e indiretamente afetadas.",
+      "source": "governance/GOV-09.md",
+      "line": 32,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.29",
+      "text": "Registrar referências válidas de comportamento antes de alterações relevantes.",
+      "source": "governance/GOV-09.md",
+      "line": 33,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.30",
+      "text": "Identificar testes instáveis e investigar suas causas.",
+      "source": "governance/GOV-09.md",
+      "line": 34,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.31",
+      "text": "Impedir que novas funcionalidades introduzam regressões impeditivas conhecidas.",
+      "source": "governance/GOV-09.md",
+      "line": 35,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.32",
+      "text": "Manter evidências comparáveis entre versões.",
+      "source": "governance/GOV-09.md",
+      "line": 36,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.33",
+      "text": "Executar testes em ambientes controlados e isolados quando necessário.",
+      "source": "governance/GOV-09.md",
+      "line": 37,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.34",
+      "text": "Utilizar dados fictícios ou adequadamente anonimizados.",
+      "source": "governance/GOV-09.md",
+      "line": 38,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.35",
+      "text": "Evitar operações de teste destrutivas em produção.",
+      "source": "governance/GOV-09.md",
+      "line": 39,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.36",
+      "text": "Automatizar a preparação e limpeza segura dos ambientes de teste.",
+      "source": "governance/GOV-09.md",
+      "line": 40,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.37",
+      "text": "Monitorar duração, consumo de recursos e eficiência dos testes.",
+      "source": "governance/GOV-09.md",
+      "line": 41,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.38",
+      "text": "Utilizar testes incrementais sem eliminar verificações obrigatórias.",
+      "source": "governance/GOV-09.md",
+      "line": 42,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.39",
+      "text": "Auditar ferramentas, licenças, dependências e custos.",
+      "source": "governance/GOV-09.md",
+      "line": 43,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.40",
+      "text": "Priorizar ferramentas gratuitas e evitar redundâncias.",
+      "source": "governance/GOV-09.md",
+      "line": 44,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.41",
+      "text": "Implementar mecanismos centralizados de validação por etapas.",
+      "source": "governance/GOV-09.md",
+      "line": 45,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.42",
+      "text": "Definir indicadores de qualidade com critérios objetivos e evidências.",
+      "source": "governance/GOV-09.md",
+      "line": 46,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.43",
+      "text": "Exigir aprovação de todos os testes obrigatórios aplicáveis.",
+      "source": "governance/GOV-09.md",
+      "line": 47,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.44",
+      "text": "Impedir liberação com vulnerabilidades críticas ou altas não resolvidas.",
+      "source": "governance/GOV-09.md",
+      "line": 48,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.45",
+      "text": "Impedir liberação com violações de escopo ou regressões impeditivas conhecidas.",
+      "source": "governance/GOV-09.md",
+      "line": 49,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.46",
+      "text": "Registrar falhas, limitações, exceções autorizadas e testes não executados.",
+      "source": "governance/GOV-09.md",
+      "line": 50,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.47",
+      "text": "Exigir autorização conforme as regras de homologação e liberação.",
+      "source": "governance/GOV-09.md",
+      "line": 51,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-09.48",
+      "text": "Validar o Quality Gate Engine em projeto fictício e isolado antes da utilização real.",
+      "source": "governance/GOV-09.md",
+      "line": 52,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-10.01",
+      "text": "Manter documentação proporcional à complexidade de cada projeto.",
+      "source": "governance/GOV-10.md",
+      "line": 5,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-10.02",
+      "text": "Definir a estrutura documental antes da implementação.",
+      "source": "governance/GOV-10.md",
+      "line": 6,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-10.03",
+      "text": "Padronizar nomes, formatos e organização dos documentos.",
+      "source": "governance/GOV-10.md",
+      "line": 7,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-10.04",
+      "text": "Manter uma fonte oficial de referência para cada informação.",
+      "source": "governance/GOV-10.md",
+      "line": 8,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-10.05",
+      "text": "Evitar duplicidade e contradições entre documentos.",
+      "source": "governance/GOV-10.md",
+      "line": 9,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-10.06",
+      "text": "Versionar documentos e preservar seu histórico.",
+      "source": "governance/GOV-10.md",
+      "line": 10,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-10.07",
+      "text": "Identificar responsáveis, versões e estados de aprovação.",
+      "source": "governance/GOV-10.md",
+      "line": 11,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-10.08",
+      "text": "Proteger documentos e decisões contra alterações não autorizadas.",
+      "source": "governance/GOV-10.md",
+      "line": 12,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-10.09",
+      "text": "Documentar a arquitetura e seus componentes relevantes.",
+      "source": "governance/GOV-10.md",
+      "line": 13,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-10.10",
+      "text": "Manter diagramas de arquitetura e fluxos quando pertinentes.",
+      "source": "governance/GOV-10.md",
+      "line": 14,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-10.11",
+      "text": "Documentar módulos, responsabilidades e dependências.",
+      "source": "governance/GOV-10.md",
+      "line": 15,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-10.12",
+      "text": "Manter documentação do modelo de dados.",
+      "source": "governance/GOV-10.md",
+      "line": 16,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-10.13",
+      "text": "Documentar APIs, contratos e integrações.",
+      "source": "governance/GOV-10.md",
+      "line": 17,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-10.14",
+      "text": "Documentar configurações e requisitos dos ambientes.",
+      "source": "governance/GOV-10.md",
+      "line": 18,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-10.15",
+      "text": "Registrar procedimentos de instalação e atualização.",
+      "source": "governance/GOV-10.md",
+      "line": 19,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-10.16",
+      "text": "Documentar limitações técnicas e problemas conhecidos.",
+      "source": "governance/GOV-10.md",
+      "line": 20,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-10.17",
+      "text": "Documentar requisitos e regras de negócio aprovados.",
+      "source": "governance/GOV-10.md",
+      "line": 21,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-10.18",
+      "text": "Manter manuais de usuário conforme a necessidade do projeto.",
+      "source": "governance/GOV-10.md",
+      "line": 22,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-10.19",
+      "text": "Manter instruções administrativas e operacionais.",
+      "source": "governance/GOV-10.md",
+      "line": 23,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-10.20",
+      "text": "Documentar permissões e responsabilidades dos usuários.",
+      "source": "governance/GOV-10.md",
+      "line": 24,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-10.21",
+      "text": "Documentar procedimentos de diagnóstico e resolução de problemas.",
+      "source": "governance/GOV-10.md",
+      "line": 25,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-10.22",
+      "text": "Documentar procedimentos de backup e recuperação.",
+      "source": "governance/GOV-10.md",
+      "line": 26,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-10.23",
+      "text": "Registrar mudanças relevantes em cada versão.",
+      "source": "governance/GOV-10.md",
+      "line": 27,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-10.24",
+      "text": "Manter instruções acessíveis e compreensíveis ao público destinado.",
+      "source": "governance/GOV-10.md",
+      "line": 28,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-10.25",
+      "text": "Automatizar a geração de documentação quando vantajoso.",
+      "source": "governance/GOV-10.md",
+      "line": 29,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-10.26",
+      "text": "Sincronizar documentação e código após alterações validadas.",
+      "source": "governance/GOV-10.md",
+      "line": 30,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-10.27",
+      "text": "Detectar documentos desatualizados e informações contraditórias.",
+      "source": "governance/GOV-10.md",
+      "line": 31,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-10.28",
+      "text": "Verificar links, referências e exemplos relevantes.",
+      "source": "governance/GOV-10.md",
+      "line": 32,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-10.29",
+      "text": "Utilizar registros de decisões arquiteturais para decisões significativas.",
+      "source": "governance/GOV-10.md",
+      "line": 33,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-10.30",
+      "text": "Preservar justificativas e alternativas técnicas avaliadas.",
+      "source": "governance/GOV-10.md",
+      "line": 34,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-10.31",
+      "text": "Integrar a documentação à memória persistente do GOV-05.",
+      "source": "governance/GOV-10.md",
+      "line": 35,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-10.32",
+      "text": "Recuperar seletivamente documentação para otimizar o consumo de tokens.",
+      "source": "governance/GOV-10.md",
+      "line": 36,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-10.33",
+      "text": "Impedir publicação de credenciais e informações confidenciais.",
+      "source": "governance/GOV-10.md",
+      "line": 37,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-10.34",
+      "text": "Separar documentação pública de documentação privada.",
+      "source": "governance/GOV-10.md",
+      "line": 38,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-10.35",
+      "text": "Utilizar exemplos genéricos ou fictícios quando necessário.",
+      "source": "governance/GOV-10.md",
+      "line": 39,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-10.36",
+      "text": "Identificar informações não verificadas e limitações documentais.",
+      "source": "governance/GOV-10.md",
+      "line": 40,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-10.37",
+      "text": "Auditar licenças, dependências e custos das ferramentas documentais.",
+      "source": "governance/GOV-10.md",
+      "line": 41,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-10.38",
+      "text": "Priorizar formatos abertos e ferramentas gratuitas.",
+      "source": "governance/GOV-10.md",
+      "line": 42,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-10.39",
+      "text": "Exigir documentação atualizada como critério de qualidade aplicável.",
+      "source": "governance/GOV-10.md",
+      "line": 43,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-10.40",
+      "text": "Validar o Knowledge Engine em projeto fictício antes da homologação.",
+      "source": "governance/GOV-10.md",
+      "line": 44,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.01",
+      "text": "Definir requisitos de desempenho e confiabilidade antes da implementação.",
+      "source": "governance/GOV-11.md",
+      "line": 5,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.02",
+      "text": "Estabelecer indicadores mensuráveis conforme a finalidade de cada projeto.",
+      "source": "governance/GOV-11.md",
+      "line": 6,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.03",
+      "text": "Considerar a capacidade dos equipamentos utilizados.",
+      "source": "governance/GOV-11.md",
+      "line": 7,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.04",
+      "text": "Priorizar eficiência antes de aumentar recursos de infraestrutura.",
+      "source": "governance/GOV-11.md",
+      "line": 8,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.05",
+      "text": "Identificar gargalos por meio de medições e evidências.",
+      "source": "governance/GOV-11.md",
+      "line": 9,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.06",
+      "text": "Manter referências de desempenho para comparação entre versões.",
+      "source": "governance/GOV-11.md",
+      "line": 10,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.07",
+      "text": "Classificar riscos operacionais conforme os níveis L1 a L4.",
+      "source": "governance/GOV-11.md",
+      "line": 11,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.08",
+      "text": "Evitar otimizações prematuras sem benefício comprovado.",
+      "source": "governance/GOV-11.md",
+      "line": 12,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.09",
+      "text": "Monitorar tempos de carregamento e resposta das interfaces.",
+      "source": "governance/GOV-11.md",
+      "line": 13,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.10",
+      "text": "Utilizar carregamento progressivo quando vantajoso.",
+      "source": "governance/GOV-11.md",
+      "line": 14,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.11",
+      "text": "Otimizar imagens, fontes e recursos estáticos.",
+      "source": "governance/GOV-11.md",
+      "line": 15,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.12",
+      "text": "Reduzir processamento desnecessário durante a renderização.",
+      "source": "governance/GOV-11.md",
+      "line": 16,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.13",
+      "text": "Controlar o impacto de animações sobre CPU, GPU e memória.",
+      "source": "governance/GOV-11.md",
+      "line": 17,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.14",
+      "text": "Adaptar a complexidade visual à capacidade do dispositivo.",
+      "source": "governance/GOV-11.md",
+      "line": 18,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.15",
+      "text": "Evitar bloqueios prolongados da interface durante operações.",
+      "source": "governance/GOV-11.md",
+      "line": 19,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.16",
+      "text": "Validar desempenho em dispositivos e condições de rede representativos.",
+      "source": "governance/GOV-11.md",
+      "line": 20,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.17",
+      "text": "Monitorar latência e desempenho dos serviços.",
+      "source": "governance/GOV-11.md",
+      "line": 21,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.18",
+      "text": "Controlar consumo de CPU, memória, armazenamento e conexões.",
+      "source": "governance/GOV-11.md",
+      "line": 22,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.19",
+      "text": "Utilizar cache quando houver benefício comprovado e estratégia de invalidação.",
+      "source": "governance/GOV-11.md",
+      "line": 23,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.20",
+      "text": "Evitar processamento, consultas e requisições redundantes.",
+      "source": "governance/GOV-11.md",
+      "line": 24,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.21",
+      "text": "Utilizar processamento assíncrono quando tecnicamente vantajoso.",
+      "source": "governance/GOV-11.md",
+      "line": 25,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.22",
+      "text": "Controlar filas, concorrência e operações simultâneas.",
+      "source": "governance/GOV-11.md",
+      "line": 26,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.23",
+      "text": "Definir limites de tempo e recursos para operações relevantes.",
+      "source": "governance/GOV-11.md",
+      "line": 27,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.24",
+      "text": "Identificar vazamentos de memória e crescimento descontrolado de recursos.",
+      "source": "governance/GOV-11.md",
+      "line": 28,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.25",
+      "text": "Implementar monitoramento proporcional à criticidade do projeto.",
+      "source": "governance/GOV-11.md",
+      "line": 29,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.26",
+      "text": "Padronizar métricas, logs e rastreamento de operações.",
+      "source": "governance/GOV-11.md",
+      "line": 30,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.27",
+      "text": "Monitorar disponibilidade dos serviços essenciais.",
+      "source": "governance/GOV-11.md",
+      "line": 31,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.28",
+      "text": "Implementar verificações de saúde quando aplicáveis.",
+      "source": "governance/GOV-11.md",
+      "line": 32,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.29",
+      "text": "Configurar alertas para falhas e limites operacionais relevantes.",
+      "source": "governance/GOV-11.md",
+      "line": 33,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.30",
+      "text": "Evitar alertas redundantes e excesso de notificações.",
+      "source": "governance/GOV-11.md",
+      "line": 34,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.31",
+      "text": "Proteger informações confidenciais nos registros operacionais.",
+      "source": "governance/GOV-11.md",
+      "line": 35,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.32",
+      "text": "Manter histórico de incidentes e indicadores de desempenho.",
+      "source": "governance/GOV-11.md",
+      "line": 36,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.33",
+      "text": "Definir objetivos de disponibilidade conforme a necessidade do projeto.",
+      "source": "governance/GOV-11.md",
+      "line": 37,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.34",
+      "text": "Implementar inicialização automática de serviços contínuos quando aplicável.",
+      "source": "governance/GOV-11.md",
+      "line": 38,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.35",
+      "text": "Implementar recuperação automática controlada para falhas recuperáveis.",
+      "source": "governance/GOV-11.md",
+      "line": 39,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.36",
+      "text": "Limitar tentativas de recuperação para evitar ciclos de reinicialização.",
+      "source": "governance/GOV-11.md",
+      "line": 40,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.37",
+      "text": "Preservar a integridade dos dados durante falhas e interrupções.",
+      "source": "governance/GOV-11.md",
+      "line": 41,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.38",
+      "text": "Implementar degradação controlada de funcionalidades não essenciais quando viável.",
+      "source": "governance/GOV-11.md",
+      "line": 42,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.39",
+      "text": "Manter procedimentos de resposta a incidentes e recuperação.",
+      "source": "governance/GOV-11.md",
+      "line": 43,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.40",
+      "text": "Testar recuperação após interrupções de energia, rede ou serviços quando aplicável.",
+      "source": "governance/GOV-11.md",
+      "line": 44,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.41",
+      "text": "Executar testes de carga e desempenho proporcionais ao risco.",
+      "source": "governance/GOV-11.md",
+      "line": 45,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.42",
+      "text": "Executar testes de estabilidade prolongada quando necessários.",
+      "source": "governance/GOV-11.md",
+      "line": 46,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.43",
+      "text": "Comparar indicadores antes e depois de alterações relevantes.",
+      "source": "governance/GOV-11.md",
+      "line": 47,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.44",
+      "text": "Investigar regressões de desempenho antes da liberação.",
+      "source": "governance/GOV-11.md",
+      "line": 48,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.45",
+      "text": "Impedir liberações com falhas operacionais impeditivas conhecidas.",
+      "source": "governance/GOV-11.md",
+      "line": 49,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.46",
+      "text": "Auditar licenças, dependências, custos e consumo das ferramentas.",
+      "source": "governance/GOV-11.md",
+      "line": 50,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.47",
+      "text": "Priorizar monitoramento local e gratuito quando suficiente.",
+      "source": "governance/GOV-11.md",
+      "line": 51,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-11.48",
+      "text": "Validar os mecanismos de desempenho e confiabilidade em projeto fictício antes da homologação.",
+      "source": "governance/GOV-11.md",
+      "line": 52,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.01",
+      "text": "Definir requisitos de infraestrutura antes da implementação.",
+      "source": "governance/GOV-12.md",
+      "line": 5,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.02",
+      "text": "Selecionar infraestrutura conforme a finalidade e criticidade do projeto.",
+      "source": "governance/GOV-12.md",
+      "line": 6,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.03",
+      "text": "Suportar infraestrutura local, remota ou híbrida quando aplicável.",
+      "source": "governance/GOV-12.md",
+      "line": 7,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.04",
+      "text": "Considerar compatibilidade com diferentes sistemas operacionais.",
+      "source": "governance/GOV-12.md",
+      "line": 8,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.05",
+      "text": "Documentar requisitos mínimos e recomendados de hardware.",
+      "source": "governance/GOV-12.md",
+      "line": 9,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.06",
+      "text": "Priorizar o aproveitamento de equipamentos disponíveis.",
+      "source": "governance/GOV-12.md",
+      "line": 10,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.07",
+      "text": "Evitar dependência obrigatória de fornecedores específicos.",
+      "source": "governance/GOV-12.md",
+      "line": 11,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.08",
+      "text": "Planejar expansão de infraestrutura conforme necessidades comprovadas.",
+      "source": "governance/GOV-12.md",
+      "line": 12,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.09",
+      "text": "Separar ambientes de desenvolvimento, testes e produção.",
+      "source": "governance/GOV-12.md",
+      "line": 13,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.10",
+      "text": "Utilizar ambiente de homologação quando a criticidade exigir.",
+      "source": "governance/GOV-12.md",
+      "line": 14,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.11",
+      "text": "Garantir ambientes de desenvolvimento reproduzíveis.",
+      "source": "governance/GOV-12.md",
+      "line": 15,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.12",
+      "text": "Isolar atividades e alterações que possam comprometer outros serviços.",
+      "source": "governance/GOV-12.md",
+      "line": 16,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.13",
+      "text": "Padronizar configurações e dependências por ambiente.",
+      "source": "governance/GOV-12.md",
+      "line": 17,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.14",
+      "text": "Impedir utilização indevida de credenciais de produção em testes.",
+      "source": "governance/GOV-12.md",
+      "line": 18,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.15",
+      "text": "Utilizar containers quando houver benefício técnico comprovado.",
+      "source": "governance/GOV-12.md",
+      "line": 19,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.16",
+      "text": "Evitar compartilhamento indevido de recursos e dados entre projetos.",
+      "source": "governance/GOV-12.md",
+      "line": 20,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.17",
+      "text": "Versionar configurações de infraestrutura que não contenham segredos.",
+      "source": "governance/GOV-12.md",
+      "line": 21,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.18",
+      "text": "Utilizar infraestrutura como código quando tecnicamente vantajoso.",
+      "source": "governance/GOV-12.md",
+      "line": 22,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.19",
+      "text": "Documentar e validar scripts de instalação e configuração.",
+      "source": "governance/GOV-12.md",
+      "line": 23,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.20",
+      "text": "Automatizar tarefas repetitivas de infraestrutura quando seguro.",
+      "source": "governance/GOV-12.md",
+      "line": 24,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.21",
+      "text": "Garantir execução reproduzível dos procedimentos de instalação.",
+      "source": "governance/GOV-12.md",
+      "line": 25,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.22",
+      "text": "Implementar inicialização automática de serviços contínuos quando aplicável.",
+      "source": "governance/GOV-12.md",
+      "line": 26,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.23",
+      "text": "Controlar dependências e ordem de inicialização dos serviços.",
+      "source": "governance/GOV-12.md",
+      "line": 27,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.24",
+      "text": "Impedir atualizações automáticas não autorizadas de componentes críticos.",
+      "source": "governance/GOV-12.md",
+      "line": 28,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.25",
+      "text": "Aplicar o princípio do menor privilégio aos serviços e processos.",
+      "source": "governance/GOV-12.md",
+      "line": 29,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.26",
+      "text": "Proteger credenciais e configurações sensíveis fora do código-fonte.",
+      "source": "governance/GOV-12.md",
+      "line": 30,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.27",
+      "text": "Restringir portas e serviços expostos à rede.",
+      "source": "governance/GOV-12.md",
+      "line": 31,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.28",
+      "text": "Utilizar conexões seguras para administração remota.",
+      "source": "governance/GOV-12.md",
+      "line": 32,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.29",
+      "text": "Proteger o acesso administrativo à infraestrutura.",
+      "source": "governance/GOV-12.md",
+      "line": 33,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.30",
+      "text": "Evitar containers privilegiados sem justificativa e autorização.",
+      "source": "governance/GOV-12.md",
+      "line": 34,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.31",
+      "text": "Auditar imagens de containers e dependências de infraestrutura.",
+      "source": "governance/GOV-12.md",
+      "line": 35,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.32",
+      "text": "Impedir agentes de modificar permissões ou infraestrutura protegida sem autorização.",
+      "source": "governance/GOV-12.md",
+      "line": 36,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.33",
+      "text": "Monitorar capacidade e consumo dos recursos de infraestrutura.",
+      "source": "governance/GOV-12.md",
+      "line": 37,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.34",
+      "text": "Definir limites de recursos conforme a necessidade dos serviços.",
+      "source": "governance/GOV-12.md",
+      "line": 38,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.35",
+      "text": "Controlar crescimento de logs, arquivos temporários e armazenamento.",
+      "source": "governance/GOV-12.md",
+      "line": 39,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.36",
+      "text": "Implementar procedimentos seguros de inicialização e desligamento.",
+      "source": "governance/GOV-12.md",
+      "line": 40,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.37",
+      "text": "Manter backups das configurações essenciais.",
+      "source": "governance/GOV-12.md",
+      "line": 41,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.38",
+      "text": "Testar recuperação de serviços após falhas relevantes.",
+      "source": "governance/GOV-12.md",
+      "line": 42,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.39",
+      "text": "Planejar migração de infraestrutura preservando dados e funcionalidades.",
+      "source": "governance/GOV-12.md",
+      "line": 43,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.40",
+      "text": "Manter procedimentos de reversão para alterações de infraestrutura.",
+      "source": "governance/GOV-12.md",
+      "line": 44,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.41",
+      "text": "Priorizar ferramentas gratuitas e de código aberto compatíveis.",
+      "source": "governance/GOV-12.md",
+      "line": 45,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.42",
+      "text": "Proibir contratação de infraestrutura paga sem autorização explícita.",
+      "source": "governance/GOV-12.md",
+      "line": 46,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.43",
+      "text": "Monitorar custos diretos e indiretos da infraestrutura.",
+      "source": "governance/GOV-12.md",
+      "line": 47,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.44",
+      "text": "Auditar licenças, scripts, dependências e permissões das ferramentas.",
+      "source": "governance/GOV-12.md",
+      "line": 48,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.45",
+      "text": "Evitar serviços e componentes redundantes sem benefício comprovado.",
+      "source": "governance/GOV-12.md",
+      "line": 49,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.46",
+      "text": "Documentar limitações e riscos da infraestrutura selecionada.",
+      "source": "governance/GOV-12.md",
+      "line": 50,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.47",
+      "text": "Exigir evidências de instalação, isolamento, segurança e recuperação.",
+      "source": "governance/GOV-12.md",
+      "line": 51,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-12.48",
+      "text": "Validar a arquitetura de infraestrutura em projeto fictício e isolado antes da homologação.",
+      "source": "governance/GOV-12.md",
+      "line": 52,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.01",
+      "text": "Definir as plataformas de destino antes da implementação.",
+      "source": "governance/GOV-13.md",
+      "line": 5,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.02",
+      "text": "Selecionar tecnologias conforme os requisitos de cada plataforma.",
+      "source": "governance/GOV-13.md",
+      "line": 6,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.03",
+      "text": "Priorizar compartilhamento de código quando tecnicamente vantajoso.",
+      "source": "governance/GOV-13.md",
+      "line": 7,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.04",
+      "text": "Centralizar regras de negócio compartilhadas.",
+      "source": "governance/GOV-13.md",
+      "line": 8,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.05",
+      "text": "Evitar duplicação desnecessária de funcionalidades entre plataformas.",
+      "source": "governance/GOV-13.md",
+      "line": 9,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.06",
+      "text": "Preservar independência de fornecedores quando viável.",
+      "source": "governance/GOV-13.md",
+      "line": 10,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.07",
+      "text": "Permitir utilização de recursos nativos quando necessários.",
+      "source": "governance/GOV-13.md",
+      "line": 11,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.08",
+      "text": "Documentar limitações e compatibilidade de cada plataforma.",
+      "source": "governance/GOV-13.md",
+      "line": 12,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.09",
+      "text": "Desenvolver interfaces adaptadas às características de cada dispositivo.",
+      "source": "governance/GOV-13.md",
+      "line": 13,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.10",
+      "text": "Reorganizar conteúdos e navegação em vez de apenas redimensionar interfaces.",
+      "source": "governance/GOV-13.md",
+      "line": 14,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.11",
+      "text": "Preservar funcionalidades essenciais nas plataformas suportadas.",
+      "source": "governance/GOV-13.md",
+      "line": 15,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.12",
+      "text": "Manter identidade visual consistente conforme o GOV-03.",
+      "source": "governance/GOV-13.md",
+      "line": 16,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.13",
+      "text": "Adaptar animações e interações conforme o GOV-04.",
+      "source": "governance/GOV-13.md",
+      "line": 17,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.14",
+      "text": "Suportar teclado, mouse e toque conforme a plataforma.",
+      "source": "governance/GOV-13.md",
+      "line": 18,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.15",
+      "text": "Respeitar requisitos de acessibilidade e recursos nativos.",
+      "source": "governance/GOV-13.md",
+      "line": 19,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.16",
+      "text": "Validar interfaces em dispositivos e resoluções representativos.",
+      "source": "governance/GOV-13.md",
+      "line": 20,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.17",
+      "text": "Suportar aplicações web e PWA quando adequadas aos requisitos.",
+      "source": "governance/GOV-13.md",
+      "line": 21,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.18",
+      "text": "Implementar recursos offline quando necessários e tecnicamente viáveis.",
+      "source": "governance/GOV-13.md",
+      "line": 22,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.19",
+      "text": "Controlar sincronização de dados e conflitos entre dispositivos.",
+      "source": "governance/GOV-13.md",
+      "line": 23,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.20",
+      "text": "Suportar aplicações Android e iOS quando autorizadas.",
+      "source": "governance/GOV-13.md",
+      "line": 24,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.21",
+      "text": "Suportar aplicações desktop quando necessárias.",
+      "source": "governance/GOV-13.md",
+      "line": 25,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.22",
+      "text": "Controlar permissões de câmera, microfone, localização e demais recursos nativos.",
+      "source": "governance/GOV-13.md",
+      "line": 26,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.23",
+      "text": "Preservar segurança de dados armazenados localmente.",
+      "source": "governance/GOV-13.md",
+      "line": 27,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.24",
+      "text": "Evitar dependências nativas sem benefício técnico comprovado.",
+      "source": "governance/GOV-13.md",
+      "line": 28,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.25",
+      "text": "Padronizar processos reproduzíveis de compilação e empacotamento.",
+      "source": "governance/GOV-13.md",
+      "line": 29,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.26",
+      "text": "Versionar configurações e dependências de compilação.",
+      "source": "governance/GOV-13.md",
+      "line": 30,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.27",
+      "text": "Gerar pacotes específicos para plataformas autorizadas.",
+      "source": "governance/GOV-13.md",
+      "line": 31,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.28",
+      "text": "Validar requisitos de hardware e sistemas operacionais.",
+      "source": "governance/GOV-13.md",
+      "line": 32,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.29",
+      "text": "Testar instalação, desinstalação e reinstalação.",
+      "source": "governance/GOV-13.md",
+      "line": 33,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.30",
+      "text": "Verificar integridade e assinatura dos pacotes quando aplicável.",
+      "source": "governance/GOV-13.md",
+      "line": 34,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.31",
+      "text": "Proteger certificados e chaves de assinatura.",
+      "source": "governance/GOV-13.md",
+      "line": 35,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.32",
+      "text": "Preservar dados do usuário durante instalação e atualização.",
+      "source": "governance/GOV-13.md",
+      "line": 36,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.33",
+      "text": "Implementar o Application Distribution Center como especialização do PDI.",
+      "source": "governance/GOV-13.md",
+      "line": 37,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.34",
+      "text": "Separar canais de desenvolvimento, testes e distribuição oficial.",
+      "source": "governance/GOV-13.md",
+      "line": 38,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.35",
+      "text": "Exigir autorização antes de publicar aplicações.",
+      "source": "governance/GOV-13.md",
+      "line": 39,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.36",
+      "text": "Permitir distribuição privada quando tecnicamente e legalmente viável.",
+      "source": "governance/GOV-13.md",
+      "line": 40,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.37",
+      "text": "Respeitar políticas das lojas e canais de distribuição aplicáveis.",
+      "source": "governance/GOV-13.md",
+      "line": 41,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.38",
+      "text": "Controlar versões e compatibilidade das atualizações.",
+      "source": "governance/GOV-13.md",
+      "line": 42,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.39",
+      "text": "Impedir atualizações críticas não autorizadas.",
+      "source": "governance/GOV-13.md",
+      "line": 43,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.40",
+      "text": "Manter mecanismos seguros de reversão ou recuperação.",
+      "source": "governance/GOV-13.md",
+      "line": 44,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.41",
+      "text": "Integrar verificações de segurança aos processos de compilação e distribuição.",
+      "source": "governance/GOV-13.md",
+      "line": 45,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.42",
+      "text": "Executar testes funcionais e de compatibilidade nas plataformas suportadas.",
+      "source": "governance/GOV-13.md",
+      "line": 46,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.43",
+      "text": "Monitorar falhas de instalação e atualização quando aplicável.",
+      "source": "governance/GOV-13.md",
+      "line": 47,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.44",
+      "text": "Auditar licenças, dependências e ferramentas de distribuição.",
+      "source": "governance/GOV-13.md",
+      "line": 48,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.45",
+      "text": "Proibir contratação de contas, certificados ou serviços pagos sem autorização.",
+      "source": "governance/GOV-13.md",
+      "line": 49,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.46",
+      "text": "Priorizar alternativas gratuitas e infraestrutura disponível.",
+      "source": "governance/GOV-13.md",
+      "line": 50,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.47",
+      "text": "Exigir evidências de validação antes da liberação de cada plataforma.",
+      "source": "governance/GOV-13.md",
+      "line": 51,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-13.48",
+      "text": "Validar o PDI e o Application Distribution Center em projeto fictício antes da utilização real.",
+      "source": "governance/GOV-13.md",
+      "line": 52,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.01",
+      "text": "Definir os requisitos de integração antes da implementação.",
+      "source": "governance/GOV-14.md",
+      "line": 5,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.02",
+      "text": "Selecionar protocolos conforme a finalidade e criticidade da comunicação.",
+      "source": "governance/GOV-14.md",
+      "line": 6,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.03",
+      "text": "Padronizar contratos e formatos de troca de informações.",
+      "source": "governance/GOV-14.md",
+      "line": 7,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.04",
+      "text": "Centralizar regras compartilhadas de integração.",
+      "source": "governance/GOV-14.md",
+      "line": 8,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.05",
+      "text": "Utilizar adaptadores para reduzir dependência de fornecedores quando vantajoso.",
+      "source": "governance/GOV-14.md",
+      "line": 9,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.06",
+      "text": "Versionar contratos e interfaces de integração.",
+      "source": "governance/GOV-14.md",
+      "line": 10,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.07",
+      "text": "Preservar compatibilidade entre versões quando necessária.",
+      "source": "governance/GOV-14.md",
+      "line": 11,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.08",
+      "text": "Documentar dependências e limitações das integrações.",
+      "source": "governance/GOV-14.md",
+      "line": 12,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.09",
+      "text": "Utilizar APIs documentadas e contratos verificáveis.",
+      "source": "governance/GOV-14.md",
+      "line": 13,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.10",
+      "text": "Validar dados recebidos e enviados por integrações.",
+      "source": "governance/GOV-14.md",
+      "line": 14,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.11",
+      "text": "Suportar webhooks quando tecnicamente adequados.",
+      "source": "governance/GOV-14.md",
+      "line": 15,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.12",
+      "text": "Suportar comunicação em tempo real quando exigida pelos requisitos.",
+      "source": "governance/GOV-14.md",
+      "line": 16,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.13",
+      "text": "Utilizar mensageria e processamento assíncrono quando vantajoso.",
+      "source": "governance/GOV-14.md",
+      "line": 17,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.14",
+      "text": "Suportar comunicação de áudio e vídeo quando autorizada e necessária.",
+      "source": "governance/GOV-14.md",
+      "line": 18,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.15",
+      "text": "Suportar integração com dispositivos e sensores quando aplicável.",
+      "source": "governance/GOV-14.md",
+      "line": 19,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.16",
+      "text": "Controlar sincronização de informações entre serviços e dispositivos.",
+      "source": "governance/GOV-14.md",
+      "line": 20,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.17",
+      "text": "Autenticar e autorizar acessos às integrações conforme o risco.",
+      "source": "governance/GOV-14.md",
+      "line": 21,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.18",
+      "text": "Aplicar o princípio do menor privilégio às credenciais de integração.",
+      "source": "governance/GOV-14.md",
+      "line": 22,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.19",
+      "text": "Proteger credenciais, tokens e chaves fora do código-fonte.",
+      "source": "governance/GOV-14.md",
+      "line": 23,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.20",
+      "text": "Utilizar comunicação criptografada conforme os requisitos de segurança.",
+      "source": "governance/GOV-14.md",
+      "line": 24,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.21",
+      "text": "Validar autenticidade de webhooks e proteger contra repetição indevida de eventos.",
+      "source": "governance/GOV-14.md",
+      "line": 25,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.22",
+      "text": "Restringir destinos, origens e operações externas conforme as permissões aprovadas.",
+      "source": "governance/GOV-14.md",
+      "line": 26,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.23",
+      "text": "Proteger informações confidenciais durante transmissão e armazenamento.",
+      "source": "governance/GOV-14.md",
+      "line": 27,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.24",
+      "text": "Impedir que agentes utilizem integrações para contornar controles de segurança.",
+      "source": "governance/GOV-14.md",
+      "line": 28,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.25",
+      "text": "Definir limites de tempo para requisições externas.",
+      "source": "governance/GOV-14.md",
+      "line": 29,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.26",
+      "text": "Controlar novas tentativas com limites e intervalos adequados.",
+      "source": "governance/GOV-14.md",
+      "line": 30,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.27",
+      "text": "Implementar idempotência em operações que possam gerar duplicidades.",
+      "source": "governance/GOV-14.md",
+      "line": 31,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.28",
+      "text": "Utilizar Circuit Breaker quando a criticidade justificar.",
+      "source": "governance/GOV-14.md",
+      "line": 32,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.29",
+      "text": "Controlar filas e mensagens não processadas quando aplicável.",
+      "source": "governance/GOV-14.md",
+      "line": 33,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.30",
+      "text": "Prevenir ciclos de comunicação e processamento redundante.",
+      "source": "governance/GOV-14.md",
+      "line": 34,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.31",
+      "text": "Implementar degradação controlada quando integrações externas estiverem indisponíveis.",
+      "source": "governance/GOV-14.md",
+      "line": 35,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.32",
+      "text": "Manter procedimentos de recuperação e reconciliação de informações.",
+      "source": "governance/GOV-14.md",
+      "line": 36,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.33",
+      "text": "Monitorar disponibilidade e latência das integrações relevantes.",
+      "source": "governance/GOV-14.md",
+      "line": 37,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.34",
+      "text": "Registrar falhas de comunicação sem expor informações confidenciais.",
+      "source": "governance/GOV-14.md",
+      "line": 38,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.35",
+      "text": "Manter rastreabilidade das operações entre serviços quando aplicável.",
+      "source": "governance/GOV-14.md",
+      "line": 39,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.36",
+      "text": "Executar testes de contratos e compatibilidade.",
+      "source": "governance/GOV-14.md",
+      "line": 40,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.37",
+      "text": "Testar comportamentos durante falhas e indisponibilidade de serviços externos.",
+      "source": "governance/GOV-14.md",
+      "line": 41,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.38",
+      "text": "Utilizar ambientes isolados e dados fictícios em testes quando necessário.",
+      "source": "governance/GOV-14.md",
+      "line": 42,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.39",
+      "text": "Validar impactos de alterações nas integrações existentes.",
+      "source": "governance/GOV-14.md",
+      "line": 43,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.40",
+      "text": "Integrar as verificações de integração ao Quality Gate Engine.",
+      "source": "governance/GOV-14.md",
+      "line": 44,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.41",
+      "text": "Auditar licenças, dependências e permissões das ferramentas de integração.",
+      "source": "governance/GOV-14.md",
+      "line": 45,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.42",
+      "text": "Priorizar protocolos abertos e alternativas gratuitas compatíveis.",
+      "source": "governance/GOV-14.md",
+      "line": 46,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.43",
+      "text": "Monitorar consumo, limites e custos de APIs externas.",
+      "source": "governance/GOV-14.md",
+      "line": 47,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.44",
+      "text": "Proibir contratação de APIs ou serviços pagos sem autorização explícita.",
+      "source": "governance/GOV-14.md",
+      "line": 48,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.45",
+      "text": "Exigir autorização para operações externas conforme sua criticidade e as políticas aprovadas.",
+      "source": "governance/GOV-14.md",
+      "line": 49,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.46",
+      "text": "Documentar riscos de dependência e indisponibilidade de fornecedores.",
+      "source": "governance/GOV-14.md",
+      "line": 50,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.47",
+      "text": "Exigir evidências de segurança, compatibilidade e recuperação antes da liberação.",
+      "source": "governance/GOV-14.md",
+      "line": 51,
+      "approval": "approved",
+      "implementation": "unverified"
+    },
+    {
+      "id": "GOV-14.48",
+      "text": "Validar o Integration Hub em projeto fictício e isolado antes da utilização real.",
+      "source": "governance/GOV-14.md",
+      "line": 52,
+      "approval": "approved",
+      "implementation": "unverified"
+    }
+  ]
+}
