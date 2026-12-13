@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "source_commit": "645ce10584ca472adacc363c42f5290d59a96cc1",
+  "status": "documentary_baseline_not_homologated",
+  "counts": {
+    "requirements": 910,
+    "base_criteria": 84,
+    "sufficient_candidates": 186,
+    "missing_supplemented": 41,
+    "partial_supplemented": 589,
+    "conditional_drafted": 94,
+    "gates": 10,
+    "controls": 84,
+    "tests_executed": 0
+  },
+  "sources": [
+    {
+      "path": "REQUIREMENTS_REGISTRY.json",
+      "sha": "83de8c36f01a1030927ffb81ee42cc3ab448af34"
+    },
+    {
+      "path": "ACCEPTANCE_REGISTRY.json",
+      "sha": "65a88bdb299317c7119f083a57d34a7bd19f876b"
+    },
+    {
+      "path": "SUFFICIENCY_REGISTRY.json",
+      "sha": "843c0ea6438aae9e52d2a00f678cdd97bd50c746"
+    },
+    {
+      "path": "batches/supplemental-D1.json",
+      "sha": "06893e9a6e3756d0f4433a51a1dea64c930467d4"
+    },
+    {
+      "path": "SUPPLEMENTAL_D2_REGISTRY.json",
+      "sha": "a4174d14c7e7115f047962a5af11d4743998a0cd"
+    },
+    {
+      "path": "CONDITIONAL_APPLICABILITY_REGISTRY.json",
+      "sha": "acf1583f2e3ac1688715f19ae29d0e2788ad74e2"
+    },
+    {
+      "path": "QUALITY_GATES.json",
+      "sha": "671f18608cca3da4bc77d265cbf4b64f968cf6ed"
+    },
+    {
+      "path": "PRIORITY_DEPENDENCY_REGISTRY.json",
+      "sha": "42e4f9001cda6dda42c301287ae3dbcabbff11a3"
+    }
+  ],
+  "pending": [
+    "Independent semantic review of criteria and mappings",
+    "Confirm 316 reuse candidates",
+    "Define artifact-specific evidence and approved measurable thresholds",
+    "Resolve project applicability",
+    "Implement and execute tests in isolated fictional project",
+    "Independent master audit and human release approval"
+  ],
+  "decision": "Documentary coverage complete; technical sufficiency and implementation unverified. No automatic transition to Macroblock B."
+}
